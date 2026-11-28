@@ -35158,7 +35158,8 @@
     "cat": "Goggins",
     "topic": "unbreakable mind mindset",
     "q": 4,
-    "kind": "talk"
+    "kind": "talk",
+    "miss": 1
   },
   "Qiu7W7z4jh0": {
     "keep": false
@@ -40061,7 +40062,8 @@
     "cat": "Cool Stuff",
     "topic": "euler disc shape dynamics",
     "q": 5,
-    "kind": "other"
+    "kind": "other",
+    "sum_fail": 1
   },
   "egukLtEhyP0": {
     "keep": false
@@ -48632,5 +48634,486 @@
     "level": "Mixed",
     "topic": "comprehensible input listening",
     "q": 4
+  },
+  "IRA2khFly7I": {
+    "keep": false,
+    "why": "not embeddable"
+  },
+  "FMJrEzK1wz4": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "Riemann Hypothesis proof",
+    "q": 4,
+    "kind": "explainer"
+  },
+  "F2gim4tZcs4": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "digital clock building",
+    "q": 5,
+    "kind": "other"
+  },
+  "eiQrJtsbWng": {
+    "keep": false
+  },
+  "t6iPRVZpx28": {
+    "keep": false
+  },
+  "cKKJ9UykgDA": {
+    "keep": false
+  },
+  "IoNLxv2DEPM": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "weather balloons experiment",
+    "q": 5,
+    "kind": "other"
+  },
+  "X5uVsmMsiEA": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "biological motor mechanics",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "LwZhAvSP0jg": {
+    "keep": false
+  },
+  "TGlaqhFk5ms": {
+    "keep": false
+  },
+  "UjBBlOi6eWk": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "beginner animal vocabulary",
+    "q": 3,
+    "kind": "lesson",
+    "level": "A1"
+  },
+  "tLCy8oVf6kw": {
+    "keep": false
+  },
+  "V3XdhEL2xSc": {
+    "keep": false
+  },
+  "0ruhxMb7fy0": {
+    "keep": false
+  },
+  "kpEIQnwXOjU": {
+    "keep": false
+  },
+  "IoXwYFIHjgk": {
+    "keep": false
+  },
+  "P8uOPBm9XG0": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "home workout session",
+    "q": 4,
+    "kind": "workout"
+  },
+  "arxiv:2611.33120": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We study the reconfiguration of integer assignments on planar lattice regions, with applications to combinatorial construction, algorithmic sampling, and approximate counting.",
+    "kind": "theory",
+    "level": "advanced"
+  },
+  "arxiv:2611.33998": {
+    "keep": true,
+    "cat": "AI",
+    "summary": "We propose the Displacement Probe (DSProbe) for weight-space learning, which probes a model's displacement from its shared pretrained origin rather than its raw weights.",
+    "kind": "new method",
+    "level": "expert"
+  },
+  "arxiv:2611.34927": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We propose KEBBABS, a broadband search for ultralight axion dark matter using stratospheric balloons forming a long free-space optical link to measure laser polarization rotation.",
+    "kind": "new method",
+    "level": "advanced"
+  },
+  "arxiv:2611.32921": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove the total positivity of the Boolean-Narayana triangle, establish the strong q-log-convexity of its polynomials, and show the asymptotic normality of the numbers.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2611.33983": {
+    "keep": false
+  },
+  "arxiv:2611.34882": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We propose the ANUBIS detector, designed to search for long-lived particles by instrumenting the ceiling of the ATLAS cavern and access shafts with resistive plate chambers.",
+    "kind": "new method",
+    "level": "advanced"
+  },
+  "arxiv:2611.33253": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that for N>=5, the regular N-gon maximizes the first positive Steklov eigenvalue among simple planar polygons with at most N sides at fixed area.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2611.33961": {
+    "keep": false
+  },
+  "arxiv:2611.34880": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We theoretically investigate WSe2/MoTe2 bilayers and show that non-local carrier interactions drive a transition between a topological Kondo semimetal and insulator.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2611.32904": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that every sufficiently large integer congruent to 1 through 11 modulo 16 can be written as a sum of 11 biquadrates, improving G#(4) <= 11.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2611.33951": {
+    "keep": false
+  },
+  "arxiv:2611.34856": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We show that long-distance two-photon exchange in rare kaon decays does not obscure probing the CKM origin of CP violation with paramagnetic electric dipole moments.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2611.32833": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that the minimum number of even four-sets in an n-element set is 5/16 C(n,4) - Theta(n^3), establishing that the maximum asymptotic density of a simplicial 3-cocycle is 11/16.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2611.33943": {
+    "keep": false
+  },
+  "arxiv:2611.34808": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We determine collider measurement sensitivities to ultralight dark matter and show that CP-odd observables in Z decays provide better sensitivity than atomic clocks.",
+    "kind": "theory",
+    "level": "advanced"
+  },
+  "arxiv:2611.32785": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We investigate a mirror flow approach to precondition the dual energy functional in semimartingale optimal transport, establishing the geometric convergence of the mirror descent sequence.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2611.32767": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that motivic cohomology with coefficients in the dual of an Anderson module coincides with the module of Taelman units, up to a twist by Kähler differentials.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2611.32764": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that the terminal-time error of the Euler-Maruyama method for a 1D stochastic differential equation satisfies a large deviation principle at speed n with a good rate function.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2611.32749": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove a lower bound for the Néron-Tate height of non-torsion points on elliptic curves with good supersingular reduction, improving prior exponent bounds.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2611.32669": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We study the generalized Erdős distinct distances problem by recording edge-distance vectors realized by injective embeddings of a finite graph into a finite point set.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2611.32607": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We study invariant random spanning subgraphs on Cayley graphs, showing that random meshes can make the mean degree arbitrarily close to two on square grids while geometry forces positive gaps on hyperbolic graphs.",
+    "kind": "theory",
+    "level": "advanced"
+  },
+  "arxiv:2611.34858": {
+    "keep": false
+  },
+  "arxiv:2611.34706": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We investigate how Lorentzian non-commutative smearing affects entanglement and horizon brightened acceleration radiation outside a black hole, showing that increased smearing suppresses atomic emission.",
+    "kind": "theory",
+    "level": "advanced"
+  },
+  "arxiv:2611.32577": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that every quasicircle admits an optimal admissible polynomial mesh for univariate complex polynomials with linear cardinality bounds.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2611.34843": {
+    "keep": false
+  },
+  "arxiv:2611.34682": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We prove an exponentially large mixing-time lower bound for the Gibbs sampler in the quantum Curie-Weiss model at fixed low temperature and weak transverse field.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2611.32528": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We show that computing exact Ollivier-Ricci curvature reduces each edge to a minimum s-t cut on a distance-free network, solving instances in linear time.",
+    "kind": "new method",
+    "level": "advanced"
+  },
+  "arxiv:2611.34813": {
+    "keep": false
+  },
+  "arxiv:2611.34677": {
+    "keep": false
+  },
+  "arxiv:2611.32469": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We completely classify generalized Bethe trees that exhibit perfect state transfer between vertex states in Grover walks.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2611.34805": {
+    "keep": true,
+    "cat": "AI",
+    "summary": "We show that optimal discretization of deep neural network layers is equivalently characterized by a layer-wise generalization of Barron norms.",
+    "kind": "theory",
+    "level": "advanced"
+  },
+  "arxiv:2611.34668": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We introduce a moment-based criterion that certifies magic from a few moments of the discrete Wigner function without full state tomography.",
+    "kind": "new method",
+    "level": "advanced"
+  },
+  "arxiv:2611.32422": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that the transition semigroup of a nonlinear stochastic heat equation on the whole space with dissipative drift admits an invariant measure.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2611.34726": {
+    "keep": false
+  },
+  "arxiv:2611.34636": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We introduce a data-enhanced self-learning projective quantum Monte Carlo method incorporating quantum simulator measurements into the guiding wavefunction.",
+    "kind": "new method",
+    "level": "advanced"
+  },
+  "arxiv:2611.32354": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We study projective log canonical pairs of Fano type in large positive characteristics, proving boundedness results, Kawamata log terminal properties for exceptional pairs, and Kawamata--Viehweg vanishing for integral Weil divisors.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2611.34687": {
+    "keep": false
+  },
+  "arxiv:2611.34631": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We show that the deconvolution ambiguity in solving shadow generalized parton distributions from exclusive processes can be elegantly eliminated using the finite element method, converting the problem to an ill-conditioned one.",
+    "kind": "new method",
+    "level": "expert"
+  },
+  "arxiv:2611.32350": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We establish a power saving asymptotic formula for the first moment of symmetric cube central L-values over Hecke--Maass forms, yielding quantitative non-vanishing, an almost-all Lindelöf bound, and decay of cubic periods.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2611.34645": {
+    "keep": false
+  },
+  "arxiv:2611.34610": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We develop a minimal stochastic-mechanical model for the failure dynamics of Gram-negative peptidoglycan cell walls under blocked growth and continued hydrolysis.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2611.32210": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove an improved eighth moment estimate for discrete restriction on the cubic curve, obtaining a new power-saving exponent.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2611.34634": {
+    "keep": false
+  },
+  "arxiv:2611.34595": {
+    "keep": false
+  },
+  "arxiv:2611.32205": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that an extension of quantifier-free arithmetic IOpen with exponentiation axioms is Pi_1-conservative over IOpen and universal-conservative over discretely ordered Z-semirings.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2611.34612": {
+    "keep": false
+  },
+  "arxiv:2611.34577": {
+    "keep": false
+  },
+  "arxiv:2611.32154": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove new density results for zeros of Epstein zeta-functions of binary quadratic forms on the critical line, breaking classical barriers for indefinite forms.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2611.34602": {
+    "keep": false
+  },
+  "arxiv:2611.34525": {
+    "keep": false
+  },
+  "arxiv:2611.32068": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We study generalized divisor sums with prime exponents at least l, proving strict nesting and infinitude of abundant classes, deriving perfection obstructions, and characterizing maximizers.",
+    "kind": "new theorem",
+    "level": "advanced"
+  },
+  "arxiv:2611.32051": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove a two-parameter extension of the Matsumoto-Yor property for free generalized inverse Gaussian distributions using a matrix Yang-Baxter map and asymptotic freeness.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2611.34484": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We demonstrate mode-resolved ferromagnetic resonance spectroscopy using optically detected magnetic resonance of a single nitrogen-vacancy center, measuring linear FMR spectra with atomic-size spatial resolution.",
+    "kind": "new method",
+    "level": "advanced"
+  },
+  "arxiv:2611.31915": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We provide a new proof that the Montgomery-Taylor constant is a lower bound for the proportion of simple zeros of the Riemann zeta function or Dirichlet L-functions on the critical line.",
+    "kind": "new proof",
+    "level": "expert"
+  },
+  "arxiv:2611.34464": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We investigate how solar gravitational focusing and detector Doppler motion modify the observed spectrum of ultralight dark matter.",
+    "kind": "theory",
+    "level": "advanced"
+  },
+  "arxiv:2611.31911": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We investigate global topological linearization with unbounded perturbations of sublinear growth, establishing uniqueness and uniform convergence of orbit series.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2611.34455": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We compute exactly the complete set of Lyapunov exponents for the multichannel disordered Schrödinger equation in the unitary symmetry class for arbitrary energy and disorder strength.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2611.31906": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove an exponential turnpike estimate for open-loop Nash equilibria of N-player stochastic differential games under displacement monotonicity and joint strong convexity.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2611.34444": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We construct boundary conditions for AdS3 gravity realizing Sine-Gordon dynamics and relate the angular holonomy to the exact acoustic dispersion for a periodic soliton lattice.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2611.31887": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We show that over fields with at least four elements, the group of column-finite lower triangular matrices contains 4-periodic matrices that are conjugate to their inverses but cannot be factored into two involutions.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2611.31846": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We construct stable and unstable invariant manifolds near a four-loop homoclinic bouquet in a four-dimensional Hamiltonian system to study multi-bump bound states in coupled nonlinear Schrödinger systems.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2611.31718": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that at each fixed time, the height of the kth curve in half-space Airy line ensembles concentrates around a specific scale with exponential tails.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2611.31552": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that anticanonical weighted complete intersection surfaces lying in the infinite families are unirational over their field of definition, and that a Hilbert subset of members consists of nonrational surfaces over a Hilbertian field.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2611.31551": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that complex curves in sufficiently ample linear systems on simply connected projective surfaces are topologically spin flexible, implying the existence of fake vanishing cycles.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2611.34369": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We investigate the quantization of a real massless scalar field in half-Minkowski spacetime with an attractive Robin boundary condition, showing unstable modes are essential to recover canonical commutation relations and construct positive quasifree states.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "pl:PLHUkdin0ibwY": {
+    "keep": true,
+    "cat": "Russian",
+    "level": "A1",
+    "topic": "beginner lessons and stories",
+    "q": 5
+  },
+  "pl:PLDAxV-ioxD2I": {
+    "keep": true,
+    "cat": "Russian",
+    "level": "A1",
+    "topic": "beginner stories",
+    "q": 5
+  },
+  "pl:PLB306DSmXL1aXdzgIt2mJkm4YfNqsOv-r": {
+    "keep": false
   }
 }
