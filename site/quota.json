@@ -1,20 +1,20 @@
 {
-  "day": "2026-11-28",
-  "used": 1579,
+  "day": "2026-11-29",
+  "used": 1581,
   "done": [
-    "Goggins|David Goggins workout|fresh",
-    "Longevity|Valter Longo fasting longevity|fresh",
-    "Russian|Russian comprehensible input|top",
-    "Russian|learn Russian full course playlist beginner|playlist",
-    "Cool Stuff|SmarterEveryDay engineering science experiment|fresh",
-    "Goggins|David Goggins workout|top",
-    "Longevity|Valter Longo fasting longevity|top",
-    "Russian|Russian comprehensible input|long",
-    "Cool Stuff|SmarterEveryDay engineering science experiment|top",
-    "Goggins|David Goggins workout|long",
-    "Longevity|Valter Longo fasting longevity|long",
-    "Russian|Russian comprehensible input|mid",
-    "Cool Stuff|SmarterEveryDay engineering science experiment|long",
-    "Goggins|David Goggins documentary|fresh"
+    "Goggins|David Goggins documentary|fresh",
+    "Longevity|strength training healthy aging|fresh",
+    "Russian|learn Russian for beginners A1|top",
+    "Russian|Russian A1 A2 B1 B2 course playlist|playlist",
+    "Cool Stuff|Steve Mould physics engineering|fresh",
+    "Goggins|David Goggins documentary|top",
+    "Longevity|strength training healthy aging|top",
+    "Russian|learn Russian for beginners A1|long",
+    "Cool Stuff|Steve Mould physics engineering|top",
+    "Goggins|David Goggins documentary|long",
+    "Longevity|strength training healthy aging|long",
+    "Russian|learn Russian for beginners A1|mid",
+    "Cool Stuff|Steve Mould physics engineering|long",
+    "Goggins|David Goggins interview|fresh"
   ]
 }

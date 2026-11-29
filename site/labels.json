@@ -35159,7 +35159,7 @@
     "topic": "unbreakable mind mindset",
     "q": 4,
     "kind": "talk",
-    "miss": 1
+    "miss": 2
   },
   "Qiu7W7z4jh0": {
     "keep": false
@@ -40063,7 +40063,7 @@
     "topic": "euler disc shape dynamics",
     "q": 5,
     "kind": "other",
-    "sum_fail": 1
+    "sum_fail": 2
   },
   "egukLtEhyP0": {
     "keep": false
@@ -49114,6 +49114,889 @@
     "q": 5
   },
   "pl:PLB306DSmXL1aXdzgIt2mJkm4YfNqsOv-r": {
+    "keep": false
+  },
+  "jL-1ACeHIZQ": {
+    "keep": false,
+    "why": "not embeddable"
+  },
+  "vUwuGDxZsj4": {
+    "keep": false,
+    "why": "not embeddable"
+  },
+  "nCBUR6VgH08": {
+    "keep": false,
+    "why": "not embeddable"
+  },
+  "bpsUkzm1tDQ": {
+    "keep": false
+  },
+  "a9mPwncfQvo": {
+    "keep": false
+  },
+  "y79Rr5302kE": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "hard truths motivation",
+    "q": 3,
+    "kind": "talk"
+  },
+  "3YSMWiNFePA": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "leg strength sarcopenia",
+    "q": 4,
+    "kind": "explainer"
+  },
+  "wydgLCWo6To": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "short stories a1",
+    "q": 4,
+    "kind": "lesson",
+    "level": "A1"
+  },
+  "qSLs1-KwasM": {
+    "keep": false
+  },
+  "BvCX_Vo-v38": {
+    "keep": false
+  },
+  "cox1MAfrS78": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "mental endurance speech",
+    "q": 3,
+    "kind": "talk"
+  },
+  "szld76SYIog": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "heavy lifting aging",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "Zei0gNQa6mE": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "greetings and goodbyes",
+    "q": 4,
+    "kind": "lesson",
+    "level": "A1"
+  },
+  "jLX1-tNnvEo": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "atomic trampoline chemistry",
+    "q": 5,
+    "kind": "other"
+  },
+  "E8IuWQARv3E": {
+    "keep": false
+  },
+  "oBQmDKZULZo": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "discipline spanish speech",
+    "q": 3,
+    "kind": "talk"
+  },
+  "38UgkmaKsJw": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "exercise healthy aging",
+    "q": 4,
+    "kind": "explainer"
+  },
+  "ral8t-sGyqM": {
+    "keep": false
+  },
+  "Co57SfcT-h0": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "supersonic trebuchet build",
+    "q": 5,
+    "kind": "other"
+  },
+  "DFlD3Sfma1A": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "war with yourself",
+    "q": 4,
+    "kind": "talk"
+  },
+  "4ohdVePv_-I": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "strength vs cardio seniors",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "2OfjZ3ORJfc": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "robot golf engineering",
+    "q": 5,
+    "kind": "other"
+  },
+  "oi91kE_wocs": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "cosmological fine tuning",
+    "q": 4,
+    "kind": "explainer"
+  },
+  "LIlHFhF3TVs": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "mental limits forty percent",
+    "q": 4,
+    "kind": "talk"
+  },
+  "27jcwfrboyc": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "muscle strength protein",
+    "q": 5,
+    "kind": "talk"
+  },
+  "NmHyfI_sgz8": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "cutting technology physics",
+    "q": 4,
+    "kind": "explainer"
+  },
+  "C3gnNpYK3lo": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "electricity path least resistance",
+    "q": 5,
+    "kind": "other"
+  },
+  "ffSUAJC5n1g": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "accountability mirror habits",
+    "q": 4,
+    "kind": "talk"
+  },
+  "BKrcFRb9n-E": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "sarcopenia aging functioning",
+    "q": 5,
+    "kind": "lecture"
+  },
+  "FlQYU3m1e80": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "spacecraft thermal balance",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "ml1qQs-zusw": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "magnets magnetic fields",
+    "q": 4,
+    "kind": "explainer"
+  },
+  "cwR4hBzApW4": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "no way out mindset",
+    "q": 4,
+    "kind": "talk"
+  },
+  "F-7eRaLj_BA": {
+    "keep": false
+  },
+  "OsqLO7WHc-w": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "acoustic levitation sound",
+    "q": 4,
+    "kind": "explainer"
+  },
+  "F6Lze-Aw2_M": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "stop when done speech",
+    "q": 4,
+    "kind": "talk"
+  },
+  "tdzkKXBDCNI": {
+    "keep": false
+  },
+  "H-vjuFlmGnM": {
+    "keep": false
+  },
+  "Pu1iOeXVYak": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "day one week one seal",
+    "q": 4,
+    "kind": "talk"
+  },
+  "zn22c_9DSQs": {
+    "keep": false
+  },
+  "25iSrvrdgLY": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "simplest electric motor",
+    "q": 4,
+    "kind": "other"
+  },
+  "8EVwBhwCHpI": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "walking alone motivation",
+    "q": 4,
+    "kind": "talk"
+  },
+  "wbWlOZ3KWuw": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "computational multiphysics theory",
+    "q": 5,
+    "kind": "lecture"
+  },
+  "6CKOmglLZtQ": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "siphon plumbing mechanics",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "0UQA2uwlKvY": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "unbreakable mind story",
+    "q": 4,
+    "kind": "talk"
+  },
+  "cwp8NLzAeGQ": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "physics tournament finals",
+    "q": 4,
+    "kind": "other"
+  },
+  "Kpw9V1zclDo": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "acoustic sound camera",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "DJXIMhJ_V28": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "master mind french speech",
+    "q": 3,
+    "kind": "talk"
+  },
+  "MfcCGiit0VM": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "fourier transform dimensions",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "yKF4HLBJTP8": {
+    "keep": false
+  },
+  "DXfBGmEHBZc": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "cant hurt me hindi analysis",
+    "q": 3,
+    "kind": "explainer"
+  },
+  "nPh1ad8vRvM": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "energy basics summer camp",
+    "q": 4,
+    "kind": "lecture"
+  },
+  "ukEqJoB6E4s": {
+    "keep": false
+  },
+  "w51ef1XRx4o": {
+    "keep": false
+  },
+  "AwRJsze_9m4": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "MOSFET operation explained",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "arxiv:2611.34879": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We observe that the classes of congruent monotileable and congruent monotileable amenable groups are stable under group extensions satisfying a certain technical condition.",
+    "kind": "new theorem",
+    "level": "advanced"
+  },
+  "arxiv:2611.34851": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We characterize multiplicative rack structures on Zappa-Szép products of monoids, prove exact factorizations of universal groups, groups of units, and cancellative quotients, and obtain consequences for Ore localization.",
+    "kind": "new theorem",
+    "level": "advanced"
+  },
+  "arxiv:2611.34774": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We establish parallel Chow and Hodge-theoretic rigidity theorems for dominant projective morphisms between smooth complex varieties.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2611.34768": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We propose an efficient unitary numerical time integration strategy for nonlinear dynamical systems called the integrable Lie-Trotter-Suzuki decomposition.",
+    "kind": "new method",
+    "level": "advanced"
+  },
+  "arxiv:2611.34748": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We establish a complete characterization of Z-representable sequences for every truncation order n in the truncated moment problem on the one-dimensional full integer lattice.",
+    "kind": "new theorem",
+    "level": "advanced"
+  },
+  "arxiv:2611.34648": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We derive the exact asymptotics of simultaneous ruin probabilities for two Brownian risk processes with a deterministic splitting time as initial reserves tend to infinity.",
+    "kind": "new theorem",
+    "level": "advanced"
+  },
+  "arxiv:2611.34633": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We construct a degree-preserving linear Fourier isomorphism between polynomial class modules of reductive groups and their duals for every finite subgroup of SU(2).",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2611.34528": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We establish a new case of the Geyer-Jarden conjecture concerning infinite torsion of abelian varieties over large algebraic fields of positive characteristic under specific endomorphism assumptions.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2611.34437": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We develop a high-order Fourier-Taylor graph-parameterization method for computing local invariant manifolds attached to reducible quasi-periodic invariant tori of discrete dynamical systems.",
+    "kind": "new method",
+    "level": "advanced"
+  },
+  "arxiv:2611.34431": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We study Ed-enhancements of the geometric L-infinity-algebras associated to secondary polytopes of finite configurations in Rd for d>=2 and construct an action of the Fulton-MacPherson operad.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2611.34333": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We establish a near-critical renewal theorem for the occupation measure and a functional diffusion limit for the logarithmic cocycle of products of independent matrices.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2611.34317": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We demonstrate genericity of invertible measure-preserving transformations within the space of bi-stochastic operators over L2 spaces with respect to the weak polynomial topology.",
+    "kind": "new theorem",
+    "level": "advanced"
+  },
+  "arxiv:2611.34307": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We give a polynomial-time algorithm that finds k vertex-disjoint paths joining prescribed pairs with a prescribed gain in group-labelled graphs, or determines that none exist.",
+    "kind": "new theorem",
+    "level": "advanced"
+  },
+  "arxiv:2611.34289": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We give a substantially shorter proof of the Goldman-Parker conjecture using a simpler geometric construction and the Cygan bissector.",
+    "kind": "new proof",
+    "level": "expert"
+  },
+  "arxiv:2611.34192": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We characterize the time-consistency of convex, cash-subadditive dynamic risk measures in terms of their minimal penalty and introduce an infimal cocycle property.",
+    "kind": "theory",
+    "level": "advanced"
+  },
+  "arxiv:2611.34150": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We establish class-number counting formulas for complex elliptic curves admitting a finite subgroup such that the quotient is isomorphic to the curve itself.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2611.34119": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We establish a reconstruction principle for Poisson random measures arising in compactness arguments for jump-driven stochastic partial differential equations.",
+    "kind": "new theorem",
+    "level": "advanced"
+  },
+  "arxiv:2611.34103": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We give an alternative proof under weaker assumptions of a general method for upgrading limit theorems for cocycles over dynamical systems to mixing limit theorems.",
+    "kind": "new proof",
+    "level": "advanced"
+  },
+  "arxiv:2611.33994": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We study Frobenius lifts on invariant subrings, prove a general theorem on their existence, and give applications to rational double points and perfectoid towers.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2611.33908": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We construct a constant supersingular K3 surface over every global field of characteristic two where rational points are not dense in the Brauer--Manin set, disproving an analogue of Skorobogatov's conjecture.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2611.33804": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We bound the strict simplicial complexity from both sides using a computable set-cover number and find explicit multi-domain covers via a GPU annealer.",
+    "kind": "new theorem",
+    "level": "advanced"
+  },
+  "arxiv:2611.33780": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We relate constant fields of generic preimage towers to geometric monodromy invariants and obtain an infinite real cyclotomic subextension for quadratic rational maps.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2611.33778": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We construct semiorthogonal decompositions for moduli stacks of pure one-dimensional sheaves on smooth surfaces and propose a Dolbeault geometric Langlands-type conjecture.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2611.33771": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We generalize limit categories to symmetric stacks and establish several fundamental properties including compact generation to formulate generalized Dolbeault geometric Langlands correspondences.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2611.33694": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We study graphs of positive Lin--Lu--Yau curvature under topological clique exclusions and establish maximum-degree bounds.",
+    "kind": "new theorem",
+    "level": "advanced"
+  },
+  "arxiv:2611.33568": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We characterize the reachable states from rest for the one-dimensional wave equation driven by fixed point sources, reducing the control problem to a circle cohomological equation.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2611.33558": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We propose a geometric construction that provides a major step toward proving a conjecture on the homotopy type of the deleted square of a cone over a graph.",
+    "kind": "theory",
+    "level": "advanced"
+  },
+  "arxiv:2611.33477": {
+    "keep": false
+  },
+  "arxiv:2611.33367": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove the existence of weak solutions for a p-Laplacian diffusion PDE pricing model for mortgage backed securities and derive sensitivity results for the stochastic case.",
+    "kind": "new theorem",
+    "level": "advanced"
+  },
+  "arxiv:2611.33134": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We establish a Law of Large Numbers and a Central Limit Theorem for the number of resources consumed by a planar random walk in a regenerating environment.",
+    "kind": "new theorem",
+    "level": "advanced"
+  },
+  "arxiv:2611.33125": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We construct a Poisson bracket on the cohomology of locally constant prefactorization algebras on $\\mathbb{R}^m$ that provides an obstruction to formality in every dimension $m\\geqslant 2$.",
+    "kind": "new theorem",
+    "level": "advanced"
+  },
+  "arxiv:2611.33113": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We explore the Koszul resolutions of a family of ideals generated by multivariate polynomials that split completely into linear factors, with applications to Permutation Wordle.",
+    "kind": "new theorem",
+    "level": "advanced"
+  },
+  "arxiv:2611.33075": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "This paper establishes precise upper and lower bounds for the incremental moments of general inverse subordinators, providing a foundation for numerical approximation of time-changed stochastic differential equations.",
+    "kind": "new theorem",
+    "level": "advanced"
+  },
+  "arxiv:2611.33046": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "For a finite set $A_0\\subset\\mathbb{N}$, we bound the undershoot at level $h$ and show that for large $h$ it equals the sum of the masses of two numerical semigroups attached to $A_0$.",
+    "kind": "new theorem",
+    "level": "advanced"
+  },
+  "arxiv:2611.32926": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We establish unified identities connected with Appell polynomials from which hockey-stick identities follow as a very special case, yielding new identities for Bernoulli, Euler, Fibonacci, and Genocchi numbers.",
+    "kind": "new theorem",
+    "level": "advanced"
+  },
+  "arxiv:2611.32912": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "This paper presents efficient algorithmic methods for computing invariant algebraic surfaces and Hopf bifurcations in parametric polynomial differential systems.",
+    "kind": "new method",
+    "level": "advanced"
+  },
+  "arxiv:2611.32880": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "Semi-local Zariski-van Kampen theorems are developed here as a tool useful in both local and global cases, complementing Lefschetz-Zariski theorems.",
+    "kind": "new theorem",
+    "level": "advanced"
+  },
+  "arxiv:2611.32875": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We study the asymptotic behaviour of the number of isolated periodic points of a dominant rational self-map of a smooth projective variety and establish exact asymptotic growth for surfaces over characteristic 0.",
+    "kind": "new theorem",
+    "level": "advanced"
+  },
+  "arxiv:2611.32872": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We give a short alternative proof of Seymour's Second Neighborhood Conjecture by combining a reduction with a new argument on oriented graphs.",
+    "kind": "new proof",
+    "level": "advanced"
+  },
+  "arxiv:2611.32794": {
+    "keep": false
+  },
+  "arxiv:2611.32773": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We extend the Bures-Wasserstein formula for Gaussian distributions to general elliptical distributions by identifying an additional transport cost that depends on radial laws and spectrum.",
+    "kind": "new theorem",
+    "level": "advanced"
+  },
+  "arxiv:2611.32597": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "This paper is devoted to the algebraic degeneracy of entire curves intersecting a simple-normal-crossing divisor on smooth projective varieties within the logarithmic Green-Griffiths-Lang program.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2611.32594": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We give a new short proof of a theorem of Fox and He that the 3-uniform Ramsey number $r_3(K_4^-, K_n)$ is at least $2^{\\Omega(n \\log n)}$ using a connection with directed graphs.",
+    "kind": "new proof",
+    "level": "advanced"
+  },
+  "arxiv:2611.32425": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "The purpose of this paper is to establish three combinatorial Rogers--Ramanujan type identities using entirely combinatorial and analytic proofs.",
+    "kind": "new theorem",
+    "level": "advanced"
+  },
+  "arxiv:2611.32398": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "To obtain an effective upper bound for Huber's constant on cofinite Fuchsian groups, we introduce an algorithm that bypasses the quantitative Karamata Tauberian theorem using a re-optimized Gaussian kernel.",
+    "kind": "new method",
+    "level": "advanced"
+  },
+  "arxiv:2611.32328": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We give a short proof of Bourgain's slicing theorem with an explicit bound for convex bodies using stochastic localization and thin-shell inequalities.",
+    "kind": "new proof",
+    "level": "advanced"
+  },
+  "arxiv:2611.33230": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that the period annulus of every center in the quadratic codimension-four class has cyclicity three under quadratic perturbations, proving Żołądek's 1994 conjecture.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2611.32315": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We study an exterior-algebra analogue of classical invariant theory using good filtrations and a divided-power structure on exterior invariants.",
+    "kind": "new method",
+    "level": "expert"
+  },
+  "arxiv:2611.32179": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We derive exponential relaxation to equilibrium for Winfree-type models on Riemannian manifolds under explicit coupling thresholds and spectral conditions.",
+    "kind": "new theorem",
+    "level": "advanced"
+  },
+  "arxiv:2611.32052": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We present a draft argument for the full-support conjecture for the canonical GLn Hitchin morphism in degree zero over a smooth complex projective curve.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2611.31913": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We use linear programming certificates to derive upper bounds for the dimension of hyperbolic Coxeter polytopes, obtaining specific bounds for finite-volume and compact cases.",
+    "kind": "new method",
+    "level": "advanced"
+  },
+  "arxiv:2611.31825": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We develop a weighted theory for the fractional Hardy-Littlewood maximal operator on infinite trees with flow measures and establish a Muckenhoupt-type theorem.",
+    "kind": "new theorem",
+    "level": "advanced"
+  },
+  "arxiv:2611.31807": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We characterize linear maps between rectangular matrix spaces that preserve or do not increase matrices of rank at most k, extending Loewy's theorem to all finite fields.",
+    "kind": "new theorem",
+    "level": "advanced"
+  },
+  "arxiv:2611.34913": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We show that the prime factor counting function omega of floor of alpha n squared obeys a Gaussian distribution for irrational alpha.",
+    "kind": "new theorem",
+    "level": "advanced"
+  },
+  "arxiv:2611.34844": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We develop general methods for studying Quot schemes on projective space, constructing new components and analyzing the radius of Hilbert and Quot schemes.",
+    "kind": "new method",
+    "level": "advanced"
+  },
+  "arxiv:2611.34728": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We show that low-degree hardness rules out eigenvalue tests under Gaussian noise but does not rule out eigenvector tests.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2611.34589": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We introduce a genealogical branching structure for nonlinear Hawkes processes by performing a past-dependent pruning of a Crump-Mode-Jagers tree with immigration.",
+    "kind": "new method",
+    "level": "advanced"
+  },
+  "arxiv:2611.34546": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "Assuming the Riemann Hypothesis, we prove that at least 71.27% of the nontrivial zeros of the Riemann zeta-function are simple, and 85.36% are distinct.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2611.34342": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that iterates of Donaldson's dynamical system converge exponentially to balanced metrics on polarized manifolds without assuming the automorphism group is discrete.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2611.34336": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We establish a Descartes' rule of signs for the topological degree of polynomial maps on the positive orthant using Gale dual translations and maximal minor signs.",
+    "kind": "new theorem",
+    "level": "advanced"
+  },
+  "arxiv:2611.32965": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We show that the binomial transform of sequences in a ring plays a central role in the boomerang identities of Pascal's triangle, with applications to various classical number sequences and polynomials.",
+    "kind": "new theorem",
+    "level": "advanced"
+  },
+  "arxiv:2611.32956": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We study the positive geometry of Grassmannians whose boundary is a union of Plücker divisors, showing that the pair is a positive arrangement for small points and computing its combinatorial rank.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2611.32770": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We establish a 2-adic Kida-type formula describing the change in Iwasawa lambda-invariants for chromatic Selmer groups of elliptic curves under base change to a real quadratic field.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2611.32746": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We show that for every fixed probability strictly between two-thirds and one, the majority game chromatic number of the Erdős-Rényi random graph is three with high probability.",
+    "kind": "new theorem",
+    "level": "advanced"
+  },
+  "arxiv:2611.32724": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We introduce a sufficient criterion for ballistic motion of interface evolutions in random environments, showing that the evolution admits an effective minimum speed on large scales.",
+    "kind": "new method",
+    "level": "expert"
+  },
+  "arxiv:2611.32684": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We show that for a graph triangulation, a scaled derivative of its chromatic polynomial counts the number of Schnyder woods on a plane embedding of the graph.",
+    "kind": "new theorem",
+    "level": "advanced"
+  },
+  "arxiv:2611.32673": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We show that three-photon sources can produce Greenberger-Horne-Zeilinger states of arbitrarily large local dimension by viewing the paths as edges of a hypergraph.",
+    "kind": "new theorem",
+    "level": "advanced"
+  },
+  "arxiv:2611.32648": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We show that twisted Poincaré series for Riemannian Anosov surfaces vanish at zero for a generic open subset of finite-dimensional irreducible representations of the fundamental group.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2611.32640": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We establish an average asymptotic for the number of rational points of bounded height on quartic surfaces, extending the range of the asymptotic and bounding rational points on almost all surfaces.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2611.32567": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We give sufficient conditions for the irreducibility of the eccentricity matrix of a connected graph and study its spectral properties for unicyclic graphs.",
+    "kind": "new theorem",
+    "level": "advanced"
+  },
+  "arxiv:2611.32519": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We study divisibility properties and integer means of sums of Fibonacci numbers whose indices form arithmetic progressions, characterizing when such means are integers.",
+    "kind": "new theorem",
+    "level": "advanced"
+  },
+  "arxiv:2611.32436": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We construct a family of Deza double covers of the S3-involution graph of PSL2(q) parametrized by trace, determining their connectedness, diameter, girth, and geometric properties.",
+    "kind": "new theorem",
+    "level": "advanced"
+  },
+  "arxiv:2611.32367": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We show that for any non-Liouville irrational alpha and non-zero real beta, the sequence defined by linear and logarithmic terms has Poissonian pair correlation modulo one.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2611.32366": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We answer Dobson's question affirmatively, proving that the isomorphism problem for Cayley graphs on finite abelian groups of cube-free order reduces to their Sylow subgroups under certain conditions.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2611.32318": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We study the orientable genus of generalized corona graphs by relating the genus of the base graph to the genera obtained from attached graphs via a dominating vertex.",
+    "kind": "new theorem",
+    "level": "advanced"
+  },
+  "pl:PLM1Vh7mkGS2k_o56Tp4h4n4qWB8Ht6o1f": {
+    "keep": true,
+    "cat": "Russian",
+    "level": "Mixed",
+    "topic": "Russian verbs",
+    "q": 3
+  },
+  "pl:PLQsqJRpYGSs5wyrLZWWoCaAV-BlEHg215": {
+    "keep": false
+  },
+  "pl:PLpODSd__yLPU5CiM0b37-r1MH1gJkAlBy": {
+    "keep": false
+  },
+  "pl:PLfDNHVGUFuq_UllV5u12XrunQXEfahH87": {
+    "keep": true,
+    "cat": "Russian",
+    "level": "A1",
+    "topic": "Russian lessons",
+    "q": 3
+  },
+  "pl:PLrFjfY4lSnHwmnv8tw-DNkKwK3DIvK-f2": {
+    "keep": false
+  },
+  "pl:PLNS27SsTwX37tQtNiBu61rdgKFhMNdZZe": {
+    "keep": false
+  },
+  "pl:PLunas3Xc0D-59JiuFMnWZmSrHkCS32rCo": {
+    "keep": false
+  },
+  "pl:PLAjKWaZF1rKTtbZvkLdO8ifDLQSuyLhaz": {
+    "keep": false
+  },
+  "pl:PLF9mJC4RrjIhS4MMm0x72-qWEn1LRvPuW": {
+    "keep": false
+  },
+  "pl:PLk1fjOl39-50kWobutO8NVFzbw9PHtbbg": {
+    "keep": false
+  },
+  "pl:PL_bt5rj27IIUGgY2ZIe199_APdgOU6I7f": {
+    "keep": false
+  },
+  "pl:PLUcDBadaP5IUJYW6qn2jTH0Ik2EMvAPze": {
+    "keep": false
+  },
+  "pl:PL2GRsCyNP6RcLf8wdSLAOzQCn_iC8W4pS": {
     "keep": false
   }
 }
