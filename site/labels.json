@@ -217,9 +217,7 @@
     "topic": "hell week memories"
   },
   "qMybvZoPokM": {
-    "keep": true,
-    "cat": "Goggins",
-    "topic": "navy seal interview"
+    "keep": false
   },
   "uX52YFuvl6g": {
     "keep": true,
@@ -239,9 +237,7 @@
     "topic": "intimate q and a"
   },
   "wI1ui6RcQac": {
-    "keep": true,
-    "cat": "Goggins",
-    "topic": "limitless event speech"
+    "keep": false
   },
   "y_OJbYYhPc0": {
     "keep": true,
@@ -18835,7 +18831,8 @@
     "cat": "Goggins",
     "topic": "motivation mindset",
     "q": 4,
-    "kind": "interview"
+    "kind": "interview",
+    "miss": 1
   },
   "0wYAlbjEJIw": {
     "keep": true,
@@ -49998,5 +49995,811 @@
   },
   "pl:PL2GRsCyNP6RcLf8wdSLAOzQCn_iC8W4pS": {
     "keep": false
+  },
+  "B_6XuQFrTDI": {
+    "keep": false,
+    "why": "not embeddable"
+  },
+  "TlB071fW31w": {
+    "keep": false,
+    "why": "not embeddable"
+  },
+  "GfbluLfRdfs": {
+    "keep": false,
+    "why": "not embeddable"
+  },
+  "pPIfPh8VCcI": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "Millennium Prize Problems",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "FaxbxdI64UM": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "photoelasticity stress forces",
+    "q": 5,
+    "kind": "other"
+  },
+  "D72ngCNxQyM": {
+    "keep": false
+  },
+  "MqVTEJSLqr0": {
+    "keep": false
+  },
+  "aWqXOGFIGUQ": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "intermediate Russian grammar",
+    "q": 4,
+    "kind": "lesson",
+    "level": "B1"
+  },
+  "zjqS_KTroMo": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "deep mathematical numbers",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "w-I6XTVZXww": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "infinite series sum",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "fNzg37ykhGo": {
+    "keep": false
+  },
+  "iXVNe9yoIX0": {
+    "keep": false
+  },
+  "WVQfPaimd2A": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "Russian verb aspects",
+    "q": 5,
+    "kind": "lesson",
+    "level": "A2"
+  },
+  "elvOZm0d4H0": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "sizes of infinity",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "uCsD3ZGzMgE": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "the Josephus problem",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "B9_OXobyLJ4": {
+    "keep": false
+  },
+  "ehf3mUyw9M8": {
+    "keep": false
+  },
+  "1G40kHS5RnU": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "Russian adjectives beginners",
+    "q": 4,
+    "kind": "lesson",
+    "level": "A1"
+  },
+  "G2_Q9FoD-oQ": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "Enigma machine mathematics",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "iW_LkYiuTKE": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "Good Will Hunting math problem",
+    "q": 4,
+    "kind": "explainer"
+  },
+  "R7UeyaX8PNw": {
+    "keep": false
+  },
+  "szGl8F1zl6I": {
+    "keep": false
+  },
+  "d6c6uIyieoo": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "Riemann hypothesis",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "BRRolKTlF6Q": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "problems with zero",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "DMJfs8oaFpY": {
+    "keep": false
+  },
+  "V4V2bpZlqx8": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "Enigma code flaw",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "2s4TqVAbfz4": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "platonic solids dimensions",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "mjo_GMtTldg": {
+    "keep": false
+  },
+  "AuA2EAgAegE": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "Euler's number e",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "4Lb-6rxZxx0": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "Monty Hall problem",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "VkiA4om7I1Y": {
+    "keep": false
+  },
+  "rudzYPHuewc": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "rock paper scissors strategy",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "WYijIV5JrKg": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "infinitesimals and infinity",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "Mfk_L4Nx2ZI": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "zero factorial explanation",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "U7f8j3mVMbc": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "lottery probability mathematics",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "DRsvg_WRnDg": {
+    "keep": false
+  },
+  "8GEebx72-qs": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "googol and googolplex",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "VRzH4xB0GdM": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "log tables computation",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "5sKah3pJnHI": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "square root of two",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "sj8Sg8qnjOg": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "golden ratio irrationality",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "Y30VF3cSIYQ": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "legend of question six",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "u7Z9UnWOJNY": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "Zeno's paradox",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "Km024eldY1A": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "Shannon number chess",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "daro6K6mym8": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "recurring decimals 998001",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "XTeJ64KD5cg": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "Graham's number",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "vNTSugyS038": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "Frobenius coin problem",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "GItmC9lxeco": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "Poincare conjecture",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "JJQWtGm3eIs": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "math jokes explained",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "AAsICMPwGPY": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "Klein bottles topology",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "FFftmWSzgmk": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "Mandelbrot set fractals",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "Nu-lW-Ifyec": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "Fibonacci mystery sequence",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "yDWPi1pZ0Po": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "Connect Four strategy",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "sG_6nlMZ8f4": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "Pappus chains circles",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "E-d9mgo8FGk": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "natural numbers sum proof",
+    "q": 4,
+    "kind": "explainer"
+  },
+  "ERBVFcutl3M": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "Navier-Stokes equations",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "nUN4NDVIfVI": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "Fermat's Last Theorem",
+    "q": 5,
+    "kind": "talk"
+  },
+  "1MtEUErz7Gg": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "sandpiles fractal zeroes",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "omuJpoV-Ko4": {
+    "keep": false
+  },
+  "NKmGVE85GUU": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "division by zero",
+    "q": 4,
+    "kind": "explainer"
+  },
+  "SrU9YDoXE88": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "infinity cardinality math",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "ObiqJzfyACM": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "mathematical magic tricks",
+    "q": 4,
+    "kind": "other"
+  },
+  "ymGt7I4Yn3k": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "Russell's Paradox logic",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "zlm1aajH6gY": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "Riemann Hypothesis explained",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "YuIIjLr6vUA": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "zeta function regularization",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "CC2DG391HmA": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "unsolved physics problem",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "oDJHYBrQxQA": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "prime number patterns",
+    "q": 4,
+    "kind": "explainer"
+  },
+  "arxiv:2611.37780": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove a deletion theorem for the convolution of matroid invariant functions by retelling various deletion formulas from the perspective of the incidence algebra of the lattice of flats.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2611.36889": {
+    "keep": false
+  },
+  "arxiv:2611.37945": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We show that Hurwitz products of Hermitian matrices are positive semidefinite for all $m \\geq l$ only if the matrices commute, and prove stronger statements for $C^*$-algebras and negative powers.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2611.36770": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We show that credible intervals for expected shortfall derived from Bayesian quantile regression using an asymmetric Laplace working likelihood are incorrectly centered.",
+    "kind": "theory",
+    "level": "advanced"
+  },
+  "arxiv:2611.36690": {
+    "keep": false
+  },
+  "arxiv:2611.36940": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We settle all 22 conjectures of Kimberling regarding specific word discrepancy sequences, proving 19 true and 3 false.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2611.37574": {
+    "keep": false
+  },
+  "arxiv:2611.37098": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We develop an exact computer-assisted proof framework using spectral Gram relaxations to determine the exact global optimality and uniqueness for six- and seven-particle Lennard-Jones clusters.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2611.35557": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We develop a Fourier-block continuous-time Markov chain framework that reduces matrix-exponential problems to independent smaller problems for pricing American options under jump-diffusion models.",
+    "kind": "new method",
+    "level": "expert"
+  },
+  "arxiv:2611.36061": {
+    "keep": false
+  },
+  "arxiv:2611.36519": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove a truncated-moment Berry-Esseen bound for dependency graphs, verifying a conjecture by Janisch and Lehéricy as well as Raič's third-moment conjecture.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2611.36986": {
+    "keep": false
+  },
+  "arxiv:2611.37324": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We address the existence and conservation of Poincaré charges for relativistic point particles in nonlocal theories by treating them as limits of local Lagrangians.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2611.37685": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We derive how a liquidity provider's quote adjustment scales with position size under a mean-variance criterion, extending the model to options and inventory risk.",
+    "kind": "theory",
+    "level": "advanced"
+  },
+  "arxiv:2611.37697": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We present a modular Lean 4 framework that formalizes runtime safety monitoring as an executable pipeline with machine-checked proofs establishing policy soundness.",
+    "kind": "formal proof",
+    "level": "expert"
+  },
+  "arxiv:2611.37890": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "For every positive integer $n$, we prove an exact, closed-form evaluation of the spectral zeta function of any finite metric graph as a ratio of weighted sums over spanning forests.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2611.37912": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We prove a clearing-out theorem for the three-dimensional magnetic Ginzburg-Landau energy that upgrades weak vortexlessness to a strong pointwise characterization of the Meissner regime below the first critical field.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2611.36589": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We construct a robust Nash equilibrium in a competitive investment-consumption game with relative performance under explicit sufficient conditions and a deterministic worst-case parameter profile.",
+    "kind": "theory",
+    "level": "advanced"
+  },
+  "arxiv:2611.36474": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We implement Angluin's L*-algorithm in Lean 4 and formally verify its correctness and termination properties directly on the executable code.",
+    "kind": "formal proof",
+    "level": "expert"
+  },
+  "arxiv:2611.37544": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that the irrationality measure of $\\pi$ satisfies $\\mu(\\pi) \\le 6.0446$, improving the previous bound of 7.1032.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2611.37893": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We prove that a tight bipartite Bell inequality can require at most $K = A^X - X(A-1)$ of Bob's settings and construct facets that require all $K$.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2611.37269": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We disprove Cowling's conjecture by constructing a four-generator discrete group with Cowling-Haagerup constant one and without the Haagerup property.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2611.36316": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "The authors disprove both the Laborde-Payan-Xuong Conjecture and the Directed Path Partition Conjecture for oriented graphs by constructing explicit counterexamples for every integer at least 28.",
+    "kind": "new theorem",
+    "level": "advanced"
+  },
+  "arxiv:2611.37323": {
+    "keep": false
+  },
+  "arxiv:2611.37522": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "Quantum systems governed by the Schrödinger equation can perform measure transport and sampling directly in physical hardware, offering a potential path to generative AI acceleration.",
+    "kind": "theory",
+    "level": "advanced"
+  },
+  "arxiv:2611.37651": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "This paper formalizes six general-purpose scheduler policies in Rocq, providing machine-checked correctness proofs for CPU scheduling.",
+    "kind": "formal proof",
+    "level": "expert"
+  },
+  "arxiv:2611.35364": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "The authors study the arithmetic of Jacobi polynomials, proving the Mahlburg-Ono conjecture and the Cullinan-Hajir conjecture regarding the irreducibility and Galois groups of specific polynomial families.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2611.37191": {
+    "keep": false
+  },
+  "arxiv:2611.37185": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "The authors establish an exact limit on classical secret-key distillation in the six-state quantum key distribution protocol, proving no classical postprocessing yields positive asymptotic rates at or above a specific error threshold.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2611.37492": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "An independent build of Alpöge's Lean 4 archive for the Riemann Hypothesis completed without error using the pinned toolchain and Mathlib cache.",
+    "kind": "formal proof",
+    "level": "expert"
+  },
+  "arxiv:2611.37571": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "The authors prove tom Dieck's conjecture that the homotopy-theoretic equivariant complex bordism ring is generated by the image of the equivariant Pontryagin-Thom map and Euler classes for all compact abelian Lie groups.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2611.37187": {
+    "keep": false
+  },
+  "arxiv:2611.37178": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "The authors present a universal quantum particle sampling framework unifying bosonic, fermionic, and anyonic sampling and demonstrate that classically reproducing the resulting distribution is intractable.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2611.35799": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "The authors introduce SkyLadder for agent-driven research on exact search problems, applying it to find a certified lower bound of 25 for Kochen-Specker sets in three dimensions with Lean 4 verification.",
+    "kind": "formal proof",
+    "level": "expert"
+  },
+  "arxiv:2611.36789": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "The authors prove that every finite weakly reversible reaction network modeled with stochastic mass-action kinetics is positive recurrent on each communicating class, resolving Anderson and Kim's conjecture.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2611.37762": {
+    "keep": false
+  },
+  "arxiv:2611.36807": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "The authors investigate quantum channel imaginarity and its operational significance via state-based and Choi-based quantifiers, deriving a lower bound on the success probability of channel discrimination.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2611.36760": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "Using a group-theoretical identity, we obtain closed forms of the Gauss function for all rank-2 abelian p-groups, certain direct products, and modular p-groups.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2611.36795": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We present the first search for continuous gravitational waves from individual supermassive black hole binaries using angular-acceleration estimates derived from stellar proper-motion differences between Gaia DR2 and DR3.",
+    "kind": "new method",
+    "level": "advanced"
+  },
+  "arxiv:2611.35370": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove the conjectured formula for the box dimension of spiral trajectories of planar polynomial vector fields with a degenerate focus of type (m,n) for all odd m >= n >= 1 and integers k >= 1.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2611.37916": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We prove that, under a joint-undistillability condition, it is impossible to approximate even a single private bit arbitrarily well from any number of copies of a pair of finite-dimensional link states.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2611.35276": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove a conjectured converse to Kra's theorem for all Teichmuller spaces of punctured spheres and tori with possible exceptions coming from the ornithorynque Teichmuller curve.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2611.35134": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that the irrationality exponent of the logarithm of a positive real algebraic number a satisfies mu(log a) <= r(a) + 2, where r(a) is the rank of the multiplicative group generated by conjugate ratios.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2611.37753": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "Assuming the classical abc conjecture, we prove that every arithmetic progression of N integers with nonzero common difference contains O(sqrt(N)) squares uniformly.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2611.37494": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We show that bulk SrTiO3 supports an intrinsic acousto-roto-polar composite structural instability driven by anharmonic coupling between acoustic, oxygen-octahedra-rotation and polar phonons.",
+    "kind": "new method",
+    "level": "advanced"
+  },
+  "arxiv:2611.37453": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We construct a nonclassical generalized prime system for which the integer-counting function satisfies N(x) = x + O((log x)^beta), providing a counterexample to Beurling's conjecture.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2611.37180": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We prove a majorization law governing how Gaussian operations can redistribute locked non-Gaussian work on average, establishing a family of second laws for pure states.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2611.37184": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove a mixed weight formal linearity theorem for diagonal power endomorphisms of formal multiplicative groups over a complete discrete valuation ring.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2611.36915": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We define genus-one correlation functions for descendants in Landau-Ginzburg-Saito theory and prove they equal genus-one Gromov-Witten invariants on the projective line.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2611.36796": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that every connected simple graph of order at least three has an integer-antimagic spectrum consisting of all integers above its least admissible modulus.",
+    "kind": "new theorem",
+    "level": "advanced"
+  },
+  "arxiv:2611.37214": {
+    "keep": false
+  },
+  "arxiv:2611.37959": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We review how axion fermion couplings and the axion electric dipole moment coupling lead to observable oscillating torques and forces in paramagnetic or ferromagnetic mechanical quantum sensors.",
+    "kind": "survey",
+    "level": "advanced"
+  },
+  "arxiv:2611.35203": {
+    "keep": false
+  },
+  "arxiv:2611.36470": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We extend the sin^2-algorithm to cubic vectors with complex conjugate vectors and prove that the extended algorithm is eventually periodic for all non-totally-real cubic vectors.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2611.37059": {
+    "keep": false
+  },
+  "arxiv:2611.37930": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We study the polynomial description of Generalized Bicycle codes, derive a formula for the minimum distance in terms of polynomial weights, and prove a distance lower bound and equality in two parameter regimes.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2611.36175": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "For a smooth family of compact Kähler manifolds over a disk, we prove that all plurigenera of the fibers are constant under the good divisorial Zariski decomposition assumption, settling Siu's conjecture.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2611.36857": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We present TheoremV, an agentic framework using Lean 4 to automatically build complete proofs of end-to-end functional equivalence between large-scale RTL designs and high-level reference models.",
+    "kind": "formal proof",
+    "level": "expert"
+  },
+  "arxiv:2611.37843": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove a general lower bound for the minimum lambda-subfield distance of a linear code in terms of the minimum distances of C, its subfield subcode, and an associated Fq-linear code.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2611.35514": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that a specific cosine sequence expression is maximized at j=1 for distance-regular graphs, resolving a conjecture arising from Vallentin's work on Euclidean embeddings.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2611.36830": {
+    "keep": false
+  },
+  "arxiv:2611.37829": {
+    "keep": false
+  },
+  "arxiv:2611.35211": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "Using sharp Favard-type estimates on S^3, we prove that for even responses on SU(2), the optimal error using spins below k equals the full-sphere error for spherical harmonics of degrees below 2k.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2611.37953": {
+    "keep": false
+  },
+  "arxiv:2611.37781": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "Using Minkowski's densest lattice packing of octahedra, we derive the sharp bound on data qubits for three-dimensional toric codes and prove their memory costs.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "pl:PLwqRgr6k2nBZiaPg_8Ix_QRPEwWhquwGW": {
+    "keep": true,
+    "cat": "Russian",
+    "level": "A1",
+    "topic": "Russian grammar",
+    "q": 4
   }
 }
