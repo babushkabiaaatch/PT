@@ -828,7 +828,58 @@
     "summary": "A study in women with gynecologic cancer examined how spiritual well-being and perceived social support associate with psychological resilience.",
     "evidence": "human study"
   },
-  "_queue": {},
+  "_queue": {
+    "1rQEGKjcVEM": "Cool Stuff",
+    "AbNJtcEoqL8": "Cool Stuff",
+    "D8v98fhbeqM": "Goggins",
+    "j8Htz9szY2k": "Longevity",
+    "fNYD8c6VFiY": "Russian",
+    "UBs88us0kyY": "Cool Stuff",
+    "WwmJ5nMmigQ": "Cool Stuff",
+    "9_XXHNINX2c": "Goggins",
+    "t_T_GQ6Y3vY": "Longevity",
+    "gaoC1T68Tyo": "Russian",
+    "BHc2mwQvXSo": "Cool Stuff",
+    "tQxpdY8sWHM": "Cool Stuff",
+    "QxSad_4iS7o": "Goggins",
+    "3toaHFQvLPw": "Longevity",
+    "2hwIZgaWy4A": "Russian",
+    "--M1OGL2Fto": "Cool Stuff",
+    "lZ91bQu7C5M": "Cool Stuff",
+    "YPWrtPIBI3s": "Goggins",
+    "Mn6J1GSQhow": "Longevity",
+    "aQ-C_ox-QPI": "Russian",
+    "wNrIoVW6fjE": "Cool Stuff",
+    "mLmGlPxKiQg": "Cool Stuff",
+    "x1Q8CgDK_Nw": "Goggins",
+    "48zHnaszfRM": "Longevity",
+    "0KAuCejXqE0": "Russian",
+    "vHRJSS-BMbo": "Cool Stuff",
+    "SKu8wFIDAzk": "Cool Stuff",
+    "5R7C3_OdJlM": "Goggins",
+    "UGT7xOuiBls": "Longevity",
+    "Flpumt5vDtM": "Russian",
+    "b_1uI_HiyiA": "Cool Stuff",
+    "dHxhNl5RXsM": "Goggins",
+    "JGE99mnTA08": "Longevity",
+    "otNNdcTxikc": "Russian",
+    "HauLyx8CNSs": "Goggins",
+    "pxEnH00YcGY": "Longevity",
+    "jYan5HQc9a4": "Russian",
+    "Mge1wwQCwGU": "Goggins",
+    "iVgNzPg0iEU": "Longevity",
+    "EQWmbBETcp0": "Russian",
+    "9lR02SANpK8": "Goggins",
+    "yIVI_qdsBRk": "Longevity",
+    "uxQESqWFB70": "Russian",
+    "lSAifTGJKbs": "Goggins",
+    "8fJuGgmgK1Q": "Longevity",
+    "OGVoNn2mrOA": "Russian",
+    "nvOwrHUqkNo": "Goggins",
+    "Hq_h5ZmZviY": "Longevity",
+    "1jpY9Opbf_o": "Russian",
+    "c37oF4erOXE": "Goggins"
+  },
   "wbJ_Q1xsDHg": {
     "keep": true,
     "cat": "Longevity",
@@ -18669,7 +18720,8 @@
   },
   "W6qOZQLQ1Dk": {
     "keep": true,
-    "sum_fail": 2
+    "sum_fail": 2,
+    "miss": 1
   },
   "R4JQMJxx5Os": {
     "keep": false,
@@ -18832,7 +18884,7 @@
     "topic": "motivation mindset",
     "q": 4,
     "kind": "interview",
-    "miss": 1
+    "miss": 2
   },
   "0wYAlbjEJIw": {
     "keep": true,
@@ -23739,7 +23791,8 @@
     "cat": "Cool Stuff",
     "topic": "polarized light sugar water",
     "q": 5,
-    "kind": "other"
+    "kind": "other",
+    "sum_fail": 1
   },
   "hoh4TmPzu1w": {
     "keep": true,
@@ -44962,7 +45015,8 @@
     "cat": "Cool Stuff",
     "topic": "sidewinder missile warhead",
     "q": 5,
-    "kind": "explainer"
+    "kind": "explainer",
+    "sum_fail": 1
   },
   "mYcLuWHzfmE": {
     "keep": true,
@@ -50801,5 +50855,106 @@
     "level": "A1",
     "topic": "Russian grammar",
     "q": 4
+  },
+  "BoGyQvPYkoU": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "Stem Cell Reversal",
+    "q": 4,
+    "kind": "explainer"
+  },
+  "zfZ5mgR-F4E": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "Upper Intermediate Listening",
+    "q": 4,
+    "kind": "lesson",
+    "level": "B2"
+  },
+  "IsvnZsl7Xws": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "Mental Toughness",
+    "q": 3,
+    "kind": "compilation"
+  },
+  "BjHyF1ZGsKw": {
+    "keep": false
+  },
+  "yN7J1hlY7ew": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "Discipline and Excuses",
+    "q": 3,
+    "kind": "other"
+  },
+  "-8ZtZv1hwgQ": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "Outlive Book Summary",
+    "q": 3,
+    "kind": "explainer"
+  },
+  "1ulm8jedulo": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "Life Changing Motivation",
+    "q": 3,
+    "kind": "other"
+  },
+  "ES2vid-ogmQ": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "DNA Repair Mechanism",
+    "q": 4,
+    "kind": "interview"
+  },
+  "n55UbKlPyGw": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "Overcoming Hardship",
+    "q": 3,
+    "kind": "other"
+  },
+  "EdO_TMYdtXM": {
+    "keep": false
+  },
+  "CGACpaGbb8w": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "Solitary Discipline",
+    "q": 3,
+    "kind": "other"
+  },
+  "MiKqYbe6nKU": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "Cellular Longevity Science",
+    "q": 4,
+    "kind": "explainer"
+  },
+  "a_e4M6x1-ro": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "Motivational Compilation",
+    "q": 3,
+    "kind": "compilation"
+  },
+  "pl:PLb5nZiuzvKAE8HcxGj5ficvOKJXV-rx5V": {
+    "keep": true,
+    "cat": "Russian",
+    "level": "A1",
+    "topic": "beginner audio course",
+    "q": 4
+  },
+  "pl:PLHp58juPfsVzTk-iCWs1vl0sBqxfXrekz": {
+    "keep": true,
+    "cat": "Russian",
+    "level": "A1",
+    "topic": "visual beginner vocabulary",
+    "q": 4
+  },
+  "pl:PLt4ygjU3XRvaTDqSSRcxK3XKqWc3IJUS3": {
+    "keep": false
   }
 }
