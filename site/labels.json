@@ -828,58 +828,7 @@
     "summary": "A study in women with gynecologic cancer examined how spiritual well-being and perceived social support associate with psychological resilience.",
     "evidence": "human study"
   },
-  "_queue": {
-    "1rQEGKjcVEM": "Cool Stuff",
-    "AbNJtcEoqL8": "Cool Stuff",
-    "D8v98fhbeqM": "Goggins",
-    "j8Htz9szY2k": "Longevity",
-    "fNYD8c6VFiY": "Russian",
-    "UBs88us0kyY": "Cool Stuff",
-    "WwmJ5nMmigQ": "Cool Stuff",
-    "9_XXHNINX2c": "Goggins",
-    "t_T_GQ6Y3vY": "Longevity",
-    "gaoC1T68Tyo": "Russian",
-    "BHc2mwQvXSo": "Cool Stuff",
-    "tQxpdY8sWHM": "Cool Stuff",
-    "QxSad_4iS7o": "Goggins",
-    "3toaHFQvLPw": "Longevity",
-    "2hwIZgaWy4A": "Russian",
-    "--M1OGL2Fto": "Cool Stuff",
-    "lZ91bQu7C5M": "Cool Stuff",
-    "YPWrtPIBI3s": "Goggins",
-    "Mn6J1GSQhow": "Longevity",
-    "aQ-C_ox-QPI": "Russian",
-    "wNrIoVW6fjE": "Cool Stuff",
-    "mLmGlPxKiQg": "Cool Stuff",
-    "x1Q8CgDK_Nw": "Goggins",
-    "48zHnaszfRM": "Longevity",
-    "0KAuCejXqE0": "Russian",
-    "vHRJSS-BMbo": "Cool Stuff",
-    "SKu8wFIDAzk": "Cool Stuff",
-    "5R7C3_OdJlM": "Goggins",
-    "UGT7xOuiBls": "Longevity",
-    "Flpumt5vDtM": "Russian",
-    "b_1uI_HiyiA": "Cool Stuff",
-    "dHxhNl5RXsM": "Goggins",
-    "JGE99mnTA08": "Longevity",
-    "otNNdcTxikc": "Russian",
-    "HauLyx8CNSs": "Goggins",
-    "pxEnH00YcGY": "Longevity",
-    "jYan5HQc9a4": "Russian",
-    "Mge1wwQCwGU": "Goggins",
-    "iVgNzPg0iEU": "Longevity",
-    "EQWmbBETcp0": "Russian",
-    "9lR02SANpK8": "Goggins",
-    "yIVI_qdsBRk": "Longevity",
-    "uxQESqWFB70": "Russian",
-    "lSAifTGJKbs": "Goggins",
-    "8fJuGgmgK1Q": "Longevity",
-    "OGVoNn2mrOA": "Russian",
-    "nvOwrHUqkNo": "Goggins",
-    "Hq_h5ZmZviY": "Longevity",
-    "1jpY9Opbf_o": "Russian",
-    "c37oF4erOXE": "Goggins"
-  },
+  "_queue": {},
   "wbJ_Q1xsDHg": {
     "keep": true,
     "cat": "Longevity",
@@ -18721,7 +18670,7 @@
   "W6qOZQLQ1Dk": {
     "keep": true,
     "sum_fail": 2,
-    "miss": 1
+    "miss": 2
   },
   "R4JQMJxx5Os": {
     "keep": false,
@@ -50955,6 +50904,1001 @@
     "q": 4
   },
   "pl:PLt4ygjU3XRvaTDqSSRcxK3XKqWc3IJUS3": {
+    "keep": false
+  },
+  "1rQEGKjcVEM": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "bank encryption security",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "AbNJtcEoqL8": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "runaway truck ramps",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "D8v98fhbeqM": {
+    "keep": false
+  },
+  "u3A2DQmj71A": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "sauna cellular stress",
+    "q": 4,
+    "kind": "explainer"
+  },
+  "fNYD8c6VFiY": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "winter in russia",
+    "q": 4,
+    "kind": "lesson",
+    "level": "B1"
+  },
+  "UBs88us0kyY": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "string harmonics physics",
+    "q": 5,
+    "kind": "other"
+  },
+  "1YfUJDB1Mms": {
+    "keep": false
+  },
+  "KP46L1NnwsY": {
+    "keep": false
+  },
+  "Vm-IyfKKtfE": {
+    "keep": false
+  },
+  "gaoC1T68Tyo": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "winter in russia",
+    "q": 4,
+    "kind": "lesson",
+    "level": "B1"
+  },
+  "ZdIey0Ink_s": {
+    "keep": false
+  },
+  "WwmJ5nMmigQ": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "scientific notation explained",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "9_XXHNINX2c": {
+    "keep": false
+  },
+  "Z0Ti37AX7nc": {
+    "keep": false
+  },
+  "L3S5qkctHR0": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "fruit vocabulary beginner",
+    "q": 5,
+    "kind": "lesson",
+    "level": "A1"
+  },
+  "OmJ-4B-mS-Y": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "map of mathematics",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "mhd9FXYdf4s": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "trigonometry visualization",
+    "q": 5,
+    "kind": "lecture"
+  },
+  "npL3YQ1jtbw": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "pull up world record",
+    "q": 4,
+    "kind": "documentary"
+  },
+  "j8Htz9szY2k": {
+    "keep": false
+  },
+  "2hwIZgaWy4A": {
+    "keep": false
+  },
+  "MO-AExWdl4Q": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "calculus visualized",
+    "q": 5,
+    "kind": "lecture"
+  },
+  "BHc2mwQvXSo": {
+    "keep": false
+  },
+  "QxSad_4iS7o": {
+    "keep": false
+  },
+  "Sk5UR5rBWtE": {
+    "keep": false
+  },
+  "mtRWK_ExlcA": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "absolute beginner lessons",
+    "q": 5,
+    "kind": "lesson",
+    "level": "A1"
+  },
+  "tQxpdY8sWHM": {
+    "keep": false
+  },
+  "bLSLN96Gn-w": {
+    "keep": false
+  },
+  "YPWrtPIBI3s": {
+    "keep": false
+  },
+  "Ea6iwDRTsN4": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "lifespan vs healthspan",
+    "q": 4,
+    "kind": "explainer"
+  },
+  "aQ-C_ox-QPI": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "foreign language choice podcast",
+    "q": 4,
+    "kind": "talk",
+    "level": "B2"
+  },
+  "--M1OGL2Fto": {
+    "keep": false
+  },
+  "lZ91bQu7C5M": {
+    "keep": false
+  },
+  "x1Q8CgDK_Nw": {
+    "keep": false
+  },
+  "RTCP9JGWnHU": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "daily longevity habits",
+    "q": 4,
+    "kind": "explainer"
+  },
+  "3RKWVBrtA98": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "cognates and word roots",
+    "q": 5,
+    "kind": "lesson",
+    "level": "A2"
+  },
+  "-bc9EWhmDZg": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "math problem solving q&a",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "wNrIoVW6fjE": {
+    "keep": false
+  },
+  "5R7C3_OdJlM": {
+    "keep": false
+  },
+  "ANRyh4NLe0o": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "longevity science habits",
+    "q": 4,
+    "kind": "explainer"
+  },
+  "CN9eeTcLP6g": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "russian slang and curse words",
+    "q": 4,
+    "kind": "lesson",
+    "level": "B1"
+  },
+  "mLmGlPxKiQg": {
+    "keep": false
+  },
+  "vHRJSS-BMbo": {
+    "keep": false
+  },
+  "Mge1wwQCwGU": {
+    "keep": false
+  },
+  "t_T_GQ6Y3vY": {
+    "keep": false
+  },
+  "u8geIZJPUaA": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "intermediate vocabulary",
+    "q": 4,
+    "kind": "lesson",
+    "level": "B1"
+  },
+  "SKu8wFIDAzk": {
+    "keep": false
+  },
+  "gvck7ssg9dE": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "programmatic math visuals",
+    "q": 5,
+    "kind": "talk"
+  },
+  "79cZxTklb_4": {
+    "keep": false
+  },
+  "3toaHFQvLPw": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "receipt chemicals health",
+    "q": 4,
+    "kind": "explainer"
+  },
+  "YE2Wq27Da8Y": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "vocabulary challenge day 1",
+    "q": 4,
+    "kind": "lesson",
+    "level": "A1"
+  },
+  "b_1uI_HiyiA": {
+    "keep": false
+  },
+  "dHxhNl5RXsM": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "mental toughness discipline",
+    "q": 4,
+    "kind": "talk"
+  },
+  "8aH_sjNyQBk": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "healthspan vs lifespan",
+    "q": 4,
+    "kind": "explainer"
+  },
+  "nO1XMNWeiG0": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "everyday vocabulary",
+    "q": 4,
+    "kind": "lesson",
+    "level": "A1"
+  },
+  "HauLyx8CNSs": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "owning your life",
+    "q": 4,
+    "kind": "talk"
+  },
+  "Mn6J1GSQhow": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "AI in drug discovery",
+    "q": 4,
+    "kind": "talk"
+  },
+  "nw3MGvxslvE": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "essential vocabulary",
+    "q": 3,
+    "kind": "lesson",
+    "level": "A2"
+  },
+  "coqdWvGsmHg": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "biography resilience",
+    "q": 4,
+    "kind": "documentary"
+  },
+  "6-1qvNbirps": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "healthspan therapeutics business",
+    "q": 4,
+    "kind": "talk"
+  },
+  "LxwhbLArGEU": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "advanced phrases",
+    "q": 4,
+    "kind": "lesson",
+    "level": "C1"
+  },
+  "9lR02SANpK8": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "rules for toughness",
+    "q": 4,
+    "kind": "talk"
+  },
+  "66u6sHDdCyE": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "healthspan vs lifespan",
+    "q": 3,
+    "kind": "interview"
+  },
+  "0KAuCejXqE0": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "language learning discussion",
+    "q": 3,
+    "kind": "talk",
+    "level": "B1"
+  },
+  "lSAifTGJKbs": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "mindset and discipline",
+    "q": 4,
+    "kind": "talk"
+  },
+  "48zHnaszfRM": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "metformin longevity science",
+    "q": 4,
+    "kind": "explainer"
+  },
+  "SN3InAenusg": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "vocabulary test",
+    "q": 4,
+    "kind": "lesson",
+    "level": "A1"
+  },
+  "nvOwrHUqkNo": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "overcoming limiting beliefs",
+    "q": 4,
+    "kind": "talk",
+    "sum_fail": 1
+  },
+  "SJzPkVeeaY8": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "gene therapy healthspan",
+    "q": 5,
+    "kind": "talk"
+  },
+  "IUAih9R-jUw": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "simple words ASMR",
+    "q": 3,
+    "kind": "lesson",
+    "level": "A1"
+  },
+  "c37oF4erOXE": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "rapid personal transformation",
+    "q": 4,
+    "kind": "talk"
+  },
+  "UGT7xOuiBls": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "sedentary lifestyle risks",
+    "q": 4,
+    "kind": "explainer"
+  },
+  "Flpumt5vDtM": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "core words and phrases",
+    "q": 3,
+    "kind": "lesson",
+    "level": "A1"
+  },
+  "GZQ17-w-S8w": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "endurance mindset documentary",
+    "q": 5,
+    "kind": "documentary"
+  },
+  "JGE99mnTA08": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "healthy aging habits",
+    "q": 4,
+    "kind": "explainer"
+  },
+  "otNNdcTxikc": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "language learning habits",
+    "q": 4,
+    "kind": "lesson",
+    "level": "B2"
+  },
+  "bURobeXDqVE": {
+    "keep": false
+  },
+  "Y2TxaPleh4c": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "Japanese longevity secrets",
+    "q": 3,
+    "kind": "explainer"
+  },
+  "jYan5HQc9a4": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "cultural discussion history",
+    "q": 4,
+    "kind": "talk",
+    "level": "B2"
+  },
+  "LNsMT7NxKqY": {
+    "keep": false
+  },
+  "Qp9Qo6Uzf0U": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "bone strain longevity study",
+    "q": 4,
+    "kind": "explainer"
+  },
+  "EQWmbBETcp0": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "food and drink vocabulary",
+    "q": 4,
+    "kind": "lesson",
+    "level": "B1"
+  },
+  "MNt-7aypBFY": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "muscle as longevity organ",
+    "q": 4,
+    "kind": "explainer"
+  },
+  "uxQESqWFB70": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "fluency without translation",
+    "q": 4,
+    "kind": "lesson",
+    "level": "B1"
+  },
+  "pxEnH00YcGY": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "masterclass healthy aging",
+    "q": 4,
+    "kind": "interview"
+  },
+  "OGVoNn2mrOA": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "efficient learning methods",
+    "q": 4,
+    "kind": "lesson",
+    "level": "B1"
+  },
+  "iVgNzPg0iEU": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "lifestyle factors in aging",
+    "q": 4,
+    "kind": "talk"
+  },
+  "1jpY9Opbf_o": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "literature and listening",
+    "q": 4,
+    "kind": "lesson",
+    "level": "B1"
+  },
+  "yIVI_qdsBRk": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "anti-aging research overview",
+    "q": 3,
+    "kind": "explainer"
+  },
+  "8fJuGgmgK1Q": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "astaxanthin longevity benefits",
+    "q": 3,
+    "kind": "explainer"
+  },
+  "Hq_h5ZmZviY": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "mitochondrial peptide science",
+    "q": 4,
+    "kind": "explainer"
+  },
+  "Qhn7X4RrTI8": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "preventing chronic disease",
+    "q": 4,
+    "kind": "interview"
+  },
+  "ckTKeSbiVBE": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "healthspan improvement framework",
+    "q": 4,
+    "kind": "explainer"
+  },
+  "180DInDWERg": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "science of healthspan",
+    "q": 4,
+    "kind": "explainer"
+  },
+  "arxiv:2612.03391": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "The authors settle the question of non-monotonicity for closed convexity of neural codes, establishing the exact sharp threshold at $n = 5$ neurons.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.04353": {
+    "keep": true,
+    "cat": "AI",
+    "summary": "This work introduces a fast and accurate Lipschitz estimation method for large feedforward networks by reformulating the semidefinite program into an explicit recursive form.",
+    "kind": "new method",
+    "level": "advanced"
+  },
+  "arxiv:2612.03850": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "The authors resolve the simulation cost problem for Carleman-linearized nonlinear dynamics by writing the lifted evolution as a contour integral of resolvents.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.01403": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "For convex decay kernels, the authors prove that equilibrium strategy vectors in market impact games are nonnegative at and above universal cost levels, settling prior conjectures.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.02353": {
+    "keep": false
+  },
+  "arxiv:2612.03291": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "By reducing Recamán's sequence growth to a game on plus-minus-one walks, the authors prove the upper bound limit superior of $a(n)/n^2$ is at most $3/26$.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.03587": {
+    "keep": false
+  },
+  "arxiv:2612.04211": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "The authors propose an exact formula for the superconformal index of the six-dimensional $(2,0)$ theory on M5-branes as a single explicit sum over nested Young diagrams.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2611.39372": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "The authors study optimal transport for order statistics and risk portfolios under dependence uncertainty, deriving sharp upper and lower bounds for monotone costs and risk measures.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2611.41820": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "The authors present a self-hosted, time-budgeted LLM agent harness using an open-weight model for Lean proof refactoring without problem-specific prompts.",
+    "kind": "new method",
+    "level": "advanced"
+  },
+  "arxiv:2612.02528": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "The authors prove that the unit ball is always the unique maximizer for Erdős's distance-product volume problem in every dimension $d \\ge 3$.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.03445": {
+    "keep": false
+  },
+  "arxiv:2612.04308": {
+    "keep": false
+  },
+  "arxiv:2611.38974": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "The authors develop a semiparametric framework using intraday return curves to forecast extreme conditional Value-at-Risk and Expected Shortfall under functional location-scale models.",
+    "kind": "new method",
+    "level": "advanced"
+  },
+  "arxiv:2612.01141": {
+    "keep": false
+  },
+  "arxiv:2612.02288": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We extend the Delaunay realizability theory of hyperelliptic Riemann surfaces to every genus g >= 2, proving that the face inequalities of the circle-pattern system follow from vertex equations and positivity.",
+    "kind": "new theorem",
+    "level": "advanced"
+  },
+  "arxiv:2612.03353": {
+    "keep": false
+  },
+  "arxiv:2612.04213": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We prove that homogeneous Hamiltonian operators of arbitrary order can be factorized with respect to flat coordinates of a linear connection, solving a decades-old conjecture posed by O. Mokhov in 1998.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2611.35922": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We characterize dynamic risk measures induced by BSDEs directly through their leveled acceptance families, showing time-consistency corresponds to a decomposition across intermediate dates without conditional constancy.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2611.41529": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We give a machine-checked account in Lean 4 of depth-constrained cost accounting for Grover attacks on AES and SHA-2, proving that parallelism never reduces total work.",
+    "kind": "formal proof",
+    "level": "expert"
+  },
+  "arxiv:2612.04223": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that every graph with no K_7^- minor is six-colourable, settling a conjecture of Norin and Totschnig.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.03879": {
+    "keep": false
+  },
+  "arxiv:2612.04212": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We propose an exact formula for the superconformal index on S^1 x S^5 of the 6d N=(2,0) theory on N M5-branes as an elementary prefactor times a sum over nested Young diagrams.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.01659": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We study robust superhedging with proportional transaction costs and bounded stock positions, proving an exact finite endpoint representation and a finite-horizon recursion.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2611.40707": {
+    "keep": false
+  },
+  "arxiv:2612.02797": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We reduce Stembridge's conjecture to products of 1+s_i and prove the conjecture for two-row partitions using a diagrammatic approach.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.03206": {
+    "keep": false
+  },
+  "arxiv:2612.03733": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We establish a generalization of the positive energy theorem for n-dimensional asymptotically flat spin initial data sets by replacing pointwise energy conditions with integral conditions.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2611.41694": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We develop a general asymptotic diversification theory for Value-at-Risk in heterogeneous portfolios, showing that V@R is superadditive, additive, or subadditive depending on the tail index alpha.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.02057": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We present an executable semantic framework for general fault trees in the Lean 4 interactive theorem prover, supporting AND, OR, NOT, NAND, and NOR gates.",
+    "kind": "formal proof",
+    "level": "expert"
+  },
+  "arxiv:2612.02430": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We develop an elementary graph embedding method and prove that the k-colour Ramsey number of every graph with n vertices and maximum degree Delta is at most 2 to the c_k Delta times n, resolving a longstanding conjecture.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.03174": {
+    "keep": false
+  },
+  "arxiv:2612.03563": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove sharp norm estimates for the operators tan Theta and tan Theta squared in subspace perturbation theory, extending previous trigonometric bounds beyond the standard operator norm.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2611.40394": {
+    "keep": false
+  },
+  "arxiv:2611.40661": {
+    "keep": false
+  },
+  "arxiv:2612.02285": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We study the structure of minimal counterexamples to the Cerny conjecture and prove that maximal subgroups of the distinguished 0-minimal ideal are nontrivial and act faithfully and primitively.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.04280": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We show that catalytic P systems with one membrane and a single catalyst generate every recursively enumerable set of vectors of natural numbers, refuting a long-standing conjecture.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.03342": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We study finite bare oscillator cutoffs in the spinful Holstein model, proving volume-uniform local cutoff estimates, cutoff-uniform exponential clustering, and thermodynamic-limit statements.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2611.39301": {
+    "keep": false
+  },
+  "arxiv:2611.39625": {
+    "keep": false
+  },
+  "arxiv:2612.01414": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "Using computer assistance and satisfiability solvers, we prove that Conway's thrackle conjecture holds for all graphs with at most 16 vertices, establishing an upper bound of 5n over 4.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.04222": {
+    "keep": false
+  },
+  "arxiv:2612.03193": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We study real-time dynamics of a pure 2 plus 1 dimensional Z2 gauge theory on 80 sites using 63 superconducting qubits, demonstrating a finite-time crossover in string persistence.",
+    "kind": "other",
+    "level": "expert"
+  },
+  "arxiv:2612.04096": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We characterize stock return correlation matrix increments using market-neutral risk factors and propose a stochastic volatility model driven by the volatility of these risk factors.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2611.37210": {
+    "keep": false
+  },
+  "arxiv:2612.03970": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove the strong and inverse Littlewood conjectures, improving the asymptotic lower bound for $L^1$ norms of character sums and characterizing sets with small norms.",
+    "kind": "new theorem",
+    "level": "advanced"
+  },
+  "arxiv:2612.04178": {
+    "keep": false
+  },
+  "arxiv:2612.03121": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We provide conditions for the extended Chen-Yang volume conjecture to hold under gluing operations and prove it for two infinite families of closed 3-manifolds.",
+    "kind": "new theorem",
+    "level": "advanced"
+  },
+  "arxiv:2612.02996": {
+    "keep": false
+  },
+  "arxiv:2611.36634": {
+    "keep": false
+  },
+  "arxiv:2612.03757": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We determine the Hausdorff dimension for three classes of fractal interpolation surfaces and show that it equals their Minkowski dimension under explicit nondegeneracy conditions.",
+    "kind": "new theorem",
+    "level": "advanced"
+  },
+  "arxiv:2612.04148": {
+    "keep": false
+  },
+  "arxiv:2612.02945": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We establish rigorous bounds on transport modes for causal relativistic dissipative hydrodynamic models by analyzing their polynomial spectral curves.",
+    "kind": "new theorem",
+    "level": "advanced"
+  },
+  "arxiv:2612.02801": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We develop a utility-free cooperative framework using fuzzy Arrow-Debreu coalitional games to resolve the circular pricing problem in defaultable insurance.",
+    "kind": "theory",
+    "level": "advanced"
+  },
+  "arxiv:2611.36994": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We use colored operads, algebras, and factorization algebras to investigate semantics-preserving translation from a subset of C++ to Lean.",
+    "kind": "new method",
+    "level": "expert"
+  },
+  "arxiv:2612.03642": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We settle Conjecture 4.5 on the weak Hurwitz stability of extended Turán expressions of Bessel polynomials using differential-algebraic and probabilistic proofs.",
+    "kind": "new theorem",
+    "level": "advanced"
+  },
+  "arxiv:2612.03696": {
+    "keep": false
+  },
+  "arxiv:2612.04216": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We present the first next-to-next-to-leading-order QCD calculation of the doubly virtual $\\gamma^*\\gamma^*\\to\\pi^0$ transition form factor at leading twist.",
+    "kind": "new theorem",
+    "level": "advanced"
+  },
+  "arxiv:2612.02489": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We introduce a generalized Cox-Ross-Rubinstein binomial tree imposing a geometric-center condition that eliminates sawtooth pricing errors for both even and odd periods.",
+    "kind": "new method",
+    "level": "advanced"
+  },
+  "arxiv:2612.00953": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We prove that countable unions of prefix-independent positional $\\mathbf{\\Pi}^0_3$ objectives are uniformly positional on all set-sized arenas.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.03591": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We resolve an extremal problem by Eggleton and Erdős on zero-sum free subset sums in finite abelian groups, establishing the exact minimum and characterizing all extremal sets.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.03658": {
+    "keep": false
+  },
+  "arxiv:2612.04127": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We derive a relativistic tensor virial identity and cosmological tensor virial theorem in FLRW spacetimes for spatially localized systems without requiring stationarity or periodicity.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.04031": {
+    "keep": false
+  },
+  "arxiv:2612.00750": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We introduce Group Evolution, a multi-agent system where proposed results must pass a machine check and peer review, ranking first on TCSExam-Lite.",
+    "kind": "new method",
+    "level": "expert"
+  },
+  "arxiv:2612.03082": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We provide a new proof of strong density admissibility for the multiple-conclusion hypersequent calculus of involutive uninorm logic using a separation theorem for contraction residues.",
+    "kind": "new proof",
+    "level": "expert"
+  },
+  "arxiv:2612.03562": {
+    "keep": false
+  },
+  "arxiv:2612.04092": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We compute the l = m = 2 r-mode in full general relativity for uniformly rotating cold and hot newborn neutron stars across various matter models.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.03885": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We discuss pricing two-asset European knockout options using eigenfunction expansions adapted to boundary shapes within the Black-Scholes framework.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.00494": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We present LeanExplore Bench, a benchmark of 3,200 queries evaluating search engines indexing Lean 4 declarations.",
+    "kind": "benchmark",
+    "level": "advanced"
+  },
+  "arxiv:2612.02401": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that the principal stratum of holomorphic Abelian differentials is not an orbifold K(pi, 1) for genus at least 3 using Abel-Jacobi coverings and Smith theory.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.03556": {
+    "keep": false
+  },
+  "arxiv:2612.03976": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We derive local obstructions to deforming a circular magnetic axis for quasi-axisymmetric magnetohydrostatic equilibria near a circular axis.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.02021": {
+    "keep": false
+  },
+  "arxiv:2611.40111": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We present the Token Hypothesis, a memory-efficient fine-tuning procedure backed by a Neural Tangent Kernel analysis proving token position bottlenecks.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "pl:PLGdv6n6MLeFP6zC1_uoFarwsLdgGBrmov": {
+    "keep": true,
+    "cat": "Russian",
+    "level": "B1",
+    "topic": "listening practice",
+    "q": 4
+  },
+  "pl:PLiKbUswQAt9GebAKPxJJxiq9pLSk_NNq_": {
+    "keep": false
+  },
+  "pl:PLxCFn5-t8kLXoLPKuSQibRMLTqvLDualM": {
+    "keep": false
+  },
+  "pl:PLOw0NiIFQFDzPCS6oTOakelXUrTJL26J6": {
     "keep": false
   }
 }
