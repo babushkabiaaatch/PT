@@ -44577,7 +44577,8 @@
     "cat": "Cool Stuff",
     "topic": "seed ballistic dispersal physics",
     "q": 5,
-    "kind": "explainer"
+    "kind": "explainer",
+    "sum_fail": 1
   },
   "79rYbkTi4fs": {
     "keep": true,
@@ -44965,7 +44966,7 @@
     "topic": "sidewinder missile warhead",
     "q": 5,
     "kind": "explainer",
-    "sum_fail": 1
+    "sum_fail": 2
   },
   "mYcLuWHzfmE": {
     "keep": true,
@@ -51111,7 +51112,8 @@
     "topic": "russian slang and curse words",
     "q": 4,
     "kind": "lesson",
-    "level": "B1"
+    "level": "B1",
+    "sum_fail": 1
   },
   "mLmGlPxKiQg": {
     "keep": false
@@ -51900,5 +51902,643 @@
   },
   "pl:PLOw0NiIFQFDzPCS6oTOakelXUrTJL26J6": {
     "keep": false
+  },
+  "Oqy4_bW0oQ0": {
+    "keep": false,
+    "why": "not embeddable"
+  },
+  "lhI52BbDhNE": {
+    "keep": false,
+    "why": "not embeddable"
+  },
+  "2xupbb_ULxg": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "AI math proofs",
+    "q": 4,
+    "kind": "explainer"
+  },
+  "l2xhfM7xvnU": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "historical chemistry experiments",
+    "q": 5,
+    "kind": "other"
+  },
+  "MVuGXvqk1Ng": {
+    "keep": false
+  },
+  "69dViygYEyI": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "fitness and endurance",
+    "q": 4,
+    "kind": "talk"
+  },
+  "8hwMFk6xngQ": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "AI language learning",
+    "q": 3,
+    "kind": "lesson",
+    "level": "A1"
+  },
+  "aVmO0pDtQPg": {
+    "keep": false
+  },
+  "dlncVYRvcSc": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "soft matter physics",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "owx2-AW-qn0": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "Goggins background story",
+    "q": 3,
+    "kind": "documentary"
+  },
+  "JukDmSSG9t4": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "lifespan and anti-aging",
+    "q": 4,
+    "kind": "talk"
+  },
+  "gdz1UyKH7IA": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "russian alphabet",
+    "q": 4,
+    "kind": "lesson",
+    "level": "A1"
+  },
+  "iBtZqe6orus": {
+    "keep": false
+  },
+  "UBX2QQHlQ_I": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "math comedy routine",
+    "q": 4,
+    "kind": "talk"
+  },
+  "S4vtCGAY32c": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "Goggins life story",
+    "q": 3,
+    "kind": "documentary"
+  },
+  "ZrFMc_g33C0": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "health and wellness",
+    "q": 3,
+    "kind": "talk"
+  },
+  "fjJtqjFLeE4": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "russian pronunciation",
+    "q": 4,
+    "kind": "lesson",
+    "level": "A1"
+  },
+  "SOgn6J12NWE": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "geometry puzzle",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "44KdIPVropw": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "logical puzzles",
+    "q": 4,
+    "kind": "explainer"
+  },
+  "__5mH5qooMY": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "discipline advice",
+    "q": 4,
+    "kind": "talk"
+  },
+  "svdww-tW3Ys": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "age reversal timelines",
+    "q": 4,
+    "kind": "talk",
+    "sum_fail": 1
+  },
+  "7CpEZdFeJWc": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "russian alphabet",
+    "q": 3,
+    "kind": "lesson",
+    "level": "A1"
+  },
+  "34detVy-Hiw": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "mathematical mistakes",
+    "q": 5,
+    "kind": "talk"
+  },
+  "_Iordv5jDmU": {
+    "keep": false
+  },
+  "bal5IvkXUpk": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "motivational speech",
+    "q": 3,
+    "kind": "talk"
+  },
+  "nqNosR3yw2s": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "nutrition and aging",
+    "q": 3,
+    "kind": "talk"
+  },
+  "SuorIkXE67c": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "russian alphabet",
+    "q": 3,
+    "kind": "lesson",
+    "level": "A1"
+  },
+  "Dkp3PuYlRv4": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "jigsaw puzzle algorithms",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "N4uOVkqp5R0": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "math puzzle solution",
+    "q": 4,
+    "kind": "explainer"
+  },
+  "XaOLzupe05w": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "mental barrier psychology",
+    "q": 4,
+    "kind": "talk"
+  },
+  "Kog2vdEpEs8": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "cellular reprogramming",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "PLjQyaIPmzs": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "russian pronunciation",
+    "q": 4,
+    "kind": "lesson",
+    "level": "A1"
+  },
+  "Gtj9VjTmTek": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "mental toughness dialogue",
+    "q": 4,
+    "kind": "talk"
+  },
+  "WkH43RI5wKI": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "age reversal science",
+    "q": 4,
+    "kind": "talk"
+  },
+  "ZrOf2RoA5-0": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "russian alphabet",
+    "q": 4,
+    "kind": "lesson",
+    "level": "A1"
+  },
+  "hY05pb53Y3c": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "building willpower",
+    "q": 4,
+    "kind": "talk"
+  },
+  "a4mBa09Fk_A": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "economics of longevity",
+    "q": 3,
+    "kind": "explainer"
+  },
+  "CAtllF0FxCE": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "russian alphabet",
+    "q": 4,
+    "kind": "lesson",
+    "level": "A1"
+  },
+  "ON1UMstGjjE": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "work ethic motivation",
+    "q": 4,
+    "kind": "talk"
+  },
+  "873ANQ0cw9Y": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "aging reversal pill",
+    "q": 4,
+    "kind": "explainer"
+  },
+  "A4jyfavZ_gE": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "russian alphabet",
+    "q": 4,
+    "kind": "lesson",
+    "level": "A1"
+  },
+  "aVg7kDM5PKA": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "motivational story",
+    "q": 3,
+    "kind": "talk"
+  },
+  "1Z1xMFcGp2o": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "longevity supplements NMN",
+    "q": 4,
+    "kind": "talk"
+  },
+  "nO6msDaZhqU": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "russian alphabet",
+    "q": 4,
+    "kind": "lesson",
+    "level": "A1"
+  },
+  "-6bDk7vd3f8": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "exceptional mindset",
+    "q": 4,
+    "kind": "talk",
+    "sum_fail": 1
+  },
+  "-C99dLLgDzw": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "reverse aging stem cells",
+    "q": 4,
+    "kind": "talk"
+  },
+  "79iInIb0eTk": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "russian alphabet",
+    "q": 4,
+    "kind": "lesson",
+    "level": "A1"
+  },
+  "FNby4Ybj9gk": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "Goggins profile",
+    "q": 3,
+    "kind": "documentary"
+  },
+  "sPlRusIdOGo": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "immortality experiment",
+    "q": 5,
+    "kind": "documentary",
+    "sum_fail": 1
+  },
+  "HF9MyGXAwaA": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "cellular aging clock",
+    "q": 4,
+    "kind": "explainer"
+  },
+  "6dlIF8sSugY": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "science of longevity",
+    "q": 4,
+    "kind": "talk",
+    "sum_fail": 1
+  },
+  "Eb3CZ_HDSqY": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "age reversal future",
+    "q": 4,
+    "kind": "talk"
+  },
+  "gLSqit5UP-w": {
+    "keep": false
+  },
+  "C1MqtP_B-ho": {
+    "keep": false
+  },
+  "ic2zKdO4E1k": {
+    "keep": false
+  },
+  "Eu0GksWf5pI": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "reversing aging clock",
+    "q": 4,
+    "kind": "talk"
+  },
+  "arxiv:2612.06271": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We disprove a conjecture by Minh and Vu by showing that adjoining minimal generators of a symbolic power to the power of an edge ideal can increase Castelnuovo-Mumford regularity by an unbounded amount.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.06157": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We introduce MedLean, a two-stage Lean 4 framework investigating whether formal medical verification can be revived alongside multimodal large language models as an interactive safety world model.",
+    "kind": "formal proof",
+    "level": "advanced"
+  },
+  "arxiv:2612.05168": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "This study investigates quantum best arm identification in the multi-armed bandit model with limited rounds of adaptivity, establishing lower bounds and algorithms.",
+    "kind": "new method",
+    "level": "advanced"
+  },
+  "arxiv:2612.02999": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "This study proposes a generalized skewed distribution based on a scale mixture of normals with exponential GARCH dynamics for joint Value-at-Risk and Expected Shortfall forecasting.",
+    "kind": "theory",
+    "level": "advanced"
+  },
+  "arxiv:2612.05016": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We proved in Lean 4 when endpoint ceiling checks certify a whole constant-rate ascent and built an interval-arithmetic scorer on these theorems to audit four open-source decompression codes.",
+    "kind": "formal proof",
+    "level": "expert"
+  },
+  "arxiv:2612.05732": {
+    "keep": false
+  },
+  "arxiv:2612.05687": {
+    "keep": true,
+    "cat": "AI",
+    "summary": "We introduce the provenance hypergraph as a system-agnostic abstraction for automated discovery system search traces to locate search pathologies and motivate targeted fixes.",
+    "kind": "new method",
+    "level": "advanced"
+  },
+  "arxiv:2612.06198": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We prove that public-key encryption with classical keys cannot exist in the quantum-accessible random oracle model, even with imperfect correctness and quantum ciphertexts.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2611.39297": {
+    "keep": false
+  },
+  "arxiv:2611.41065": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We present a formalization of dynamic time warping in Lean 4 with mathlib, covering warping paths, dynamic-programming recurrence correctness, and basic mathematical properties.",
+    "kind": "formal proof",
+    "level": "expert"
+  },
+  "arxiv:2612.04870": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove a strong lower bound for line graphs that confirms the first Randic conjecture and disproves two claw-free Randic conjectures.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.05634": {
+    "keep": false
+  },
+  "arxiv:2612.04660": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We carry out the program of grounding Bosonic topology on many-body symmetries without assuming dynamic or thermodynamic stability, defining seven symmetry classes.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2611.38922": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "This work considers the model-free lower-bound problem for a Bermudan option exercisable on any of N dates into payoffs of linear growth or less, convex from the second date onward.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2611.39150": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We derive three consequences of the separation of Kolmogorov-Loveland randomness from Martin-Lof randomness, showing that KL-randomness depends on the base in which a real number is written.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.05309": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove the generalized Franchetta conjecture in codimension 3 and 4 for double EPW sextics, providing a new proof for the Beauville-Voisin conjecture.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.06231": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We introduce Path Grammars, a rewriting system where derivations follow a stack-controlled path traversing a phrase-structure tree, and prove they derive unlabelled derivations.",
+    "kind": "new theorem",
+    "level": "advanced"
+  },
+  "arxiv:2612.06046": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We design an improved quantum factoring algorithm for integers with Jacobi symbols that requires half as many qubits and Toffoli gates.",
+    "kind": "new method",
+    "level": "advanced"
+  },
+  "arxiv:2612.03947": {
+    "keep": false
+  },
+  "arxiv:2612.03912": {
+    "keep": false
+  },
+  "arxiv:2612.04427": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We give a deterministic algorithm running in subexponential time for the Exact Matching problem on general graphs.",
+    "kind": "new method",
+    "level": "expert"
+  },
+  "arxiv:2612.06192": {
+    "keep": false
+  },
+  "arxiv:2612.04787": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We develop a novel grading method connecting algebraization and direct analytic methods for quasi-exact solvability, deriving necessary and sufficient linear conditions.",
+    "kind": "new method",
+    "level": "expert"
+  },
+  "arxiv:2612.01811": {
+    "keep": false
+  },
+  "arxiv:2612.06013": {
+    "keep": false
+  },
+  "arxiv:2612.06070": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We deduce the Birch--Tate conjecture and rank-zero Lichtenbaum formulas for totally real number fields, and prove the Coates--Sinnott equality.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.06172": {
+    "keep": false
+  },
+  "arxiv:2612.06317": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We realize the Hubbard-Holstein model on a superconducting quantum processor and observe electron mobility suppression triggered by entanglement and monitoring.",
+    "kind": "new method",
+    "level": "expert"
+  },
+  "arxiv:2611.40813": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We develop a probabilistic representation of the asset price distribution in the SABR model by reducing stochastic differential equations to an auxiliary diffusion.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.05755": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We present an ACL2 backend for Aeneas and use it to formally verify RustCrypto's fixsliced AES-128 implementation against the ACL2 specification.",
+    "kind": "formal proof",
+    "level": "expert"
+  },
+  "arxiv:2612.05960": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that every spectrally stable planar Newtonian four-body circular relative equilibrium of positive masses is generated by a strictly convex central configuration, without symmetry or mass restrictions.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.06101": {
+    "keep": false
+  },
+  "arxiv:2612.06300": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We investigate what classical information-theoretic properties of randomized measurement records reveal about the underlying quantum state, focusing on the Shannon entropy to probe entanglement and quantum criticality.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2611.40635": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We find the exact asymptotics of ruin probabilities for an insurance company investing in a risky asset governed by a geometric Brownian motion and a Lévy process when the initial capital tends to infinity.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.03091": {
+    "keep": false
+  },
+  "arxiv:2612.04977": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that for complex modulus phi = -1/7, the middle cohomology of a Hulek-Verrill threefold quotient splits over Q into two orthogonal Hodge planes whose Galois representations match level-14 newforms.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.05869": {
+    "keep": false
+  },
+  "arxiv:2612.06051": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We study the tetracritical regime of the nonlinear sigma model on the real Stiefel manifold SO(5)/SO(2) in d = 2 + epsilon dimensions, deriving quasiparticle masses to characterize symmetry breaking.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2611.39911": {
+    "keep": false
+  },
+  "arxiv:2612.03069": {
+    "keep": false
+  },
+  "arxiv:2612.04804": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove Kanade, Russell, Tsuchioka, and Warnaar's endpoint Hall-Littlewood conjectures by encoding CMPP partitions into interval multisets via the RSK algorithm.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.05757": {
+    "keep": false
+  },
+  "arxiv:2612.05970": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We compute the exact horizon electromagnetic data for the genuine Kerr-Bertotti-Robinson spacetime, obtaining magnetic and electric fluxes in closed form proportional to the Hawking temperature.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2611.38328": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We extend the El Kaissi settlement model to directed graphons to assess settlement risk and show that equilibria of Sparsemax-Dirichlet networks approach the graphon equilibrium under bounded kernels.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.00078": {
+    "keep": false
+  },
+  "pl:PLTKPS3RgewKuOZ-pPmZWUNlCTo7F2bas2": {
+    "keep": true,
+    "cat": "Russian",
+    "level": "Mixed",
+    "topic": "grammar shadowing practice",
+    "q": 4
+  },
+  "pl:PLDtK39gvZnpOCiqco8RcBBlDlugIcF7pf": {
+    "keep": true,
+    "cat": "Russian",
+    "level": "A1",
+    "topic": "beginner grammar lessons",
+    "q": 4
   }
 }
