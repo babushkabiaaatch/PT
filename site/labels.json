@@ -1350,7 +1350,8 @@
     "topic": "discipline over motivation",
     "q": 2,
     "kind": "compilation",
-    "sum_fail": 1
+    "sum_fail": 1,
+    "miss": 1
   },
   "xhuZbXJSO_0": {
     "keep": true,
@@ -20746,7 +20747,8 @@
     "cat": "Goggins",
     "topic": "David Goggins documentary",
     "q": 4,
-    "kind": "documentary"
+    "kind": "documentary",
+    "miss": 1
   },
   "f9BOrNO46Vo": {
     "keep": true,
@@ -52117,7 +52119,8 @@
     "cat": "Goggins",
     "topic": "mental toughness dialogue",
     "q": 4,
-    "kind": "talk"
+    "kind": "talk",
+    "miss": 1
   },
   "WkH43RI5wKI": {
     "keep": true,
@@ -52539,6 +52542,604 @@
     "cat": "Russian",
     "level": "A1",
     "topic": "beginner grammar lessons",
+    "q": 4
+  },
+  "l3sajAsP5Us": {
+    "keep": false,
+    "why": "not embeddable"
+  },
+  "C_mGnxHzhwU": {
+    "keep": false,
+    "why": "not embeddable"
+  },
+  "Iv293b0fy_o": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "mathematical gaps and numbers",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "Txv7V_nY2eg": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "Einstein special relativity",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "NawYPbNbNXU": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "David Goggins mental toughness",
+    "q": 4,
+    "kind": "talk"
+  },
+  "uSbxouZ7PkQ": {
+    "keep": false
+  },
+  "0dGGthA1OYU": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "Russian grammar basics",
+    "q": 5,
+    "kind": "lesson",
+    "level": "A1"
+  },
+  "uBk-Wst_7aA": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "universe forces and physics",
+    "q": 4,
+    "kind": "documentary"
+  },
+  "fRa8gDCBTLE": {
+    "keep": false
+  },
+  "s-pqTOH9mTs": {
+    "keep": false
+  },
+  "z_OCY59GJBM": {
+    "keep": false
+  },
+  "APJZuqP8fzg": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "beginner Russian weather words",
+    "q": 4,
+    "kind": "lesson",
+    "level": "A1"
+  },
+  "dQhbvJPNNNo": {
+    "keep": false
+  },
+  "E1q-MkNsRSY": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "muon g-2 particle physics",
+    "q": 5,
+    "kind": "lecture"
+  },
+  "mmLUdp7e-7s": {
+    "keep": false
+  },
+  "ysTn16NwxW8": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "VO2 max cardiovascular strategy",
+    "q": 4,
+    "kind": "explainer"
+  },
+  "vjjI8ViCQmQ": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "advanced Russian proverbs",
+    "q": 5,
+    "kind": "lesson",
+    "level": "B2"
+  },
+  "-fg-Dtaa0A0": {
+    "keep": false
+  },
+  "3xw_uhYsunE": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "VO2 max and longevity",
+    "q": 4,
+    "kind": "explainer"
+  },
+  "N3pnQw9Ldps": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "easy Russian short stories",
+    "q": 5,
+    "kind": "lesson",
+    "level": "A1"
+  },
+  "ufmB41jjqFY": {
+    "keep": false
+  },
+  "jj7pViDBfss": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "comprehensible Russian podcast",
+    "q": 4,
+    "kind": "lesson",
+    "level": "B1"
+  },
+  "n7_8i1sztYI": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "polarized training mitochondria",
+    "q": 4,
+    "kind": "explainer"
+  },
+  "7m-sg-2SOn4": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "Russian alphabet for beginners",
+    "q": 5,
+    "kind": "lesson",
+    "level": "A1"
+  },
+  "ltlKnI_lVxQ": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "zone 2 cardio HIIT workout",
+    "q": 4,
+    "kind": "workout"
+  },
+  "W7e_XfApcLY": {
+    "keep": false
+  },
+  "xT4OkBHPGQ0": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "maximizing VO2 max longevity",
+    "q": 4,
+    "kind": "explainer"
+  },
+  "K_6a7R55Odc": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "metabolic test analysis",
+    "q": 4,
+    "kind": "explainer"
+  },
+  "arxiv:2612.04745": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We disprove a 2016 conjecture regarding the minimum-diameter and Wiener index of regular graphs by showing it is false for cubic graphs on 36 vertices.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.05317": {
+    "keep": false
+  },
+  "arxiv:2612.06260": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We present an autoregressive algorithm that samples from the Pauli expectation values of a quantum state using locally normalized probabilities.",
+    "kind": "new method",
+    "level": "expert"
+  },
+  "arxiv:2612.05866": {
+    "keep": false
+  },
+  "arxiv:2612.00040": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We improve versions of the stepping-up lemma for hypergraph Ramsey numbers and verify the proofs in Lean.",
+    "kind": "formal proof",
+    "level": "expert"
+  },
+  "arxiv:2612.06264": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove an amplification theorem for r-digraphs showing the existence of arbitrarily large digraphs with subpolynomial independence number that agree with lexicographic powers on small subdigraphs.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.05279": {
+    "keep": false
+  },
+  "arxiv:2612.06168": {
+    "keep": false
+  },
+  "arxiv:2612.04137": {
+    "keep": false
+  },
+  "arxiv:2612.06123": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We give a deterministic algorithm that writes subexponential-time bounded-depth threshold Frege refutations for every unsatisfiable CNF.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.03425": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We resolve an open problem by proving that generalized Pell graphs are Hamiltonian if and only if n is at least 3 and their order is even.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.05200": {
+    "keep": false
+  },
+  "arxiv:2612.06097": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We show that fully separable quantum states can violate balanced classical entropy inequalities, disproving a known conjecture.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.01310": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that pathwise uniqueness fails for nonnegative continuous solutions of the rough Cox-Ingersoll-Ross equation under specific parameter settings.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.04709": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We develop an operational approach to proving grade soundness in type theories with graded monads using a graded small-step semantics.",
+    "kind": "new proof",
+    "level": "expert"
+  },
+  "arxiv:2612.02977": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that abelian cohomology effectively measures the axiom of choice over a set, showing that vanishing first cohomology is equivalent to choice and projectivity.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.05654": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We present TensorLean, the first framework to formally verify production GPU kernels by checking compiled PTX against shared tensor-level specifications.",
+    "kind": "new method",
+    "level": "expert"
+  },
+  "arxiv:2612.05902": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We study edge fluctuations in quantum spin chains using extended annihilation operators and integrable structure to derive contour-integral formulas for time-dependent coefficients.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.04902": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We study optimal reinsurance premium differentiation under endogenous classification, establishing the existence of constant Stackelberg equilibria in finite-player and mean-field games.",
+    "kind": "theory",
+    "level": "advanced"
+  },
+  "arxiv:2611.38669": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We use compiled indexes and dependency graphs to trace declarations across three versions of a massive Lean proof of the Riemann Hypothesis to analyze reduction sources.",
+    "kind": "other",
+    "level": "advanced"
+  },
+  "arxiv:2612.05747": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We disprove Arratia, Bollobás and Sorkin's conjecture that the shifted vertex-nullity interlace polynomial has a unimodal coefficient sequence by providing explicit counterexamples.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.05476": {
+    "keep": true,
+    "cat": "AI",
+    "summary": "We develop a finite-sample theory for time-series tokenization, deriving Wasserstein risk bounds that charge for occupancy rather than worst-case contexts.",
+    "kind": "theory",
+    "level": "advanced"
+  },
+  "arxiv:2612.05840": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We show that symmetries of harmonic maps into principal bundles are governed by adjoint symmetries characterized by invariant vertical Killing vector fields.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.05014": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We introduce a transformer-based deep learning model, Forma-Comps, that identifies comparable firms using financial similarity and substantially improves out-of-sample valuation accuracy.",
+    "kind": "new method",
+    "level": "advanced"
+  },
+  "arxiv:2611.38553": {
+    "keep": false
+  },
+  "arxiv:2612.05453": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove Markel's S3 conjecture, establishing that a finite group whose distinct conjugacy classes have different cardinalities is either trivial or isomorphic to S3.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.06254": {
+    "keep": false
+  },
+  "arxiv:2612.04756": {
+    "keep": false
+  },
+  "arxiv:2612.04972": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We run a prospective look-ahead-free daily forecasting test of the Nasdaq-100 using multiple large language models over a fixed out-of-sample period.",
+    "kind": "benchmark",
+    "level": "advanced"
+  },
+  "arxiv:2612.03956": {
+    "keep": false
+  },
+  "arxiv:2612.04734": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove the analogue of Zhao's conjecture for the large sieve over finite fields for moduli given by powers of polynomials, up to a logarithmic factor.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.05682": {
+    "keep": false
+  },
+  "arxiv:2612.05814": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We avoid measurement bottlenecks in quantum fluid dynamics by estimating a global acoustic energy observable from post-selected shots in a lattice Boltzmann circuit.",
+    "kind": "new method",
+    "level": "expert"
+  },
+  "arxiv:2612.03609": {
+    "keep": false
+  },
+  "arxiv:2611.40652": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We prove that on the 3-regular tree with subdivided edges, every memoryless curriculum with bounded proposal distance increases error tolerance when memory is added.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.04284": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove the Colliot-Thélène conjecture stating that a nondegenerate quadratic form over a regular semilocal domain that is isotropic over the fraction field is isotropic over the domain.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.05681": {
+    "keep": false
+  },
+  "arxiv:2612.05660": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We propose a mechanism using a non-Abelian gauge field in an acoustic metamaterial to realize gapless helical edge states without altermagnetic order or symmetry protection.",
+    "kind": "new method",
+    "level": "expert"
+  },
+  "arxiv:2612.00558": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We introduce superhedging and quadratic hedging mean-field games as limits of portfolio games under extreme risk aversion regimes and derive analytic expansions.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2611.40606": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We present sail-x86, an executable formal specification of x86-64 covering 96% of Intel instructions along with key system features.",
+    "kind": "formal proof",
+    "level": "expert"
+  },
+  "arxiv:2612.04205": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We study normalizations using the Hardy phase and partition recursions via Giambelli identities in the Lean formalization of the Riemann hypothesis.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.05591": {
+    "keep": false
+  },
+  "arxiv:2612.04815": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We propose a superconducting-circuit analogue using a dc-SQUID array to reproduce the Mukhanov-Sasaki quantum dynamics of inflation in the laboratory.",
+    "kind": "new method",
+    "level": "expert"
+  },
+  "arxiv:2611.41813": {
+    "keep": false
+  },
+  "arxiv:2611.39621": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that smoothness of the feasible set does not accelerate linear-oracle methods beyond a trivial reduction for randomized algorithms.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.04030": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We establish reversed mixed-norm estimates for the free Schrödinger evolution in dimensions three and higher, obtaining global mixed-norm estimates on Planchon's critical line.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.05554": {
+    "keep": false
+  },
+  "arxiv:2612.04667": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We identify physical quantities and Hamiltonians for which Hamiltonian decoded quantum interferometry offers an advantage over classical analogues.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2611.40781": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We prove that when a benchmark optimizes the same objective over the same feasible set using the same inputs, the matched benchmark is the decision rule itself.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2611.39250": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We introduce OEIS-Equiv, evaluating code reasoning in large language models through 200 tasks pairing automated Lean 4 programs with LLM-generated equivalents.",
+    "kind": "benchmark",
+    "level": "expert"
+  },
+  "arxiv:2612.03857": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove the sufficiency conjectures for finite-dimensional irreducible highest weight representations of the super Yangians of types B and D.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.05488": {
+    "keep": false
+  },
+  "arxiv:2612.04638": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We study the computational complexity of solving differential equations with homogeneous quadratic maps, including noisy versions perturbed with Gaussian noise.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2611.37390": {
+    "keep": false
+  },
+  "arxiv:2611.37167": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We analyze a Lean 4 formalization of the Riemann Hypothesis, showing that declarations not used elsewhere are frequently used inside their own file.",
+    "kind": "formal proof",
+    "level": "expert"
+  },
+  "arxiv:2612.03689": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove a stronger blow-up version of the Pósa-Seymour conjecture extending Dirac's theorem to all powers of Hamilton cycles.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.05442": {
+    "keep": false
+  },
+  "arxiv:2612.06307": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We show that calibrated geometry provides a natural framework for quantum geometric bounds in topological matter across higher dimensions.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2611.36234": {
+    "keep": false
+  },
+  "arxiv:2611.36985": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We describe an agentic search approach using exact compiler feedback to compress Lean 4 proofs to be shorter and cheaper to check.",
+    "kind": "new method",
+    "level": "expert"
+  },
+  "arxiv:2612.03572": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We introduce Euler-secant moment constants and prove that odd zeta values are explicitly expressed as Q[pi^2]-linear combinations of these constants with nonzero rational leading coefficients, and vice versa.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.05225": {
+    "keep": false
+  },
+  "arxiv:2612.06286": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We prove polynomial stability of local ground-state measurements under distant perturbations and weak errors in frustration-free quantum spin systems with sufficiently fast power-law decay.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.05081": {
+    "keep": false
+  },
+  "arxiv:2611.35250": {
+    "keep": false
+  },
+  "arxiv:2612.03397": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that both existence and nonexistence of positive entire solutions for the Lane-Emden equation on Z^d occur strictly between the Serrin and Sobolev exponents.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.05201": {
+    "keep": false
+  },
+  "arxiv:2612.06208": {
+    "keep": false
+  },
+  "arxiv:2612.04009": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We empirically measure and confirm that factor loadings on the factor associated with a characteristic are linear in the rank for large US stocks across nine of fourteen characteristics.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2611.35150": {
+    "keep": false
+  },
+  "arxiv:2612.04436": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove the Dasgupta-Karolyi-Serra-Szegedy conjecture on pairwise distinct sums formed by permutations of elements in a nontrivial finite abelian group.",
+    "kind": "new proof",
+    "level": "expert"
+  },
+  "arxiv:2612.05187": {
+    "keep": false
+  },
+  "arxiv:2612.06205": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We report experimental quantum displacement sensing in a superconducting microwave cavity containing more than 1000 thermal photons using a single ancilla qubit.",
+    "kind": "other",
+    "level": "expert"
+  },
+  "arxiv:2612.03869": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We propose an estimator for rare event probabilities by maximizing the entropy of the binary partition of the sampling distribution, requiring no prior information.",
+    "kind": "new method",
+    "level": "expert"
+  },
+  "arxiv:2612.05731": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We describe a formal mechanical proof in ACL2(r) of Stirling's approximation to the factorial function and its logarithm.",
+    "kind": "formal proof",
+    "level": "expert"
+  },
+  "pl:PLvzUhMptBVxje_nb0RxYvEQ6AO4CwlXxh": {
+    "keep": true,
+    "cat": "Russian",
+    "level": "A1",
+    "topic": "comprehensible input stories",
+    "q": 4
+  },
+  "pl:PLwNRW_F3merAI6EVMcaCPtvNhITDfU1kC": {
+    "keep": true,
+    "cat": "Russian",
+    "level": "B2",
+    "topic": "graded listening practice",
+    "q": 4
+  },
+  "pl:PLR1dpmKlej8uJOiWWlC-eQCCSQUmP2K49": {
+    "keep": true,
+    "cat": "Russian",
+    "level": "A2",
+    "topic": "slow listening practice",
     "q": 4
   }
 }

@@ -1,20 +1,20 @@
 {
-  "day": "2026-12-04",
+  "day": "2026-12-05",
   "used": 1584,
   "done": [
-    "Goggins|David Goggins documentary|fresh",
-    "Longevity|David Sinclair aging|fresh",
-    "Russian|Russian alphabet pronunciation lesson|top",
-    "Russian|Russian grammar lessons playlist|playlist",
-    "Cool Stuff|Stand-up Maths mathematical puzzles|fresh",
-    "Goggins|David Goggins documentary|top",
-    "Longevity|David Sinclair aging|top",
-    "Russian|Russian alphabet pronunciation lesson|long",
-    "Cool Stuff|Stand-up Maths mathematical puzzles|top",
-    "Goggins|David Goggins documentary|long",
-    "Longevity|David Sinclair aging|long",
-    "Russian|Russian alphabet pronunciation lesson|mid",
-    "Cool Stuff|Stand-up Maths mathematical puzzles|long",
-    "Goggins|David Goggins interview|fresh"
+    "Goggins|David Goggins interview|fresh",
+    "Longevity|zone 2 cardio VO2 max longevity|fresh",
+    "Russian|Russian comprehensible input|top",
+    "Russian|Russian listening practice playlist|playlist",
+    "Cool Stuff|Fermilab particle physics explained|fresh",
+    "Goggins|David Goggins interview|top",
+    "Longevity|zone 2 cardio VO2 max longevity|top",
+    "Russian|Russian comprehensible input|long",
+    "Cool Stuff|Fermilab particle physics explained|top",
+    "Goggins|David Goggins interview|long",
+    "Longevity|zone 2 cardio VO2 max longevity|long",
+    "Russian|Russian comprehensible input|mid",
+    "Cool Stuff|Fermilab particle physics explained|long",
+    "Goggins|David Goggins podcast|fresh"
   ]
 }
