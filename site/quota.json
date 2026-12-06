@@ -1,20 +1,20 @@
 {
-  "day": "2026-12-05",
+  "day": "2026-12-06",
   "used": 1584,
   "done": [
-    "Goggins|David Goggins interview|fresh",
-    "Longevity|zone 2 cardio VO2 max longevity|fresh",
-    "Russian|Russian comprehensible input|top",
-    "Russian|Russian listening practice playlist|playlist",
-    "Cool Stuff|Fermilab particle physics explained|fresh",
-    "Goggins|David Goggins interview|top",
-    "Longevity|zone 2 cardio VO2 max longevity|top",
-    "Russian|Russian comprehensible input|long",
-    "Cool Stuff|Fermilab particle physics explained|top",
-    "Goggins|David Goggins interview|long",
-    "Longevity|zone 2 cardio VO2 max longevity|long",
-    "Russian|Russian comprehensible input|mid",
-    "Cool Stuff|Fermilab particle physics explained|long",
-    "Goggins|David Goggins podcast|fresh"
+    "Goggins|David Goggins podcast|fresh",
+    "Longevity|Valter Longo fasting longevity|fresh",
+    "Russian|learn Russian for beginners A1|top",
+    "Russian|learn Russian full course playlist beginner|playlist",
+    "Cool Stuff|Ben Eater computer engineering build|fresh",
+    "Goggins|David Goggins podcast|top",
+    "Longevity|Valter Longo fasting longevity|top",
+    "Russian|learn Russian for beginners A1|long",
+    "Cool Stuff|Ben Eater computer engineering build|top",
+    "Goggins|David Goggins podcast|long",
+    "Longevity|Valter Longo fasting longevity|long",
+    "Russian|learn Russian for beginners A1|mid",
+    "Cool Stuff|Ben Eater computer engineering build|long",
+    "Goggins|David Goggins speech|fresh"
   ]
 }

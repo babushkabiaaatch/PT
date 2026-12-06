@@ -1351,7 +1351,7 @@
     "q": 2,
     "kind": "compilation",
     "sum_fail": 1,
-    "miss": 1
+    "miss": 2
   },
   "xhuZbXJSO_0": {
     "keep": true,
@@ -20748,7 +20748,7 @@
     "topic": "David Goggins documentary",
     "q": 4,
     "kind": "documentary",
-    "miss": 1
+    "miss": 2
   },
   "f9BOrNO46Vo": {
     "keep": true,
@@ -52119,8 +52119,7 @@
     "cat": "Goggins",
     "topic": "mental toughness dialogue",
     "q": 4,
-    "kind": "talk",
-    "miss": 1
+    "kind": "talk"
   },
   "WkH43RI5wKI": {
     "keep": true,
@@ -53141,5 +53140,742 @@
     "level": "A2",
     "topic": "slow listening practice",
     "q": 4
+  },
+  "XwN7sMTxU7E": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "chemical demonstrations chemistry",
+    "q": 5,
+    "kind": "other"
+  },
+  "-2FYWUkpMhk": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "8-bit computer build",
+    "q": 4,
+    "kind": "other"
+  },
+  "nZnCJlGiYfo": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "discipline and character",
+    "q": 3,
+    "kind": "talk"
+  },
+  "5vm8jzxEl5U": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "fasting mimicking diet",
+    "q": 4,
+    "kind": "explainer"
+  },
+  "tcJiBqq-v7g": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "russian culture and lifestyle",
+    "q": 4,
+    "kind": "lesson",
+    "level": "B2"
+  },
+  "I3FiNcVhEEU": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "discipline mindset",
+    "q": 3,
+    "kind": "talk"
+  },
+  "B42VuWZ4Wpg": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "growth hormone and aging",
+    "q": 4,
+    "kind": "interview"
+  },
+  "ENY4js_ZFvY": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "beginner russian phrases",
+    "q": 4,
+    "kind": "lesson",
+    "level": "A1"
+  },
+  "D3Rg4KMIQ-I": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "harsh truths motivation",
+    "q": 3,
+    "kind": "talk"
+  },
+  "h0DNaqsJpg8": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "longevity and disease",
+    "q": 5,
+    "kind": "talk"
+  },
+  "cdWUtw0OMFQ": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "russian cases grammar",
+    "q": 5,
+    "kind": "lesson",
+    "level": "A1"
+  },
+  "NQrqW8IbTwY": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "mental toughness",
+    "q": 3,
+    "kind": "talk"
+  },
+  "6MUVnlsPM04": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "russian listening practice",
+    "q": 4,
+    "kind": "lesson",
+    "level": "A2"
+  },
+  "nfyIEh5amT4": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "breaking comfort zone",
+    "q": 3,
+    "kind": "talk"
+  },
+  "0CWTUfdzXbc": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "basic russian vocabulary",
+    "q": 3,
+    "kind": "lesson",
+    "level": "A1"
+  },
+  "RdRFqi3wae4": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "personal responsibility",
+    "q": 3,
+    "kind": "talk"
+  },
+  "HErPyvv_Rsw": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "russian learning tips",
+    "q": 3,
+    "kind": "lesson",
+    "level": "Mixed"
+  },
+  "ohfAXq5x1G4": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "overcoming feeling stuck",
+    "q": 3,
+    "kind": "talk"
+  },
+  "AMx3hlCPJQI": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "everyday conversations",
+    "q": 4,
+    "kind": "lesson",
+    "level": "A2"
+  },
+  "uSYTgHBcRbo": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "discipline speech",
+    "q": 3,
+    "kind": "talk",
+    "sum_fail": 1
+  },
+  "qMsWnCk6MRw": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "relentless discipline",
+    "q": 3,
+    "kind": "talk"
+  },
+  "tKBmKSbL9Kw": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "stopping self sabotage",
+    "q": 3,
+    "kind": "talk"
+  },
+  "Ec5Zl3fbRXo": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "suffering and growth",
+    "q": 4,
+    "kind": "talk"
+  },
+  "G-0MDw_mPzE": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "action over excuses",
+    "q": 3,
+    "kind": "talk"
+  },
+  "nM1uXZPhpyU": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "armoring the mind",
+    "q": 3,
+    "kind": "talk"
+  },
+  "Ll8W4Vo9s8U": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "doing what you hate",
+    "q": 3,
+    "kind": "talk"
+  },
+  "-_56bBGTpl8": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "never react never explain",
+    "q": 3,
+    "kind": "talk"
+  },
+  "-PtCEWq6gSE": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "stay hard mindset",
+    "q": 3,
+    "kind": "talk"
+  },
+  "x4goVunDK3Q": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "mental toughness",
+    "q": 3,
+    "kind": "talk"
+  },
+  "DBwhwDZXAIM": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "daily discipline",
+    "q": 3,
+    "kind": "talk"
+  },
+  "xuX63dH-NfY": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "disciplining thoughts",
+    "q": 3,
+    "kind": "talk"
+  },
+  "b_uFn1JlH6s": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "mental toughness",
+    "q": 3,
+    "kind": "talk"
+  },
+  "rkPwg6zGX6M": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "never react never explain",
+    "q": 3,
+    "kind": "talk"
+  },
+  "xbWCpCslKN4": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "giving everything",
+    "q": 3,
+    "kind": "talk"
+  },
+  "YfckKxLAWFM": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "mindset opening",
+    "q": 3,
+    "kind": "talk"
+  },
+  "4-HccraDG0U": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "mental brutality",
+    "q": 3,
+    "kind": "talk"
+  },
+  "lAzibM1VM0Y": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "killing laziness",
+    "q": 3,
+    "kind": "talk"
+  },
+  "eCVL7FnNCEw": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "unfiltered truth",
+    "q": 3,
+    "kind": "talk"
+  },
+  "arxiv:2612.03262": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that every graph with no $K_7^-$ minor is $6$-colorable, confirming a conjecture of Norin and Totschnig by establishing a sharp density theorem.",
+    "kind": "new theorem",
+    "level": "advanced"
+  },
+  "arxiv:2612.05789": {
+    "keep": false
+  },
+  "arxiv:2612.06179": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We study the tropicalization of scalar field theory via a double-scaling limit, showing the resulting effective action satisfies a partial differential equation reminiscent of the Wetterich equation.",
+    "kind": "theory",
+    "level": "advanced"
+  },
+  "arxiv:2612.03801": {
+    "keep": false
+  },
+  "arxiv:2612.04978": {
+    "keep": false
+  },
+  "arxiv:2612.03131": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that the Ramsey number $R(C_6^k) = 2k+5$ for every even $k \\ge 4$, disproving a previous conjecture.",
+    "kind": "new theorem",
+    "level": "advanced"
+  },
+  "arxiv:2612.05644": {
+    "keep": false
+  },
+  "arxiv:2612.06112": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We construct an operator formalism to compute correlation functions of the $O(n)$ loop model, deriving four-point structure constants in terms of projectors on irreducible representations of the extended global symmetry.",
+    "kind": "new method",
+    "level": "advanced"
+  },
+  "arxiv:2612.03106": {
+    "keep": false
+  },
+  "arxiv:2612.03679": {
+    "keep": false
+  },
+  "arxiv:2612.06281": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We study sparse-reward learning in linear recurrent networks using a high-dimensional teacher-student setting, characterizing the exponential decay of reward probability through a transfer operator's dominant eigenvalue.",
+    "kind": "theory",
+    "level": "advanced"
+  },
+  "arxiv:2612.05356": {
+    "keep": false
+  },
+  "arxiv:2612.06108": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We give complete recognition and synthesis methods for Clifford targets realizable with at most one, two, or three multiqubit gates, proving polynomial-time algorithms for the one- and two-gate problems.",
+    "kind": "new method",
+    "level": "advanced"
+  },
+  "arxiv:2612.02319": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We test whether Friday options flow in spot crypto ETFs predicts weekend crypto moves across 60 weekends and find no significant predictive relationship.",
+    "kind": "theory",
+    "level": "advanced"
+  },
+  "arxiv:2612.03645": {
+    "keep": false
+  },
+  "arxiv:2612.06113": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove a weighted analogue of Gabriel's convexity theorem and establish consequences for the extended Selberg class in connection with the Lindelöf hypothesis.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.06223": {
+    "keep": false
+  },
+  "arxiv:2612.06036": {
+    "keep": false
+  },
+  "arxiv:2612.02302": {
+    "keep": false
+  },
+  "arxiv:2612.02997": {
+    "keep": false
+  },
+  "arxiv:2612.05704": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We extend the classical theory of F-irregular graphs to totally colored graphs equipped with arbitrary total colorings.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.06183": {
+    "keep": false
+  },
+  "arxiv:2612.05998": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We show that an Ising-like Neel field nucleates in the vortex cores of an altermagnetic superconductor using a Ginzburg-Landau vortex-lattice solver.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.02277": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We construct two nonnegative continuous solutions driven by the same Brownian motion for the square-root Volterra equation in the rough Heston model.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.02761": {
+    "keep": false
+  },
+  "arxiv:2612.05568": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We compute integral representation zeta functions of forest quivers and prove that global such zeta functions are strongly uniform.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.06161": {
+    "keep": false
+  },
+  "arxiv:2612.05898": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We report angle-dependent transport measurements investigating the metamagnetic transition in uranium ditelluride near the critical pressure.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.01559": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We use a Bayesian hierarchical model to separate characteristic alpha from construction premiums and evaluate them out of sample.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.02167": {
+    "keep": false
+  },
+  "arxiv:2612.05323": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "This paper studies the k-multiway matching problem in Erdös-Rényi hypergraphs and proves that exact and almost exact recovery can be attained when the edge probability parameter is of constant order.",
+    "kind": "new theorem",
+    "level": "advanced"
+  },
+  "arxiv:2612.06138": {
+    "keep": false
+  },
+  "arxiv:2612.05861": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We investigate novel atomic effects in the ground state of the hydrogen atom within Carroll-Field-Jackiw Lorentz-violating electrodynamics, computing energy corrections and the induced electric quadrupole moment analytically.",
+    "kind": "theory",
+    "level": "advanced"
+  },
+  "arxiv:2612.01555": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We study the spot response of the implied-volatility smile in the short-maturity regime and relate it to the geometry of the underlying diffusion.",
+    "kind": "theory",
+    "level": "advanced"
+  },
+  "arxiv:2611.41809": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "Here we introduce FormalGen, a multi-agent framework that brings AI to physics-driven design where agents formalize mechanisms as category-theoretic models and use Lean to check behavioral claims.",
+    "kind": "formal proof",
+    "level": "expert"
+  },
+  "arxiv:2612.05274": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that the Ornstein-Weiss limit of a right-invariant and subadditive function on finite subsets of a countable discrete amenable group equals a specific supremum-infimum expression using quasi-tiling machinery.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.06114": {
+    "keep": true,
+    "cat": "AI",
+    "summary": "We prove when training data cannot distinguish whether a large language model reads a reasoning pattern from the role or from the token itself in simple symbolic tasks.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.05813": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We establish rigorous dynamical bounds for spinless-fermion Stark chains by distinguishing dipole-changing from dipole-preserving processes and proving exponential spatial tail decay.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.01108": {
+    "keep": false
+  },
+  "arxiv:2611.41292": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "Eureka is a public service that completes proofs in Lean using an open-weight model and proves thousands of entries across competition mathematics and graduate benchmarks.",
+    "kind": "benchmark",
+    "level": "expert"
+  },
+  "arxiv:2612.05174": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that lattice polytopes are Ehrhart equivalent if and only if they are GL_d(Z)-equidecomposable, resolving a well-known open problem.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.06100": {
+    "keep": true,
+    "cat": "AI",
+    "summary": "We analyze adaptive weighted nuclear norm minimization with folded-concave penalties, establishing global linear convergence and oracle error bounds for low-rank image denoising.",
+    "kind": "new theorem",
+    "level": "advanced"
+  },
+  "arxiv:2612.05781": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "For Riesz and Yukawa atomic energies, we prove that there exists a critical volume such that the energy minimizer transitions between a centered ball and the empty set.",
+    "kind": "new theorem",
+    "level": "advanced"
+  },
+  "arxiv:2612.01061": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We study uniform estimation of portfolio fourth moments over asset weights from independent observations and analyze laws that are sign-symmetric in an orthogonal basis.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2611.40581": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We present an Agda library that mechanizes monoid and group presentations by generators and relations, normal forms, and completeness of finite relation sets for wire-indexed circuits.",
+    "kind": "formal proof",
+    "level": "expert"
+  },
+  "arxiv:2612.04754": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We construct Gukov-Witten type surface operators in topological Haydys-Witten twisted 5d gauge theory, defining a novel surface-knot Floer homology of four-manifolds and deriving a surface unknot detector.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.06066": {
+    "keep": false
+  },
+  "arxiv:2612.05745": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We show that fermions of one generation can be realized as twisted Dirac zero modes on the complete Calabi-Yau eight-manifold whose isometry group matches the Standard Model gauge group.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.00542": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We determine the minimax rates for estimating the volatility of volatility and the leverage from high-frequency observations of an Itô semimartingale with infinite-variation jumps.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2611.40218": {
+    "keep": false
+  },
+  "arxiv:2612.04719": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that under the abc-conjecture, there are only finitely many Heron triangles with Fibonacci sides.",
+    "kind": "new theorem",
+    "level": "advanced"
+  },
+  "arxiv:2612.05991": {
+    "keep": false
+  },
+  "arxiv:2612.05730": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We show that quantum key reuse for multiple identical copies has an exact unconditionally secure regime and determine its entire boundary below a sharp threshold.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2611.41833": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We derive the closed form of the financial chaos index as the average pairwise disagreement of returns, establishing its exact relation to implied index variance and sampling error.",
+    "kind": "theory",
+    "level": "advanced"
+  },
+  "arxiv:2611.38931": {
+    "keep": false
+  },
+  "arxiv:2612.04705": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We establish that the number of octic extensions containing Q(i) with bounded discriminant is asymptotic to c X^{1/3}, proving a case of Loughran-Santens' conjecture.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.05912": {
+    "keep": false
+  },
+  "arxiv:2612.05710": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We show that the advantage of using a correlated initial state in sample-based quantum diagonalization is decided by whether the single-determinant reference is degraded along the reaction coordinate.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2611.41688": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We study the recovery of a multivariate probability law from random basket-call prices and establish the sharp minimax expected Wasserstein risk for densities in an Sobolev ball.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2611.38194": {
+    "keep": false
+  },
+  "arxiv:2612.04235": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "This paper studies an intrinsic interleaving distance on the space of rectangle-decomposable persistence modules, extending classical results on persistent homology.",
+    "kind": "theory",
+    "level": "advanced"
+  },
+  "arxiv:2612.05696": {
+    "keep": true,
+    "cat": "AI",
+    "summary": "We introduce Sequentially Verified Prior Elicitation, an agentic framework that uses interacting agents and a verifier to provide formal guarantees for knowledge-driven Bayesian inference.",
+    "kind": "new method",
+    "level": "advanced"
+  },
+  "arxiv:2612.05603": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We introduce the nonstabilizer entanglement width to develop a systematic theory characterizing the optimal bond dimension of stabilizer tensor networks on a rigorous resource-theoretic footing.",
+    "kind": "theory",
+    "level": "advanced"
+  },
+  "arxiv:2611.41626": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We introduce puAMM, an automated market maker that underwrites aggregate liability for rare-event claims across multiple markets using a shared reserve and CVaR protections.",
+    "kind": "new method",
+    "level": "advanced"
+  },
+  "arxiv:2611.37742": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We introduce Proof Verification Maturity Model, a five-tier framework that separates automated verification status from audited semantic faithfulness in interactive theorem provers.",
+    "kind": "formal proof",
+    "level": "advanced"
+  },
+  "arxiv:2612.04048": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We give two sheaf-theoretic proofs that the Poincaré polynomial of a specific moduli space of stable pure one-dimensional sheaves is divisible by a given polynomial.",
+    "kind": "new proof",
+    "level": "expert"
+  },
+  "arxiv:2612.05653": {
+    "keep": true,
+    "cat": "AI",
+    "summary": "We propose UnicornNet, an ordinal regression approach designed to resolve the conflict between respecting class order and producing calibrated probability estimates.",
+    "kind": "new method",
+    "level": "advanced"
+  },
+  "arxiv:2612.05602": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "This work explores non-Hausdorff topologies and quasi-set theory to formalize quantum non-individuality and the lack of numerical identity among quantum micro-objects.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2611.41622": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We identify and characterize the pairing bias in graph-structured AMM markets, showing how token pairing creates distortions in measured value and risk.",
+    "kind": "theory",
+    "level": "advanced"
+  },
+  "arxiv:2611.37395": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We present AutoSpec, a Rust-to-Lean toolchain and benchmark enabling coding agents to prove mathematical specifications of existing program implementations.",
+    "kind": "benchmark",
+    "level": "advanced"
+  },
+  "arxiv:2612.03991": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove two conjectures on collapsing levels of W-algebras of type A, showing that specific conformal levels are never collapsing.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.05500": {
+    "keep": true,
+    "cat": "AI",
+    "summary": "We formalize the first dropout framework for Deep Echo State Networks and derive a closed-form readout solution that acts as a feature preconditioner.",
+    "kind": "new method",
+    "level": "advanced"
+  },
+  "arxiv:2612.05592": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We study Bell functionals in quantum networks based on commuting von Neumann algebras, establishing algebraic models, maximal violations, and applications.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2611.41377": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We model DeFi protocol connections as a graph to systematically study how stablecoin depeg losses spread and enlarge across decentralized finance.",
+    "kind": "theory",
+    "level": "advanced"
+  },
+  "arxiv:2611.36453": {
+    "keep": false
+  },
+  "arxiv:2612.05563": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We extend Lewin's results on the Hartree-Fock energy to interactions of arbitrary sign, proving the Palais-Smale condition below a specific threshold.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.05487": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "A novel extension of a canonical solitonic KdV eigenfunction equation admits hybrid Ermakov-Painleve II symmetry reduction, allowing exact solution of certain nonlinear moving boundary problems.",
+    "kind": "new method",
+    "level": "advanced"
+  },
+  "arxiv:2612.01898": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We show that unification in the modal logic K is undecidable, and present a simplified proof with an accompanying Lean formalization.",
+    "kind": "formal proof",
+    "level": "expert"
+  },
+  "arxiv:2612.03812": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove Ratajczak's recurrence congruence conjecture stating that a prime has the form x^2 + 55y^2 if and only if b(p) is congruent to 1 modulo p.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.05463": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "This paper presents an information-geometric framework for the eigenstate thermalization hypothesis connecting Functional Renormalization Group flow to the quantum geometry of eigenstates.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "pl:PLQKBpQZcRycrvUUxLdVmlfMChJS0S5Zw0": {
+    "keep": false
   }
 }
