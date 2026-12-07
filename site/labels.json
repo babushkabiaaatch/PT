@@ -53877,5 +53877,676 @@
   },
   "pl:PLQKBpQZcRycrvUUxLdVmlfMChJS0S5Zw0": {
     "keep": false
+  },
+  "XazTJC0njX8": {
+    "keep": false,
+    "why": "not embeddable"
+  },
+  "n09SAJRokV0": {
+    "keep": true,
+    "miss": 1
+  },
+  "A_5xGnBny0k": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "radar stealth physics",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "FReKqGRQHdw": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "DNS networking engineering",
+    "q": 4,
+    "kind": "lecture"
+  },
+  "fO-NgtaUd3g": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "mental discipline motivation",
+    "q": 3,
+    "kind": "talk"
+  },
+  "2MVPbYbZ7ao": {
+    "keep": false
+  },
+  "KwDzLaXYBm4": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "listening practice culture",
+    "q": 5,
+    "kind": "lesson",
+    "level": "B1"
+  },
+  "9HV7ixusF7E": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "manhole engineering geometry",
+    "q": 4,
+    "kind": "explainer"
+  },
+  "pQgxiQAMTTo": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "map of engineering",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "kQy3kz-Kjfw": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "mental toughness motivation",
+    "q": 3,
+    "kind": "talk"
+  },
+  "RqHAbEFbTog": {
+    "keep": false
+  },
+  "JL5ftPfL4T4": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "prepositional case grammar",
+    "q": 5,
+    "kind": "lesson",
+    "level": "A2"
+  },
+  "iDbY0wjXf0U": {
+    "keep": false
+  },
+  "AWYX0GO961w": {
+    "keep": false
+  },
+  "DCrXf0amBgw": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "navy seal discipline",
+    "q": 3,
+    "kind": "talk"
+  },
+  "u-VjC57Dgi8": {
+    "keep": false
+  },
+  "fCX9oJLOzIM": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "grammar speaking drill",
+    "q": 4,
+    "kind": "lesson",
+    "level": "A1"
+  },
+  "Bv2lcwzWjAE": {
+    "keep": false
+  },
+  "MKXJmk-sR7A": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "choice of average",
+    "q": 3,
+    "kind": "talk"
+  },
+  "ddEcDuzpsqc": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "muscle strength aging",
+    "q": 4,
+    "kind": "explainer"
+  },
+  "MFblhdqtgw0": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "personal pronouns intro",
+    "q": 4,
+    "kind": "lesson",
+    "level": "A1"
+  },
+  "pvwwisMdVuk": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "discipline and mindset",
+    "q": 3,
+    "kind": "talk"
+  },
+  "rVTEFakoQ6c": {
+    "keep": false
+  },
+  "E-Hi20vdX4I": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "accusative case nouns",
+    "q": 5,
+    "kind": "lesson",
+    "level": "A2"
+  },
+  "F8SKHZEDpAI": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "internal accountability",
+    "q": 4,
+    "kind": "talk"
+  },
+  "w6n0o14i784": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "anti-aging exercise over 60",
+    "q": 4,
+    "kind": "workout"
+  },
+  "R4V43J53wkc": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "verb aspects",
+    "q": 5,
+    "kind": "lesson",
+    "level": "B1"
+  },
+  "8NBxDlC6XlI": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "calloused mind resilience",
+    "q": 3,
+    "kind": "talk"
+  },
+  "YPSAQKhKQ6s": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "tai chi healthy aging",
+    "q": 4,
+    "kind": "workout"
+  },
+  "IvL-UJnwQXI": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "freedom from expectations",
+    "q": 3,
+    "kind": "talk"
+  },
+  "y1DLy5Zkrdw": {
+    "keep": false
+  },
+  "VP1Bv2FyQNg": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "discipline and no excuses",
+    "q": 3,
+    "kind": "talk"
+  },
+  "uEp7BDGHxn8": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "strength and balance workout",
+    "q": 4,
+    "kind": "workout"
+  },
+  "hZ8vDjpqAUM": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "30-day mental toughness",
+    "q": 3,
+    "kind": "talk"
+  },
+  "oLT-moCp0YM": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "resistance training for older adults",
+    "q": 5,
+    "kind": "lecture"
+  },
+  "CCnnL6_mjFA": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "relentless daily grind",
+    "q": 3,
+    "kind": "talk"
+  },
+  "atSwcUXQ2nM": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "muscle and protein for aging",
+    "q": 4,
+    "kind": "lecture"
+  },
+  "QNC6hEK_oFA": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "earning respect through work",
+    "q": 3,
+    "kind": "talk"
+  },
+  "arxiv:2612.07708": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We settle the triangle case of a conjecture of Balogh, Kostochka, and Treglown regarding degree sequences that guarantee graph partitions into cliques of a given order.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.06810": {
+    "keep": true,
+    "cat": "AI",
+    "summary": "We derive an exact per-mini-batch description of stochastic gradient descent in terms of the one-step symmetry defect to explain how noise-only diffusion can mislead continuous-time approximations.",
+    "kind": "new method",
+    "level": "expert"
+  },
+  "arxiv:2612.06679": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We derive a nonlinear lower bound for concurrence based on conical 2-designs that is tighter than several existing bounds and experimentally accessible without full state reconstruction.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.06837": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We develop a spectral pricing method for nonlinear range accruals under time-dependent local volatility using eigenfunctions of the diffusion operator and matrix exponentials.",
+    "kind": "new method",
+    "level": "advanced"
+  },
+  "arxiv:2612.07376": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We present R-DGCN, a graph neural network that uses typed expression graphs and reverse edges for premise selection in Lean to handle variation in syntax and typeclass evidence.",
+    "kind": "new method",
+    "level": "advanced"
+  },
+  "arxiv:2612.06709": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that the geometrically metabelian fundamental group determines a hyperbolic curve over fields finitely generated over Q, establishing isomorphism versions of the Grothendieck conjecture.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.07792": {
+    "keep": true,
+    "cat": "AI",
+    "summary": "We show that sparse autoencoder dictionaries can be organized into a semantic binary tree using a Haar-wavelet proximity loss to capture visual concepts as neighborhoods of correlated atoms.",
+    "kind": "new method",
+    "level": "advanced"
+  },
+  "arxiv:2612.07942": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We determine the bulk topological phase diagram of TlBi(S1-xSex)2 using relativistic density-functional theory to identify band inversions and calibrate against experimental pressure.",
+    "kind": "theory",
+    "level": "advanced"
+  },
+  "arxiv:2612.06476": {
+    "keep": false
+  },
+  "arxiv:2612.06003": {
+    "keep": false
+  },
+  "arxiv:2612.06475": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove a two-variable counterpart to Descartes' rule of signs, showing that polynomials with non-singular Harnack zero loci have full support and precise coefficient sign restrictions.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.07068": {
+    "keep": true,
+    "cat": "AI",
+    "summary": "We propose a trajectory-based framework to test endpoint optimality in high-dimensional diffusion and flow models by computing Hellinger residuals and action duality gaps.",
+    "kind": "new method",
+    "level": "expert"
+  },
+  "arxiv:2612.07836": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We derive a thermodynamic uncertainty relation for heat currents in fermionic coherent conductors that restricts violations of classical relations to less than 7% under time-reversal symmetry.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.05357": {
+    "keep": false
+  },
+  "arxiv:2612.05963": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We introduce Ore, a language that treats language model reasoning traces as programs with defined semantics to check the validity of individual inference steps.",
+    "kind": "new method",
+    "level": "advanced"
+  },
+  "arxiv:2612.07924": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We give a new proof that Brunerie's number is plus or minus two, based on the James-Hopf map between James constructions.",
+    "kind": "new proof",
+    "level": "advanced"
+  },
+  "arxiv:2612.07894": {
+    "keep": false
+  },
+  "arxiv:2612.07631": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We derive new exact solutions of Maxwell's equations for electromagnetic fields generated by finite charge densities transported by Bjorken and Gubser flows.",
+    "kind": "theory",
+    "level": "advanced"
+  },
+  "arxiv:2611.41189": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We develop a semi-supervised procedure using economic templates and historical months to guide market regime identification for asset allocation.",
+    "kind": "new method",
+    "level": "advanced"
+  },
+  "arxiv:2612.05958": {
+    "keep": false
+  },
+  "arxiv:2612.07791": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We prove that Erdős Problem #881 has a negative answer for order 17, with the exact-sum version verified in Lean 4.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.07730": {
+    "keep": false
+  },
+  "arxiv:2612.07470": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We study tight bounds on restart cost and reliability for quantum reasoning systems designed to reuse intermediate conclusions.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2611.39750": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We test whether trading outside regular hours accounts for a larger share of the price response to earnings news using S&P 1500 releases.",
+    "kind": "theory",
+    "level": "advanced"
+  },
+  "arxiv:2612.05561": {
+    "keep": false
+  },
+  "arxiv:2612.07619": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove a multicolor extension of the planar r-division theorem with boundary control for multigraphs.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.07644": {
+    "keep": false
+  },
+  "arxiv:2612.07447": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We prove rigorously, with an error bound, the gradient expansion of the mixed-state kinetic energy of noninteracting fermions for slowly varying periodic perturbations.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2611.39245": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We propose normProDTW, a divergence combining amplitude normalization, dynamic time warping, vertical flipping, and regularized Procrustes superimposition to construct a financial pattern dictionary.",
+    "kind": "new method",
+    "level": "advanced"
+  },
+  "arxiv:2612.05468": {
+    "keep": false
+  },
+  "arxiv:2612.07466": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We show that almost all binary forms of degree at least three do not represent a given non-zero integer by a solution of bounded size, proving that a positive proportion of Thue equations are soluble everywhere locally but not in integers.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.07622": {
+    "keep": true,
+    "cat": "AI",
+    "summary": "We introduce Flow-SSM, a flow-equivariant selective state space model that lifts recurrent memory to candidate motion branches and transports each branch along its corresponding flow before applying the selective update.",
+    "kind": "new method",
+    "level": "advanced"
+  },
+  "arxiv:2612.07403": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We derive a linear circuit update equivalent to the first Gauss-Newton step of the inverse-free shift-invert method and prove that the signed harmonic Rayleigh quotient decreases or stays constant along the exact continuous evolution.",
+    "kind": "new proof",
+    "level": "expert"
+  },
+  "arxiv:2611.39172": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We introduce FinRegimeBench, a benchmark for testing whether learned representations improve cross-asset regime identification beyond simple correlation and volatility.",
+    "kind": "benchmark",
+    "level": "advanced"
+  },
+  "arxiv:2611.35936": {
+    "keep": false
+  },
+  "arxiv:2612.06900": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove Lev's conjecture on the size of restricted sumsets and provide counterexamples in abelian groups to his other conjecture.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.07618": {
+    "keep": false
+  },
+  "arxiv:2612.07013": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We develop a theoretical framework for bright and dark excitons and trions incorporating relaxation, valley Zeeman shifts, and bright-dark mixing across magnetic-field geometries.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2611.39031": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We develop a coupled adaptive framework for pricing American put options under the Bates model using temporal- and obstacle-error indicators to adjust time-step size and penalty parameters dynamically.",
+    "kind": "new method",
+    "level": "advanced"
+  },
+  "arxiv:2612.06661": {
+    "keep": false
+  },
+  "arxiv:2612.06842": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that the backbite reconfiguration graph of Hamiltonian paths is connected and has polynomial diameter when the underlying graph satisfies Ore's condition.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.07429": {
+    "keep": true,
+    "cat": "AI",
+    "summary": "We introduce the Spectrally Grouped Estimator for zeroth-order stochastic optimization and build an algorithm that achieves optimal Hessian-dependent sample complexity.",
+    "kind": "new method",
+    "level": "expert"
+  },
+  "arxiv:2612.07887": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We investigate the charge dynamics induced by a finite-wave-vector magnetic perturbation in the tetrahedral state of the triangular-lattice Hubbard model using self-consistent mean-field theory and random-phase approximation.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2611.38999": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We introduce a randomness beacon that draws entropy from trading data across a configurable window of time and uses an entropy-based circuit breaker.",
+    "kind": "new method",
+    "level": "advanced"
+  },
+  "arxiv:2612.04691": {
+    "keep": false
+  },
+  "arxiv:2612.06466": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We study the fractional perfect matching polytopes of Delaunay triangulations arising from hyperelliptic Riemann surfaces and prove that equilateral triangulations with all vertex degrees equal exist only in genus 2 and 5.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.07018": {
+    "keep": false
+  },
+  "arxiv:2612.07786": {
+    "keep": false
+  },
+  "arxiv:2611.38845": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We show that standard heterogeneous-agent models fail to reproduce the empirical finding that the household consumption tail index exceeds the wealth index, presenting a theoretical Pareto trap.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.00686": {
+    "keep": false
+  },
+  "arxiv:2612.07824": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We prove that the Gatheral conjecture holds for uncorrelated stochastic volatility models under mild regularity conditions if the local volatility slice is U-shaped for every rescaling.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.06880": {
+    "keep": false
+  },
+  "arxiv:2612.07695": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We formulate the effective field theory of perturbations around compact objects in scalar-tensor theories with a timelike scalar profile, showing how spatial diffeomorphism invariance imposes consistency relations.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2611.38503": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We demonstrate that independent LLM trading signals exhibit highly correlated errors, acting as a single effective voter and reducing majority accuracy compared to independent forecasters.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.00659": {
+    "keep": false
+  },
+  "arxiv:2612.07649": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove a conjecture of Friedman, Medina-Mardones and Sinha showing that the intersection map from geometric cochains to cubical cohomology is an isomorphism in all degrees without compactness hypotheses.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.06865": {
+    "keep": false
+  },
+  "arxiv:2612.07242": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We reconstruct the full unitary mixing matrix from known quark and neutrino sub-matrices using dilation, cosine-sine decomposition, and Weyl-Horn theorems to derive rigorous mixing bounds.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2611.38494": {
+    "keep": false
+  },
+  "arxiv:2612.00411": {
+    "keep": false
+  },
+  "arxiv:2612.07611": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that every $k$-arc-strong tournament contains $k$ pairwise arc-disjoint spanning strong subdigraphs under the assumption that the minimum semidegree is sufficiently large.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.07599": {
+    "keep": true,
+    "cat": "AI",
+    "summary": "We give the first algorithm for undiscounted robust Markov decision processes with uncertainty sets that need be neither polytopic nor constant-support.",
+    "kind": "new method",
+    "level": "advanced"
+  },
+  "arxiv:2612.07202": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We formulate experimental procedures as finite-duration trajectories and show that stochastic probabilities constrain the unitary lifts of individual stochastic kernels.",
+    "kind": "theory",
+    "level": "advanced"
+  },
+  "arxiv:2611.38469": {
+    "keep": false
+  },
+  "arxiv:2612.00082": {
+    "keep": false
+  },
+  "arxiv:2612.06795": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove the tropical analogue of the second main theorem for hypersurfaces without requiring any nondegeneracy hypothesis on the map or any growth condition.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.07252": {
+    "keep": true,
+    "cat": "AI",
+    "summary": "We show that generative-model likelihood conflates sample quality with local multiplicity of plausible states, and propose a correction using statistical physics.",
+    "kind": "theory",
+    "level": "advanced"
+  },
+  "arxiv:2612.07114": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We derive necessary-and-sufficient conditions for complete multiplicative separation of the Klein-Gordon equation in general four-dimensional circular stationary and axisymmetric spacetimes.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2611.37725": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We develop a gate-based quantum approach for standard quadratic programming that requires no discretization of decision variables and preserves the continuous optimal value.",
+    "kind": "new method",
+    "level": "expert"
+  },
+  "arxiv:2611.40479": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We introduce a methodology that integrates formal verification into cognitive models by translating them into state machine representations for automated analysis.",
+    "kind": "new method",
+    "level": "advanced"
+  },
+  "arxiv:2612.06685": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that every flow-admissible signed graph admits a nowhere-zero integer 8-flow, improving upon the previous bound of 9.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.07248": {
+    "keep": false
+  },
+  "arxiv:2612.06680": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We show that a strict quantization in the sense of Rieffel can be obtained from Hochschild 2-cocycles when certain complete boundedness conditions are met.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2611.37177": {
+    "keep": false
+  },
+  "arxiv:2611.39363": {
+    "keep": false
+  },
+  "pl:PLY9_deqUck2dHCamTH9oL8pkggaAjQRD5": {
+    "keep": true,
+    "cat": "Russian",
+    "level": "Mixed",
+    "topic": "Russian lessons",
+    "q": 3
+  },
+  "pl:PLD6SPjEPomasUQxxBEBNyZGbzZY6pEfPQ": {
+    "keep": false
+  },
+  "pl:PLVCoHOBztkv2lfOKRVd6iJgcocfX8bQDj": {
+    "keep": false
+  },
+  "pl:PL_C7qfW8K4dlRBPFjbmkhh1V_kmaBdnU-": {
+    "keep": false
   }
 }

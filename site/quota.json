@@ -1,20 +1,20 @@
 {
-  "day": "2026-12-06",
-  "used": 1584,
+  "day": "2026-12-07",
+  "used": 1587,
   "done": [
-    "Goggins|David Goggins podcast|fresh",
-    "Longevity|Valter Longo fasting longevity|fresh",
-    "Russian|learn Russian for beginners A1|top",
-    "Russian|learn Russian full course playlist beginner|playlist",
-    "Cool Stuff|Ben Eater computer engineering build|fresh",
-    "Goggins|David Goggins podcast|top",
-    "Longevity|Valter Longo fasting longevity|top",
-    "Russian|learn Russian for beginners A1|long",
-    "Cool Stuff|Ben Eater computer engineering build|top",
-    "Goggins|David Goggins podcast|long",
-    "Longevity|Valter Longo fasting longevity|long",
-    "Russian|learn Russian for beginners A1|mid",
-    "Cool Stuff|Ben Eater computer engineering build|long",
-    "Goggins|David Goggins speech|fresh"
+    "Goggins|David Goggins speech|fresh",
+    "Longevity|strength training healthy aging|fresh",
+    "Russian|Russian grammar explained|top",
+    "Russian|Russian A1 A2 B1 B2 course playlist|playlist",
+    "Cool Stuff|Practical Engineering infrastructure science|fresh",
+    "Goggins|David Goggins speech|top",
+    "Longevity|strength training healthy aging|top",
+    "Russian|Russian grammar explained|long",
+    "Cool Stuff|Practical Engineering infrastructure science|top",
+    "Goggins|David Goggins speech|long",
+    "Longevity|strength training healthy aging|long",
+    "Russian|Russian grammar explained|mid",
+    "Cool Stuff|Practical Engineering infrastructure science|long",
+    "Goggins|David Goggins workout|fresh"
   ]
 }
