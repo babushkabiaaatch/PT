@@ -8057,7 +8057,8 @@
     "cat": "Goggins",
     "topic": "callousing your mind",
     "q": 4,
-    "kind": "talk"
+    "kind": "talk",
+    "miss": 1
   },
   "UmRfWpOVg1o": {
     "keep": true,
@@ -24513,7 +24514,8 @@
     "cat": "Cool Stuff",
     "topic": "area of a squircle mathematics",
     "q": 5,
-    "kind": "explainer"
+    "kind": "explainer",
+    "sum_fail": 1
   },
   "v9CgR7i0wFk": {
     "keep": false
@@ -25416,7 +25418,8 @@
     "cat": "Cool Stuff",
     "topic": "cosmic rays and computer errors",
     "q": 5,
-    "kind": "explainer"
+    "kind": "explainer",
+    "sum_fail": 1
   },
   "GvI5LnhZs5Y": {
     "keep": false
@@ -33051,7 +33054,8 @@
     "cat": "Cool Stuff",
     "topic": "digital signal processing",
     "q": 5,
-    "kind": "other"
+    "kind": "other",
+    "sum_fail": 1
   },
   "tGMSARJk7cA": {
     "keep": true,
@@ -36004,7 +36008,8 @@
     "cat": "Cool Stuff",
     "topic": "visual proofs series sums",
     "q": 5,
-    "kind": "explainer"
+    "kind": "explainer",
+    "sum_fail": 1
   },
   "mUK-j5bKk0Q": {
     "keep": true,
@@ -37721,7 +37726,8 @@
     "cat": "Cool Stuff",
     "topic": "kinetic energy physics",
     "q": 5,
-    "kind": "explainer"
+    "kind": "explainer",
+    "sum_fail": 1
   },
   "xtsSlnyqrQI": {
     "keep": true,
@@ -52119,7 +52125,8 @@
     "cat": "Goggins",
     "topic": "mental toughness dialogue",
     "q": 4,
-    "kind": "talk"
+    "kind": "talk",
+    "miss": 1
   },
   "WkH43RI5wKI": {
     "keep": true,
@@ -53884,7 +53891,7 @@
   },
   "n09SAJRokV0": {
     "keep": true,
-    "miss": 1
+    "miss": 2
   },
   "A_5xGnBny0k": {
     "keep": true,
@@ -54547,6 +54554,618 @@
     "keep": false
   },
   "pl:PL_C7qfW8K4dlRBPFjbmkhh1V_kmaBdnU-": {
+    "keep": false
+  },
+  "OURyWqHb5M4": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "viewer health discovery",
+    "q": 3,
+    "kind": "explainer"
+  },
+  "Gg3V1nAbtVE": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "raw motivation",
+    "q": 4,
+    "kind": "compilation"
+  },
+  "h-04Az3IQqA": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "travel Russian",
+    "q": 4,
+    "kind": "lesson",
+    "level": "Mixed"
+  },
+  "fh_q6fizJC8": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "endurance mindset",
+    "q": 4,
+    "kind": "compilation"
+  },
+  "UEyEkjKtzEw": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "travel vocabulary",
+    "q": 4,
+    "kind": "lesson",
+    "level": "Mixed",
+    "sum_fail": 1
+  },
+  "bgTvXCGkdj0": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "mental strength hindi",
+    "q": 3,
+    "kind": "explainer"
+  },
+  "1GDR1pGEJzg": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "everyday phrases",
+    "q": 5,
+    "kind": "lesson",
+    "level": "B1"
+  },
+  "fIuqlJeBu5k": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "documentary bio",
+    "q": 3,
+    "kind": "documentary"
+  },
+  "bp9gdby-0sw": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "shadowing practice",
+    "q": 4,
+    "kind": "lesson",
+    "level": "B1"
+  },
+  "ZrtamRziQwQ": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "childhood story",
+    "q": 3,
+    "kind": "documentary"
+  },
+  "fgAKRnztnfQ": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "conversation practice",
+    "q": 4,
+    "kind": "interview",
+    "level": "Mixed"
+  },
+  "283pK5Ui04E": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "weight loss story",
+    "q": 4,
+    "kind": "documentary"
+  },
+  "sa5luYgmAQ4": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "cinema vocabulary",
+    "q": 4,
+    "kind": "lesson",
+    "level": "B1"
+  },
+  "APEUXlYdLn8": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "mental toughness",
+    "q": 4,
+    "kind": "compilation"
+  },
+  "Ski5rbE2j9Q": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "verbs of perception",
+    "q": 4,
+    "kind": "lesson",
+    "level": "A2"
+  },
+  "7_UqVX5lhgs": {
+    "keep": false
+  },
+  "CUKofcJVvNk": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "listening practice",
+    "q": 4,
+    "kind": "lesson",
+    "level": "B1"
+  },
+  "kVKuZxTlCTU": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "live motivation",
+    "q": 3,
+    "kind": "talk"
+  },
+  "KXLvGHxyeqc": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "conversational practice",
+    "q": 4,
+    "kind": "lesson",
+    "level": "B1"
+  },
+  "TXKAYsDs6SM": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "training audios",
+    "q": 3,
+    "kind": "compilation"
+  },
+  "arxiv:2612.11330": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove Haiman's conjecture for every hook shape, every $w$, and every $n$, yielding a semiring of traces and graded Murnaghan-Nakayama inequalities.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.11027": {
+    "keep": true,
+    "cat": "AI",
+    "summary": "We show SGD still learns a single neuron at the Gaussian rate when the target direction is spread across coordinates or under symmetric distributions with small l4 norm.",
+    "kind": "theory",
+    "level": "advanced"
+  },
+  "arxiv:2612.11708": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We present a formalism combining operator and graph theory by representing Bayesian network conditional probability distributions as transition kernels of bounded Markov operators.",
+    "kind": "new method",
+    "level": "expert"
+  },
+  "arxiv:2612.09851": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We show that GRPO's reward normalization makes an execution desk's training invariant to order cost scale, treating every order equally like inverse-volatility weighting.",
+    "kind": "theory",
+    "level": "advanced"
+  },
+  "arxiv:2612.10752": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We prove formally in the Lean 4 kernel that a single procedural boundary neuron parameterized by a coordinate seed resolves XOR, XNOR, and all 16 Boolean functions.",
+    "kind": "formal proof",
+    "level": "advanced"
+  },
+  "arxiv:2612.11666": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We provide counterexamples to the generalized Terao conjecture and the generic splitting type conjecture for arrangements of 21 lines.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.11518": {
+    "keep": true,
+    "cat": "AI",
+    "summary": "We develop a unified merge calculus for learning-rate scaling on neural computation graphs with heterogeneous merge rules.",
+    "kind": "new method",
+    "level": "advanced"
+  },
+  "arxiv:2612.11461": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We prove that all-or-nothing oblivious transfer cannot be implemented with unconditional security and that quantum protocols outperform classical ones at p=1/2.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.08778": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We study risk budgeting portfolios under different risk measures like Standard Deviation, VaR, Expected Shortfall, and Expectiles to evaluate their key properties.",
+    "kind": "theory",
+    "level": "advanced"
+  },
+  "arxiv:2612.09318": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We prove a global identifiability theorem for scalar-output, real-analytic Kolmogorov-Arnold networks with one hidden layer under a rank condition.",
+    "kind": "formal proof",
+    "level": "expert"
+  },
+  "arxiv:2612.11149": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove a corrected formula for tau(t) for every real t>=0, resolving questions around the density of sets without {n,2n,3n}.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.11455": {
+    "keep": true,
+    "cat": "AI",
+    "summary": "We enable vertical federated graph learning collaboration through task-compatible output distributions while keeping internal representations local.",
+    "kind": "new method",
+    "level": "advanced"
+  },
+  "arxiv:2612.11275": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We develop a fully time-dependent analytical framework for compact binary populations driven by gravitational waves, deriving an exact solution via the method of characteristics.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.09638": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We develop a hybrid path-integral and neural-surrogate framework for option pricing under the Merton-Garman stochastic volatility model that reduces the path integral.",
+    "kind": "new method",
+    "level": "advanced"
+  },
+  "arxiv:2612.09157": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We examine 12,613 arXiv preprints and find that the share reporting a Lean proof rose from zero in November 2025 to 1.28% in November 2026.",
+    "kind": "other",
+    "level": "advanced"
+  },
+  "arxiv:2612.11578": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove the symmetric q-stability conjecture for Boolean functions at critical endpoints q = 1/2 and q = 9 for all correlations, providing an exact characterization of extremizers.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.11287": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "In a scalar repeated-decision model with quadratic cost, we derive the sharp constant in local-minimax regret and show that a fixed-magnitude probe followed by commitment is Bayes optimal.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.10889": {
+    "keep": false
+  },
+  "arxiv:2612.02887": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We augment martingale optimal transport with statically traded observables, adding linear pricing constraints and multipliers to enlarge the static hedge space for multi-asset exotics.",
+    "kind": "new method",
+    "level": "expert"
+  },
+  "arxiv:2612.10430": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We prove that pretraining exponentially attenuates task confusion in class-incremental learning, bounding the task confusion gap of prototype-based learners on pretrained backbones.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.09287": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We give an overview of the proof that the free Burnside group B(m,n) is infinite for m>=2 and every odd n>=449, updating the nesting constant and induction steps.",
+    "kind": "new proof",
+    "level": "expert"
+  },
+  "arxiv:2612.10703": {
+    "keep": false
+  },
+  "arxiv:2612.10596": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We create spinons with controlled gauge charges on a Rydberg quantum simulator and directly observe their single-event spatiotemporal dynamics.",
+    "kind": "new method",
+    "level": "expert"
+  },
+  "arxiv:2612.10829": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We prove the existence of an optimal dynamic feedback prevention strategy that minimizes the ultimate probability of ruin in a Cramér-Lundberg risk model.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.09773": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We characterize round complexity in discrete diffusion language models through dependency depth and cut capacity, proving explicit coordinate-local continuous-time bounds.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.09162": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that the square term matrix problem is undecidable even for a fixed signature, utilizing a marker lemma that forces a pointwise identity.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.11681": {
+    "keep": false
+  },
+  "arxiv:2612.10394": {
+    "keep": false
+  },
+  "arxiv:2612.10106": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We develop a high-order compact ADI-IMEX penalty method for pricing American put options under the Bates stochastic volatility jump-diffusion model.",
+    "kind": "new method",
+    "level": "expert"
+  },
+  "arxiv:2612.08936": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We study reinforcement learning in formal theorem proving using Lean 4, combining a 4B policy model, a 2B value model, and best-first search in a closed training loop.",
+    "kind": "formal proof",
+    "level": "expert"
+  },
+  "arxiv:2612.09665": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We disprove the 1951 multiplier conjecture by constructing five infinite families of counterexamples with abelian noncyclic groups.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.11257": {
+    "keep": true,
+    "cat": "AI",
+    "summary": "We show that soft-margin support vector machines are zero-temperature limits of a maximum-entropy gas of fermions, proving a residual-entropy law.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.11491": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We develop a detuning-compensation scheme to implement Bell-state preparation and half-exchange entangling gates for two qubits with unequal couplings to a common cavity.",
+    "kind": "new method",
+    "level": "advanced"
+  },
+  "arxiv:2612.11507": {
+    "keep": false
+  },
+  "arxiv:2612.10231": {
+    "keep": false
+  },
+  "arxiv:2612.09636": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We survey conjectures including the Bost, Baum-Connes, and Novikov conjectures, and prove new inheritance properties for the assembly map.",
+    "kind": "survey",
+    "level": "expert"
+  },
+  "arxiv:2612.11042": {
+    "keep": false
+  },
+  "arxiv:2612.11331": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We investigate complex saddles and fluctuation determinants in Schwarzian theory, deriving the exact reduced fluctuation determinant along a specific family.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.07868": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We propose a belief-augmented two-timescale learning algorithm for general-sum stochastic games and prove its high-probability convergence to an epsilon-Nash equilibrium.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.09110": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "Access to formal libraries significantly increases AI theorem proving success rates and reduces the size of generated formal developments.",
+    "kind": "benchmark",
+    "level": "expert"
+  },
+  "arxiv:2612.09549": {
+    "keep": false
+  },
+  "arxiv:2612.11039": {
+    "keep": false
+  },
+  "arxiv:2612.11329": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We show that averaged four-point out-of-time-ordered correlators in locally scrambling systems can be efficiently simulated classically.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.07739": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We develop a closed-form structural credit model for perpetual preferred equity issued against a Bitcoin reserve by adapting the Black and Cox perpetual-claim closed form.",
+    "kind": "theory",
+    "level": "advanced"
+  },
+  "arxiv:2612.08225": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We organize a distributed human audit framework for a machine-checked Lean 4 development targeting the Riemann hypothesis.",
+    "kind": "formal proof",
+    "level": "expert"
+  },
+  "arxiv:2612.10117": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove unconditionally that for every 10-point CAT(0) pseudometric obeying Zhou's copositive mass bound, the sum of distances on the 15 Petersen edges is at most 12.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.11691": {
+    "keep": false
+  },
+  "arxiv:2612.11228": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "Every state of two four-level systems with positive partial transpose has Schmidt number at most three.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.07502": {
+    "keep": false
+  },
+  "arxiv:2612.07926": {
+    "keep": false
+  },
+  "arxiv:2612.10076": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "For dualizable abelian fibrations, we introduce a purity condition for the convolution object and prove it implies the existence of a multiplicative decomposition.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.11599": {
+    "keep": false
+  },
+  "arxiv:2612.10671": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We study the elliptic lift of the sum-residue lens block and prove the corresponding elliptic beta integral.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.11615": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We introduce a multivariate point process model with random jump sizes combining exogenous common shocks and endogenous Hawkes excitation, establishing a law of large numbers.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.07506": {
+    "keep": false
+  },
+  "arxiv:2612.08871": {
+    "keep": false
+  },
+  "arxiv:2612.11549": {
+    "keep": false
+  },
+  "arxiv:2612.10362": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We study coherent Rokhsar-Kivelson deformations and incoherent local decoherence in non-Abelian quantum doubles and fracton codes, yielding explicit uniform single-site Dobrushin and paired-block gaps.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.10372": {
+    "keep": false
+  },
+  "arxiv:2612.07467": {
+    "keep": false
+  },
+  "arxiv:2612.11113": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We derive the asymptotic expansion of the recurrence coefficients for generalized Freud weights as n goes to infinity up to order n^-5/2 and prove it holds to every order.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.11290": {
+    "keep": true,
+    "cat": "AI",
+    "summary": "We introduce RIFT, a training-free activation-steering method targeting post-answer rumination in large reasoning models, which shortens generations while preserving task and answer content.",
+    "kind": "new method",
+    "level": "advanced"
+  },
+  "arxiv:2612.11693": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We show that noncompact initial data produce exact tail mimickers for Minkowski spacetime and that second-order black hole tails cancel because the source is the wave operator acting on a local function.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.08991": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "A retrospective census of QuantLib merged pull requests shows that nearly thirty percent of historical behavior-affecting bug fixes would have been flagged by a specification-first property list.",
+    "kind": "theory",
+    "level": "advanced"
+  },
+  "arxiv:2612.09079": {
+    "keep": false
+  },
+  "arxiv:2612.10969": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We resolve Hoffman's problem for graphs with clique number at least 90, proving a characterization of graphs whose second largest adjacency eigenvalue does not exceed 1.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.11284": {
+    "keep": false
+  },
+  "arxiv:2612.11449": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We present a complete analytical classification of ergoregion mergers in 5D Myers-Perry binaries using an exact criterion governed by a single combination of individual black-hole dipole parameters.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.08823": {
+    "keep": false
+  },
+  "arxiv:2612.08710": {
+    "keep": false
+  },
+  "arxiv:2612.10346": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that two graphs H and F pack whenever (Δ(H)+1)(Δ(F)+1)≤(1-ε)n for sufficiently large n, settling the Bollobás-Eldridge-Catlin conjecture asymptotically.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.11244": {
+    "keep": true,
+    "cat": "AI",
+    "summary": "We recover each head's merged score matrix and value vector in an orthogonal attention layer by querying first-token Hessian matrices and scalar outputs.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.10916": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We investigate rotating Teo wormholes as a source of astrophysical flares, showing that magnetic reconnection efficiency and extracted power can exceed rotating black holes under certain parameters.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.08253": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We develop a spectral multiresolution framework for implementing desired portfolio paths across temporal scales by applying a linear multiresolution decomposition to portfolio weights.",
+    "kind": "new method",
+    "level": "advanced"
+  },
+  "arxiv:2612.08419": {
+    "keep": false
+  },
+  "pl:PL08erBA1G3FFnnQ3ipAQxt3BAVKTqqspt": {
+    "keep": false
+  },
+  "pl:PLQda6-8Y6EjE": {
+    "keep": true,
+    "cat": "Russian",
+    "level": "A1",
+    "topic": "grammar and adjectives",
+    "q": 4
+  },
+  "pl:PLwq3nHRKurEawLyW-zpk_nUWvVRGgjSbA": {
+    "keep": true,
+    "cat": "Russian",
+    "level": "Mixed",
+    "topic": "vocabulary lessons",
+    "q": 4
+  },
+  "pl:PL5K8-H0l7RQdlExrbVoTg-yryw1A5shsX": {
+    "keep": true,
+    "cat": "Russian",
+    "level": "A1",
+    "topic": "beginner grammar course",
+    "q": 5
+  },
+  "pl:PLpLRk365gbPaY0U_9zYYRY5JmStMZ9NSI": {
+    "keep": false
+  },
+  "pl:PL8MO3a2YR81-cTgXcTzC1Ej7m2a5mgi1-": {
+    "keep": false
+  },
+  "pl:PLT6_Jh44oTlnOJt_zxQVr7LU1b0MMo4U6": {
     "keep": false
   }
 }

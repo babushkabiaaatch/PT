@@ -1,20 +1,20 @@
 {
-  "day": "2026-12-07",
-  "used": 1587,
+  "day": "2026-12-08",
+  "used": 1589,
   "done": [
-    "Goggins|David Goggins speech|fresh",
-    "Longevity|strength training healthy aging|fresh",
-    "Russian|Russian grammar explained|top",
-    "Russian|Russian A1 A2 B1 B2 course playlist|playlist",
-    "Cool Stuff|Practical Engineering infrastructure science|fresh",
-    "Goggins|David Goggins speech|top",
-    "Longevity|strength training healthy aging|top",
-    "Russian|Russian grammar explained|long",
-    "Cool Stuff|Practical Engineering infrastructure science|top",
-    "Goggins|David Goggins speech|long",
-    "Longevity|strength training healthy aging|long",
-    "Russian|Russian grammar explained|mid",
-    "Cool Stuff|Practical Engineering infrastructure science|long",
-    "Goggins|David Goggins workout|fresh"
+    "Goggins|David Goggins workout|fresh",
+    "Longevity|metabolic health insulin resistance|fresh",
+    "Russian|Russian listening practice A2 B1|top",
+    "Russian|Russian grammar lessons playlist|playlist",
+    "Cool Stuff|SmarterEveryDay engineering science experiment|fresh",
+    "Goggins|David Goggins workout|top",
+    "Longevity|metabolic health insulin resistance|top",
+    "Russian|Russian listening practice A2 B1|long",
+    "Cool Stuff|SmarterEveryDay engineering science experiment|top",
+    "Goggins|David Goggins workout|long",
+    "Longevity|metabolic health insulin resistance|long",
+    "Russian|Russian listening practice A2 B1|mid",
+    "Cool Stuff|SmarterEveryDay engineering science experiment|long",
+    "Goggins|David Goggins documentary|fresh"
   ]
 }
