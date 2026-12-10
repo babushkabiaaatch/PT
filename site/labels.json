@@ -8058,7 +8058,7 @@
     "topic": "callousing your mind",
     "q": 4,
     "kind": "talk",
-    "miss": 1
+    "miss": 2
   },
   "UmRfWpOVg1o": {
     "keep": true,
@@ -14680,7 +14680,8 @@
     "q": 5,
     "kind": "course",
     "level": "Mixed",
-    "sum_fail": 2
+    "sum_fail": 2,
+    "miss": 1
   },
   "mQ1uBcrHodo": {
     "keep": true,
@@ -30002,7 +30003,8 @@
     "cat": "Cool Stuff",
     "topic": "jwst geometry optics",
     "q": 5,
-    "kind": "explainer"
+    "kind": "explainer",
+    "sum_fail": 1
   },
   "ZLTyX4zL2Fc": {
     "keep": true,
@@ -52126,7 +52128,7 @@
     "topic": "mental toughness dialogue",
     "q": 4,
     "kind": "talk",
-    "miss": 1
+    "miss": 2
   },
   "WkH43RI5wKI": {
     "keep": true,
@@ -55167,5 +55169,639 @@
   },
   "pl:PLT6_Jh44oTlnOJt_zxQVr7LU1b0MMo4U6": {
     "keep": false
+  },
+  "8fZ4BPxORzI": {
+    "keep": false,
+    "why": "not embeddable"
+  },
+  "Q-vcYjBlAR0": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "fields medal mathematics",
+    "q": 4,
+    "kind": "interview"
+  },
+  "PCu_BNNI5x4": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "grandi series mathematics",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "pqv2esUlMdc": {
+    "keep": false
+  },
+  "GCZWmyEicIk": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "inflammation healthspan science",
+    "q": 4,
+    "kind": "talk"
+  },
+  "sukc3EVL96o": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "apartment hunting moscow",
+    "q": 4,
+    "kind": "lesson",
+    "level": "B1"
+  },
+  "f8CXG7dS-D0": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "euler formula visual math",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "Vp570S6Plt8": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "infinity levels mathematics",
+    "q": 4,
+    "kind": "explainer"
+  },
+  "xpxtkiCuW-0": {
+    "keep": false
+  },
+  "0i3xp4j_PEA": {
+    "keep": false
+  },
+  "tcDA9UqQs-A": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "russian for beginners",
+    "q": 4,
+    "kind": "lesson",
+    "level": "A1"
+  },
+  "OOMx2BHHWtE": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "essential math concepts",
+    "q": 5,
+    "kind": "talk"
+  },
+  "E8F7ae8fyJU": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "geometry formula asmrmath",
+    "q": 4,
+    "kind": "other"
+  },
+  "tNNQh_QpuJ8": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "navy seal hell week",
+    "q": 4,
+    "kind": "interview"
+  },
+  "zc7F7rpQSOw": {
+    "keep": false
+  },
+  "Qs_QZiJQ9ZU": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "medical terms vocabulary",
+    "q": 4,
+    "kind": "lesson",
+    "level": "A2"
+  },
+  "gZd6uqiqbeQ": {
+    "keep": false
+  },
+  "bKEzbzMhG-k": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "skin longevity science",
+    "q": 4,
+    "kind": "talk"
+  },
+  "KFH27RcJrzo": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "beginner food vocabulary",
+    "q": 4,
+    "kind": "lesson",
+    "level": "A1"
+  },
+  "DkYmp15qD7Y": {
+    "keep": false
+  },
+  "2TCtgcahgAU": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "psychedelics longevity science",
+    "q": 4,
+    "kind": "talk"
+  },
+  "5rnvBAUPWEo": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "basic russian words",
+    "q": 4,
+    "kind": "lesson",
+    "level": "A1"
+  },
+  "00iyQXiJy3M": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "cant hurt me book summary",
+    "q": 4,
+    "kind": "explainer"
+  },
+  "VLB7hmRuABY": {
+    "keep": false
+  },
+  "tCUeDAVoPRw": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "beginner phrases russian",
+    "q": 4,
+    "kind": "lesson",
+    "level": "A1"
+  },
+  "7kC12-i2oiI": {
+    "keep": false
+  },
+  "4l8DpEEWHhs": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "epidemiology aging Q&A",
+    "q": 4,
+    "kind": "interview"
+  },
+  "_Y5Cryy9zVs": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "common russian phrases",
+    "q": 4,
+    "kind": "lesson",
+    "level": "A2"
+  },
+  "Fepbt2beF20": {
+    "keep": false
+  },
+  "YQagUsX6mcU": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "muscle aging science",
+    "q": 5,
+    "kind": "interview"
+  },
+  "360aIXlm6fI": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "russian cases grammar",
+    "q": 5,
+    "kind": "lesson",
+    "level": "A2"
+  },
+  "jkY2Pelq2W8": {
+    "keep": false
+  },
+  "WQWzfSxDaoc": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "muscle strength longevity",
+    "q": 4,
+    "kind": "talk"
+  },
+  "hrnOcBAMCN4": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "conversational phrases",
+    "q": 4,
+    "kind": "lesson",
+    "level": "A2"
+  },
+  "SkmYl-Ve7oA": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "david goggins training stories",
+    "q": 4,
+    "kind": "interview"
+  },
+  "pUdBQU6b4i0": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "nad benefits cellular repair",
+    "q": 4,
+    "kind": "talk"
+  },
+  "imK7TNhbnOc": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "jobs vocabulary",
+    "q": 4,
+    "kind": "lesson",
+    "level": "A1"
+  },
+  "0zHnSXRGrzc": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "cutting-edge aging science",
+    "q": 5,
+    "kind": "talk"
+  },
+  "tRNmt_Bq480": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "russian vocabulary tips",
+    "q": 4,
+    "kind": "lesson",
+    "level": "A2"
+  },
+  "60C2ABKEXXA": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "longevity trends science",
+    "q": 4,
+    "kind": "talk"
+  },
+  "7D9A_zwldmY": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "tourist russian vocabulary",
+    "q": 3,
+    "kind": "lesson",
+    "level": "A1"
+  },
+  "P6UIhWDyFwI": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "strength healthspan advantage",
+    "q": 4,
+    "kind": "talk"
+  },
+  "sIFhuJAOYlI": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "common russian words",
+    "q": 4,
+    "kind": "lesson",
+    "level": "A1"
+  },
+  "Ym5FkuhXQWY": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "medicine optimization healthspan",
+    "q": 5,
+    "kind": "talk"
+  },
+  "arxiv:2612.13046": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We provide a Trotter-operator proof and explicit non-asymptotic bounds for the sufficiency part of the non-classical Rotar central limit theorem.",
+    "kind": "new proof",
+    "level": "expert"
+  },
+  "arxiv:2612.13660": {
+    "keep": true,
+    "cat": "AI",
+    "summary": "We identify a ratchet mechanism called coherent fitting, driven by Cancellation Tension, that forces neural networks to progress from simple shared features to finer ones ahead of memorization.",
+    "kind": "new method",
+    "level": "advanced"
+  },
+  "arxiv:2612.13173": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We formalize and check core quantum algorithm results in Lean 4 to test assumptions of reuse and trace how mathematical flaws propagate across papers.",
+    "kind": "formal proof",
+    "level": "expert"
+  },
+  "arxiv:2612.10760": {
+    "keep": false
+  },
+  "arxiv:2612.13307": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We prove that every weakly reversible mass-action system of deficiency zero has a unique positive equilibrium that is globally asymptotically stable, with a Lean 4 formalization.",
+    "kind": "formal proof",
+    "level": "expert"
+  },
+  "arxiv:2612.13459": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We disprove Stern's persistence conjecture by constructing an explicit non-2-colorable clutter on seven vertices whose edge ideal fails the persistence property.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.13066": {
+    "keep": false
+  },
+  "arxiv:2612.13595": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We develop a spectral-projection verification algorithm and prove an O(1) versus square root of N quantum oracle separation for coupled classical oscillator networks.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.13479": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We describe the portfolio diversification structure using its manifold of constant risk governed by a fundamental matrix analogous to Finsler geometry.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.12033": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We construct a bounded linear operator on complex Lebesgue spaces for every p between 1 and infinity whose only closed invariant subspaces are trivial.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.12823": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We disprove Grünbaum's edge-coloring conjecture for orientable surfaces of genera three and four by constructing cubic graphs with no proper 3-edge-coloring.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.12999": {
+    "keep": false
+  },
+  "arxiv:2612.13040": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We present an exposition and formal derivation of the proof that Parity is not in QAC0, establishing new results on quantum pseudorandomness and circuit complexity.",
+    "kind": "new proof",
+    "level": "expert"
+  },
+  "arxiv:2612.12082": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We organize fractional distribution families around the polynomially tilted positive stable variable and provide an explicit parameter mapping for fractional gamma and chi variables.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.08781": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We obtain sound and complete proof calculi with object-level syntax for modal logics from a deep embedding in classical higher-order logic.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.13579": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We derive convolution and Beta integral formulas for Wishart block laws and prove the Genest--Ouimet--Richards grouped determinant lower-tail conjecture.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.13640": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We prove that deletion substitution redundancy without new variables is not stronger than deletion blocked-clause proofs, showing polynomial equivalence among these clausal proof systems.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.13519": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We present Proteus, an executable WebAssembly interval analyzer proved sound in Lean 4 against its control-flow graph builder and interpreter steps.",
+    "kind": "formal proof",
+    "level": "expert"
+  },
+  "arxiv:2612.13484": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that the lazy random-transposition chain on Dyck paths of length 2n mixes in theta(n log n) steps in total variation, answering a prior question.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.13290": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We study symmetries and conservation laws of classical field theories yielding conserved charges via integration on submanifolds of higher codimension, proving a Noether-type result.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.13338": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "This paper investigates the extension of Blackwell-type laws and a calculus of indices for the Williamson transform and Kendall renewal beyond regular variation using Matuszewska indices.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.13138": {
+    "keep": false
+  },
+  "arxiv:2612.13277": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We classify the exact area minimizers and generalized minimizers of Gamow's liquid drop model in two dimensions and determine the optimal component counts.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.10349": {
+    "keep": false
+  },
+  "arxiv:2612.05824": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We present Settle, a proof assistant using Python input that outputs standard mathematical text simultaneously checked during formalization.",
+    "kind": "formal proof",
+    "level": "expert"
+  },
+  "arxiv:2612.12972": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove a support theorem, Krylov-type estimates, and Hölder regularity bounds for non-symmetric integro-differential operators with diffusive components using a probabilistic approach.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.13127": {
+    "keep": false
+  },
+  "arxiv:2612.12980": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We prove that the Lieb-Oxford constant strictly lies below the ion-sphere value, resolving a long-standing upper bound for general densities in three dimensions.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.09863": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We develop spectral methods combining Fourier transformation and Chebyshev approximation to price cumulative and consecutive European Parisian options under piecewise-constant local volatility.",
+    "kind": "new method",
+    "level": "expert"
+  },
+  "arxiv:2612.03923": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We present LeanInfoTheory, a reusable Lean 4 library providing a formal foundation for finite discrete information theory above mathlib.",
+    "kind": "formal proof",
+    "level": "expert"
+  },
+  "arxiv:2612.12391": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove four Andrews-Gordon-type partition identities conjectured by Kanade, Russell, Tsuchioka, and Warnaar using a newly derived B2 Bailey lemma and inversion formula.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.12986": {
+    "keep": false
+  },
+  "arxiv:2612.12924": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We prove a tight lower bound for exact quantum query complexity on symmetric total Boolean functions, showing a maximum twofold speedup over deterministic query complexity.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.09652": {
+    "keep": false
+  },
+  "arxiv:2612.12461": {
+    "keep": false
+  },
+  "arxiv:2612.11603": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "This paper establishes new bounds and determines the prime divisors of the greatest common divisor of central binomial coefficients with coprime lower and upper indices.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.12659": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "This work bridges the gap between single-band heuristic theories and macroscopic effective field theories of fractional quantum Hall liquids and fractional Chern insulators.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.11382": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "The authors establish unified lower and upper bounds for the maximum number of nondegenerate positive roots of fewnomial systems, including a sharp bivariate five-monomial bound.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.12376": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "The quasi-Keplerian parametrization of eccentric equatorial geodesics around a Kerr black hole in harmonic coordinates is derived through the fifth post-Newtonian order.",
+    "kind": "new method",
+    "level": "expert"
+  },
+  "arxiv:2612.05905": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "This article recovers the convexity propagation property for martingale diffusions on the real line using an elementary probabilistic approach based on Erlang's method of stages.",
+    "kind": "new proof",
+    "level": "advanced"
+  },
+  "arxiv:2612.09573": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "This paper proves that every nonempty proper guarded clone over a finite alphabet has a finite basis of at most three operations.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.10202": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "The authors derive a uniform closed formula for the local density of an arbitrary quadratic lattice over the ring of integers of any finite extension of Q_2.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.12228": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "This paper investigates the gauge decomposition of quantum Fisher information for the Aharonov-Bohm phase and proves how it separates into source and probe contributions.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.10098": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "This work proves the existence of diagonal hypersquares avoiding hyperstationary sets in the constructible universe L.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.12759": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that the asymptotic minimum d-degree threshold for a Hamilton l-cycle with linear colour discrepancy in red-blue k-graphs coincides with the uncoloured threshold.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.13547": {
+    "keep": false
+  },
+  "arxiv:2612.13401": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We study linear perturbations of Einstein black holes in four-dimensional quadratic gravity, showing characteristics coincide with the background null cone and deriving odd-parity equations.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.11172": {
+    "keep": false
+  },
+  "arxiv:2612.12368": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that 2 is not a square in F for a field whose maximal pro-2 Galois group is a Demushkin group of rank 3, showing it is isomorphic to the group computed by Serre in 1963.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.13300": {
+    "keep": false
+  },
+  "arxiv:2612.13293": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that unitary invariance of Connes spectral distance is equivalent to optimal elements commuting with state differences for finite-dimensional spectral triples.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.10971": {
+    "keep": false
+  },
+  "arxiv:2612.12316": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove functional limit theorems for l^p functionals of stationary stable processes associated to dynamical systems with dissipative flows, exhibiting short-range dependence.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.13159": {
+    "keep": false
+  },
+  "arxiv:2612.13158": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We study quantum-to-classical no-signaling boxes and show that under local operations and shared entanglement, a Bell projector can appear with weight at most 1/4.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.10679": {
+    "keep": false
+  },
+  "arxiv:2612.12178": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We show that if the digit sum of a starting value is a positive power of the base, an infinite sequence of digit-sum quotients can be obtained, and construct periodic sequences.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.13142": {
+    "keep": false
+  },
+  "arxiv:2612.13091": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We show that after a slow linear ramp to criticality, growing mesoscopic subsystems can fully revive at the first ballistic rephasing time despite global wave function orthogonality.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "pl:PLooU4MMjpka__zmPucviKi8AswTvacz6F": {
+    "keep": true,
+    "cat": "Russian",
+    "level": "A1",
+    "topic": "beginner college course",
+    "q": 5
   }
 }
