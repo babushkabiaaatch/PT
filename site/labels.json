@@ -14681,7 +14681,7 @@
     "kind": "course",
     "level": "Mixed",
     "sum_fail": 2,
-    "miss": 1
+    "miss": 2
   },
   "mQ1uBcrHodo": {
     "keep": true,
@@ -18280,7 +18280,8 @@
     "cat": "Goggins",
     "topic": "biography documentary",
     "q": 5,
-    "kind": "documentary"
+    "kind": "documentary",
+    "sum_fail": 1
   },
   "v3ncUYKme4k": {
     "keep": true,
@@ -19484,7 +19485,8 @@
     "cat": "Longevity",
     "topic": "extending lifespan research",
     "q": 5,
-    "kind": "interview"
+    "kind": "interview",
+    "sum_fail": 1
   },
   "ijnogUK3j9I": {
     "keep": true,
@@ -20334,7 +20336,8 @@
     "topic": "slow russian conversation",
     "q": 5,
     "kind": "lesson",
-    "level": "A2"
+    "level": "A2",
+    "sum_fail": 1
   },
   "uxPdPpi5W4o": {
     "keep": true,
@@ -22183,7 +22186,8 @@
     "cat": "Cool Stuff",
     "topic": "very long baseline interferometry",
     "q": 5,
-    "kind": "explainer"
+    "kind": "explainer",
+    "sum_fail": 1
   },
   "pXoZQsZP2PY": {
     "keep": true,
@@ -26366,7 +26370,8 @@
     "cat": "Cool Stuff",
     "topic": "rolling dice highest value",
     "q": 5,
-    "kind": "explainer"
+    "kind": "explainer",
+    "sum_fail": 1
   },
   "KOHTJZTaaNI": {
     "keep": true,
@@ -29762,7 +29767,8 @@
     "cat": "Cool Stuff",
     "topic": "heegner numbers ramanujan constant",
     "q": 5,
-    "kind": "explainer"
+    "kind": "explainer",
+    "sum_fail": 1
   },
   "MacVqujSXWE": {
     "keep": true,
@@ -31188,7 +31194,8 @@
     "cat": "Cool Stuff",
     "topic": "triangle equations",
     "q": 5,
-    "kind": "explainer"
+    "kind": "explainer",
+    "sum_fail": 1
   },
   "ELA8gNNMHoU": {
     "keep": true,
@@ -32275,7 +32282,8 @@
     "cat": "Cool Stuff",
     "topic": "kite rhombus hectapentacontahedron",
     "q": 5,
-    "kind": "other"
+    "kind": "other",
+    "sum_fail": 1
   },
   "2Deq5PKVfeo": {
     "keep": true,
@@ -40582,7 +40590,8 @@
     "cat": "Cool Stuff",
     "topic": "neural networks introduction",
     "q": 5,
-    "kind": "explainer"
+    "kind": "explainer",
+    "sum_fail": 1
   },
   "kzwT3wQWAHE": {
     "keep": true,
@@ -53970,7 +53979,8 @@
     "cat": "Goggins",
     "topic": "navy seal discipline",
     "q": 3,
-    "kind": "talk"
+    "kind": "talk",
+    "miss": 1
   },
   "u-VjC57Dgi8": {
     "keep": false
@@ -54091,7 +54101,8 @@
     "cat": "Goggins",
     "topic": "30-day mental toughness",
     "q": 3,
-    "kind": "talk"
+    "kind": "talk",
+    "miss": 1
   },
   "oLT-moCp0YM": {
     "keep": true,
@@ -55354,7 +55365,8 @@
     "topic": "russian cases grammar",
     "q": 5,
     "kind": "lesson",
-    "level": "A2"
+    "level": "A2",
+    "sum_fail": 1
   },
   "jkY2Pelq2W8": {
     "keep": false
@@ -55803,5 +55815,956 @@
     "level": "A1",
     "topic": "beginner college course",
     "q": 5
+  },
+  "mbybrN0e3s8": {
+    "keep": false,
+    "why": "not embeddable"
+  },
+  "UWqOEH3PLJ0": {
+    "keep": false,
+    "why": "not embeddable"
+  },
+  "Id6T3Bv5BKc": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "NemesIIS ASP.NET vulnerability",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "Qltb4iDnizw": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "Knudsen Pump physics",
+    "q": 5,
+    "kind": "other"
+  },
+  "hXaW5TlZ3RY": {
+    "keep": false
+  },
+  "XViYVrtQgYo": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "neuroscience of meditation",
+    "q": 4,
+    "kind": "lecture"
+  },
+  "AEKPp3o5LsA": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "Russian alphabet review",
+    "q": 4,
+    "kind": "lesson",
+    "level": "A1"
+  },
+  "SWj4o8QadPM": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "P vs NP complexity",
+    "q": 4,
+    "kind": "explainer"
+  },
+  "VqG3jBStan0": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "encryption math and AI",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "hlro-DWTGQI": {
+    "keep": false
+  },
+  "3pCfwRseSdk": {
+    "keep": false
+  },
+  "R0BVj_PjhHs": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "Russian cursive writing",
+    "q": 4,
+    "kind": "lesson",
+    "level": "A1"
+  },
+  "ciNHn38EyRc": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "SQL injection attacks",
+    "q": 5,
+    "kind": "other"
+  },
+  "-5wpm-gesOY": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "timezones in programming",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "D6tFy0vN8Xc": {
+    "keep": false
+  },
+  "OzdBo-2XIZE": {
+    "keep": false
+  },
+  "voLjAyHtH-U": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "crash course A2 Russian",
+    "q": 4,
+    "kind": "lesson",
+    "level": "A2"
+  },
+  "7U-RbOKanYs": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "password cracking methods",
+    "q": 5,
+    "kind": "other"
+  },
+  "PZRI1IfStY0": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "floating point numbers",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "g4U-xXChUzk": {
+    "keep": false
+  },
+  "gUNHsJmy0jg": {
+    "keep": false
+  },
+  "IVZWpqWVxUI": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "Russian vowel pronunciation",
+    "q": 4,
+    "kind": "lesson",
+    "level": "A1"
+  },
+  "_jKylhJtPmI": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "website web vulnerabilities",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "8ZtInClXe1Q": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "secure password storage",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "DaBVWjUbVgw": {
+    "keep": false
+  },
+  "4ABVO_rF59Y": {
+    "keep": false
+  },
+  "DtVUS-i0UMU": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "Russian alphabet in Sinhala",
+    "q": 4,
+    "kind": "lesson",
+    "level": "A1"
+  },
+  "w3_0x6oaDmI": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "electronic voting security",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "1S0aBV-Waeo": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "buffer overflow attacks",
+    "q": 5,
+    "kind": "other"
+  },
+  "LGvFyAx8ZDk": {
+    "keep": false
+  },
+  "gxSenxgkrEA": {
+    "keep": false
+  },
+  "cyRsgwAodWI": {
+    "keep": false
+  },
+  "MijmeoH9LT4": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "Unicode and character encoding",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "de2Hsvxaf8M": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "C programming language history",
+    "q": 5,
+    "kind": "talk"
+  },
+  "DCX2YVsInBQ": {
+    "keep": false
+  },
+  "xiHc3tf0-QQ": {
+    "keep": false
+  },
+  "52bRYf198XY": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "Russian class lesson one",
+    "q": 3,
+    "kind": "lesson",
+    "level": "A1"
+  },
+  "ci1PJexnfNE": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "influence of C language",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "QRYzre4bf7I": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "onion routing TOR network",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "LQODZROajf4": {
+    "keep": false
+  },
+  "eeTWf87EP0g": {
+    "keep": false
+  },
+  "ZGBL5xpB6_U": {
+    "keep": false
+  },
+  "b4b8ktEV4Bg": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "hashing algorithms security",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "HXNhEYqFo0o": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "loops versus recursion",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "c9i5MBrEoq4": {
+    "keep": false
+  },
+  "T6e0ey5dCqI": {
+    "keep": false
+  },
+  "pve9_KC1cR4": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "Russian lesson for beginners",
+    "q": 4,
+    "kind": "lesson",
+    "level": "A1"
+  },
+  "joxQ_XbsPVw": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "deep and dark web",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "BcDZS7iYNsA": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "denial of service attacks",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "NwDy4aCU6Po": {
+    "keep": false
+  },
+  "pychwmQ2yBk": {
+    "keep": false
+  },
+  "GOi7YXc5_5g": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "Russian learning in Sinhala",
+    "q": 4,
+    "kind": "lesson",
+    "level": "A1"
+  },
+  "L5l9lSnNMxg": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "web security XSS",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "88jkB1V6N9w": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "ransomware encryption mechanism",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "wfUU6Jgcrhw": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "david goggins discipline",
+    "q": 4,
+    "kind": "compilation"
+  },
+  "DdeF1nk3DjI": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "blue zones longevity",
+    "q": 4,
+    "kind": "interview"
+  },
+  "rmqpzLS4gL8": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "russian cursive letters",
+    "q": 5,
+    "kind": "lesson",
+    "level": "A2"
+  },
+  "O4xNJsjtN6E": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "aes encryption standard",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "GazC3A4OQTE": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "dijkstras shortest path algorithm",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "jBqef-eRohw": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "david goggins motivation",
+    "q": 4,
+    "kind": "compilation"
+  },
+  "d2NWPG2gB_A": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "enigmas cipher machine",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "i7sm9dzFtEI": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "ackermanns recursive function",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "kfZLt748Rn8": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "david goggins focus",
+    "q": 4,
+    "kind": "talk"
+  },
+  "3TYT1QfdfsM": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "artificial intelligence safety",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "DMtFhACPnTY": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "secure hashing algorithm",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "inBOF-mHd1w": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "david goggins freedom",
+    "q": 4,
+    "kind": "talk"
+  },
+  "TWEXCYQKyDc": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "digital image steganography",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "ySN5Wnu88nE": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "astar search algorithm",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "XDS7ZecNHVM": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "goggins and willink motivation",
+    "q": 4,
+    "kind": "compilation"
+  },
+  "lVcbq_a5N9I": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "tor hidden services",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "NTfOnGZUZDk": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "origins of grep",
+    "q": 5,
+    "kind": "talk"
+  },
+  "IYHWRoGhw-E": {
+    "keep": false
+  },
+  "dNRDvLACg5Q": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "turing machines architecture",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "3NjQ9b3pgIg": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "password security choice",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "NMOiXATUdOA": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "david goggins spanish",
+    "q": 4,
+    "kind": "compilation"
+  },
+  "T1QEs3mdJoc": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "cookie stealing attacks",
+    "q": 5,
+    "kind": "other"
+  },
+  "rop0W4QDOUI": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "maze solving algorithms",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "36Z_UqLkUOo": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "david goggins french",
+    "q": 4,
+    "kind": "talk"
+  },
+  "NmM9HA2MQGI": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "diffie hellman key exchange",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "0j74jcxSunY": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "internationalizing software code",
+    "q": 4,
+    "kind": "explainer"
+  },
+  "XiFkyR35v2Y": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "slow loris dos attack",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "eis11j_iGMs": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "lambda calculus fundamentals",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "-enHfpHMBo4": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "man in middle superfish",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "GSIDS_lvRv4": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "public private cryptography",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "5oXyibEgJr0": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "ai game playing challenge",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "kj_7Jc1mS9k": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "bletchley park enigma decoding",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "Sw9r8CL98N0": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "generative adversarial networks",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "t1e8gqXLbsU": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "monads in functional programming",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "t5NszbIerYc": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "pointers in programming",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "gDqkCxYYDGk": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "ai logical induction safety",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "rURRYI66E54": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "transformers language models",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "-hrNWRtDr7Y": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "tiltman break colossus",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "pCAKq0JCcdI": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "turing tutte tunny cipher",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "TJdH6rPA-TI": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "principal component analysis",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "dDtZLm7HIJs": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "functional combinator parsing",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "YX40hbAHx3s": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "p versus np complexity",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "LpuPe81bc2w": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "binary numbers base systems",
+    "q": 4,
+    "kind": "explainer"
+  },
+  "Z5JC9Ve1sfI": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "fetch execute cpu cycle",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "pQsdygaYcE4": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "p versus np complexity",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "bPVaOlJ6ln0": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "cybersecurity fundamentals",
+    "q": 4,
+    "kind": "explainer"
+  },
+  "EHp4FPyajKQ": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "p versus np problem",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "jhXCTbFnK8o": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "history of cryptography",
+    "q": 4,
+    "kind": "explainer"
+  },
+  "arxiv:2612.16111": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove Sun's conjecture on primitive-product circular permutations with shifts minus one and plus one for all finite fields of order greater than seven.",
+    "kind": "new theorem",
+    "level": "advanced"
+  },
+  "arxiv:2612.15344": {
+    "keep": false
+  },
+  "arxiv:2612.15921": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We analytically prove the conjecture that the classical maximum of a nonlinear quantum coherence witness is one-fourth for all network sizes.",
+    "kind": "new proof",
+    "level": "expert"
+  },
+  "arxiv:2612.14586": {
+    "keep": false
+  },
+  "arxiv:2612.06863": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We present DGPType, a static checker for compositional data-generating processes written in Python with soundness verified in Lean 4.",
+    "kind": "formal proof",
+    "level": "expert"
+  },
+  "arxiv:2612.15393": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove a universal dimension drop for harmonic measure in dimensions three and higher, ruling out the Bishop-Jones conjecture.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.15742": {
+    "keep": false
+  },
+  "arxiv:2612.15784": {
+    "keep": false
+  },
+  "arxiv:2612.12578": {
+    "keep": false
+  },
+  "arxiv:2612.13897": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We prove that the satisfiability of word equations with length constraints is undecidable over the binary alphabet and verify the reduction in the Lean proof assistant.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.15624": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that the exact threshold for binary words avoiding the fourth Zimin pattern is 18,615.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.15336": {
+    "keep": false
+  },
+  "arxiv:2612.15719": {
+    "keep": false
+  },
+  "arxiv:2612.12276": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We present a purely frequentist formulation of Walrasian groping and prove an invisible hand theorem for aggregate economies.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.13627": {
+    "keep": false
+  },
+  "arxiv:2612.14856": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove Siqueira's transversality condition for every coprime pair $p > q \\ge 2$, every minimal preperiod, and every exact cycle length using an elementary proof.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.16080": {
+    "keep": false
+  },
+  "arxiv:2612.15680": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We prove that for finite-mode pure bosonic Gaussian states and integer replica indices, the Rényi genuine multi-entropy collapses to a state-independent linear combination of multi-entropies.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.16128": {
+    "keep": false
+  },
+  "arxiv:2612.14408": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We propose counterexample-based faithfulness, a reference-free metric that reduces formal repository translation checking by leveraging counterexamples.",
+    "kind": "new method",
+    "level": "expert"
+  },
+  "arxiv:2612.14834": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that every extended formulation of the spanning tree polytope of the complete graph $K_n$ has $\\Omega(n^2 \\log n)$ inequalities.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.15763": {
+    "keep": false
+  },
+  "arxiv:2612.15267": {
+    "keep": false
+  },
+  "arxiv:2612.15955": {
+    "keep": false
+  },
+  "arxiv:2612.14168": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We present LePallas, a Lean 4 formal verification framework that verifies TPU Pallas kernels against defects directly on their Mosaic MLIR.",
+    "kind": "formal proof",
+    "level": "expert"
+  },
+  "arxiv:2612.15764": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove the Kelly-Qi conjecture by demonstrating which weak orders Borda's rule can produce from a fixed number of linear ballots.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.15368": {
+    "keep": false
+  },
+  "arxiv:2612.15229": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "For spinless fermions, we study the large-$N$ behaviour of the optimal constant in the Hardy inequality and prove a conjecture by Frank et al.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.14298": {
+    "keep": false
+  },
+  "arxiv:2612.13267": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We introduce fracture_lean, a machine-checked research foundation for fracture mechanics separating a pre-constitutive mathematical core, an open theory pool, and problem modules.",
+    "kind": "formal proof",
+    "level": "expert"
+  },
+  "arxiv:2612.15316": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We resolve a long-standing open problem in quantum zero-error information theory by proving that the entanglement-assisted Shannon capacity can be smaller than the Lovász theta function.",
+    "kind": "new theorem",
+    "level": "advanced"
+  },
+  "arxiv:2612.16060": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove a two-sided Hellinger comparison for estimating a shared low-dimensional subspace from Gaussian random-effects regression tasks, evaluating the information coefficient at an effective signal.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.15705": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We introduce a new kinematic space characterizing entanglement structure in two-sided pure quantum states, whose topology is a Euclidean torus and whose top form serves as a Crofton form in AdS3/CFT2.",
+    "kind": "new method",
+    "level": "advanced"
+  },
+  "arxiv:2612.12087": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We present a dynamic competing-risks survival framework that jointly models limit order fill timing and adverse selection as the limit order book updates.",
+    "kind": "new method",
+    "level": "advanced"
+  },
+  "arxiv:2612.06768": {
+    "keep": false
+  },
+  "arxiv:2612.15147": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that a nonempty subset of Z_p^K q^H that pd-tiles the group also tiles it by translations, establishing that spectral sets and tiles coincide in these groups.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.15677": {
+    "keep": false
+  },
+  "arxiv:2612.15648": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We confirm the existence of a ~20 GeV gamma-ray excess in the Fermi-LAT survey, but show that its spatial morphology is not consistent with dark matter annihilation.",
+    "kind": "theory",
+    "level": "advanced"
+  },
+  "arxiv:2612.11941": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We extend the stochastic control framework for the Ethena delta-neutral strategy by introducing a crowding effect on the perpetual-spot basis and incorporating operational funding obligations.",
+    "kind": "theory",
+    "level": "advanced"
+  },
+  "arxiv:2612.03715": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We revisit the density-elimination argument for involutive uninorm logic, giving a corrected construction for its hypersequent calculus and a Lean formalization.",
+    "kind": "formal proof",
+    "level": "expert"
+  },
+  "arxiv:2612.14981": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We construct a countable acyclic digraph with a paradox containing no finitary Yablo minor, refuting previous conjectures.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.15159": {
+    "keep": false
+  },
+  "arxiv:2612.15640": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We develop a theory of the second-order electromagnetic response and derive the Keldysh nonlinear sigma model for a disordered Ising superconductor below the transition temperature.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.11937": {
+    "keep": false
+  },
+  "arxiv:2612.13303": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We frame the compression of a large mechanized Lean proof of the Riemann Hypothesis into readable human mathematical language as a rate distortion problem.",
+    "kind": "other",
+    "level": "expert"
+  },
+  "arxiv:2612.14200": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "The authors show a comparison isomorphism between infinitesimal cohomology and de Rham cohomology, which proves Grothendieck's conjecture that singular cohomology is isomorphic to infinitesimal cohomology for algebraic varieties over C.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.15008": {
+    "keep": false
+  },
+  "arxiv:2612.15231": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "The Liu-Yau inequality and positivity of Wang-Yau energy are proven with rigidity statements in the spin case for all dimensions n >= 3, relaxing the admissibility condition to allow interior blow-up of solutions.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.09376": {
+    "keep": false
+  },
+  "arxiv:2612.12553": {
+    "keep": false
+  },
+  "arxiv:2612.13952": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "The assertion that there is a prime between cubes of any two consecutive positive integers is formalized in Lean 4 without assuming the Riemann hypothesis.",
+    "kind": "formal proof",
+    "level": "expert"
+  },
+  "arxiv:2612.14941": {
+    "keep": true,
+    "cat": "AI",
+    "summary": "The authors establish the implication boundary for temporal locality in video diffusion, providing continuous-time and Gaussian-innovation Euler buffered finite-propagation bounds.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.15220": {
+    "keep": false
+  },
+  "arxiv:2612.12385": {
+    "keep": false
+  },
+  "arxiv:2612.13509": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "The study examines candidate counterexamples to cancellation in characteristic zero using Makar-Limanov and Derksen invariants, demonstrating they are flexible.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.14792": {
+    "keep": false
+  },
+  "arxiv:2612.15216": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "The NA62 experiment has observed the rare decay K+ -> mu+ nu mu+ mu- for the first time, measuring the inclusive branching ratio.",
+    "kind": "survey",
+    "level": "expert"
+  },
+  "arxiv:2612.10588": {
+    "keep": false
+  },
+  "arxiv:2612.15984": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "The paper settles Füredi et al.'s 1995 conjecture concerning the exact girth of Lazebnik-Ustimenko graphs D(k,q) in characteristic 2.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.16122": {
+    "keep": true,
+    "cat": "AI",
+    "summary": "The authors propose Decentralized Manifold Implicit Online Gradient Descent to overcome curvature-dependent regret bounds in decentralized online Riemannian optimization.",
+    "kind": "new method",
+    "level": "expert"
+  },
+  "pl:PLx9I7Gl1aFfoB4u9C4uxvWEJ1agsVRHlD": {
+    "keep": false
+  },
+  "pl:PLAgN95TRQlCjIJdEF4Wg2WUrIv2abzOua": {
+    "keep": false
   }
 }
