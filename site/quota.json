@@ -1,20 +1,20 @@
 {
-  "day": "2026-12-10",
+  "day": "2026-12-11",
   "used": 1588,
   "done": [
-    "Goggins|David Goggins podcast|fresh",
-    "Longevity|healthspan how to live longer|fresh",
-    "Russian|Russian alphabet pronunciation lesson|top",
-    "Russian|Russian A1 A2 B1 B2 course playlist|playlist",
-    "Cool Stuff|Computerphile computer science explained|fresh",
-    "Goggins|David Goggins podcast|top",
-    "Longevity|healthspan how to live longer|top",
-    "Russian|Russian alphabet pronunciation lesson|long",
-    "Cool Stuff|Computerphile computer science explained|top",
-    "Goggins|David Goggins podcast|long",
-    "Longevity|healthspan how to live longer|long",
-    "Russian|Russian alphabet pronunciation lesson|mid",
-    "Cool Stuff|Computerphile computer science explained|long",
-    "Goggins|David Goggins speech|fresh"
+    "Goggins|David Goggins speech|fresh",
+    "Longevity|David Sinclair aging|fresh",
+    "Russian|Russian comprehensible input|top",
+    "Russian|Russian grammar lessons playlist|playlist",
+    "Cool Stuff|Veritasium science engineering mathematics|fresh",
+    "Goggins|David Goggins speech|top",
+    "Longevity|David Sinclair aging|top",
+    "Russian|Russian comprehensible input|long",
+    "Cool Stuff|Veritasium science engineering mathematics|top",
+    "Goggins|David Goggins speech|long",
+    "Longevity|David Sinclair aging|long",
+    "Russian|Russian comprehensible input|mid",
+    "Cool Stuff|Veritasium science engineering mathematics|long",
+    "Goggins|David Goggins workout|fresh"
   ]
 }

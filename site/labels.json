@@ -1313,7 +1313,8 @@
     "cat": "Longevity",
     "topic": "exercises for seniors",
     "q": 4,
-    "kind": "explainer"
+    "kind": "explainer",
+    "miss": 1
   },
   "mQz8csLnoJw": {
     "keep": true,
@@ -53980,7 +53981,7 @@
     "topic": "navy seal discipline",
     "q": 3,
     "kind": "talk",
-    "miss": 1
+    "miss": 2
   },
   "u-VjC57Dgi8": {
     "keep": false
@@ -54102,7 +54103,7 @@
     "topic": "30-day mental toughness",
     "q": 3,
     "kind": "talk",
-    "miss": 1
+    "miss": 2
   },
   "oLT-moCp0YM": {
     "keep": true,
@@ -56766,5 +56767,589 @@
   },
   "pl:PLAgN95TRQlCjIJdEF4Wg2WUrIv2abzOua": {
     "keep": false
+  },
+  "5LK6ODD6Dqo": {
+    "keep": false,
+    "why": "not embeddable"
+  },
+  "23ezLKjuWYc": {
+    "keep": false,
+    "why": "not embeddable"
+  },
+  "p4gF5lTpKk8": {
+    "keep": true,
+    "miss": 1
+  },
+  "poq4UnEYV6A": {
+    "keep": true,
+    "miss": 1
+  },
+  "sFGJRSUxMuQ": {
+    "keep": true,
+    "miss": 1
+  },
+  "djTsxHHHJZs": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "quantum computing mineral",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "21pL9PY18jQ": {
+    "keep": false
+  },
+  "owrbTB2LRr0": {
+    "keep": false
+  },
+  "JYk5BfrHhxo": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "family tree vocabulary",
+    "q": 4,
+    "kind": "lesson",
+    "level": "A2"
+  },
+  "OOEDkswORSE": {
+    "keep": false
+  },
+  "f7iEjlBXGok": {
+    "keep": false
+  },
+  "g1SNsU_jKz0": {
+    "keep": false
+  },
+  "KZTe9kq3IUg": {
+    "keep": false
+  },
+  "JBCbx7M4il8": {
+    "keep": false
+  },
+  "ROZI0okm2E8": {
+    "keep": false
+  },
+  "8qazS36dDN8": {
+    "keep": false
+  },
+  "hV9OQhssjAM": {
+    "keep": false
+  },
+  "1d0ceb5wesg": {
+    "keep": false
+  },
+  "Y4lTs4J7TO0": {
+    "keep": false
+  },
+  "EwvrDdAZqjA": {
+    "keep": false
+  },
+  "SrO6S-vpCyQ": {
+    "keep": false
+  },
+  "1qdnZporDKw": {
+    "keep": false
+  },
+  "fEH0UB21_yY": {
+    "keep": false
+  },
+  "Uk2V_wAottQ": {
+    "keep": false
+  },
+  "yxdOJ2riI1g": {
+    "keep": false
+  },
+  "ucUNEsJ2g6g": {
+    "keep": false
+  },
+  "DPARs7mL_7Q": {
+    "keep": false
+  },
+  "arxiv:2612.17291": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We present a self-contained Lean 4 formalization of the two-element extension dichotomy for Conway-Guy tails and a machine-checked classification for $n = 11$.",
+    "kind": "formal proof",
+    "level": "expert"
+  },
+  "arxiv:2612.17067": {
+    "keep": true,
+    "cat": "AI",
+    "summary": "We present Consensus-Gated Lateral Prompting, a multi-agent protocol combining verification-disciplined orchestration and de Bono Provocation Operations for mathematical discovery.",
+    "kind": "new method",
+    "level": "advanced"
+  },
+  "arxiv:2612.16258": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We prove that every bounded-error quantum algorithm needs $\\Omega(N^{19/18})$ queries to detect a four-cycle in an adjacency-matrix model, even for bipartite graphs.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.16166": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We report on shipping quantitative-finance library engine changes accompanied by machine-checked Lean theorem proofs verifying claimed values and limits.",
+    "kind": "other",
+    "level": "advanced"
+  },
+  "arxiv:2612.15324": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We present LeanASP, a self-contained, executable, and cross-checked formalisation of the stable-model semantics of Answer Set Programming in Lean 4 without sorry.",
+    "kind": "formal proof",
+    "level": "expert"
+  },
+  "arxiv:2612.17085": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove the Erdős Matching Conjecture for $k=3$ and $r\\in\\{4,5,6\\}$ across all valid hypergraph sizes.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.16383": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We prove that an impulsive plane-fronted gravitational wave leaves an energy in minimally coupled test matter fixed by the null energy crossing its front.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.15979": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We provide a complete solution for the exact simulation of the general stochastic alpha-beta-rho model.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.16846": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that the $\\tau$-Baum--Connes conjecture with coefficients is preserved under extensions of countable discrete groups and establish further permanence properties.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.17001": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We study the late-time threshold amplitudes and twilight times for half-line tunnelling under a one-time integrability condition.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.14795": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "This work considers two major formulations of the Kadison-Singer problem in discrepancy theory, specifically Weaver's partition formulation.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.16783": {
+    "keep": false
+  },
+  "arxiv:2612.16668": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We introduce target-equivalent noise learning, a quantum error mitigation framework that learns a sparse Pauli-Lindblad model from noisy Pauli expectation values.",
+    "kind": "new method",
+    "level": "advanced"
+  },
+  "arxiv:2612.14486": {
+    "keep": false
+  },
+  "arxiv:2612.15219": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We formulate the transfer problem between formal verification models and original programs, giving three conditions under which proofs transfer.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.16744": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We disprove Rognes' connectivity conjecture for 15 Euclidean rings of integers of quadratic number fields and find nonzero classes in rational cohomology.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.17213": {
+    "keep": false
+  },
+  "arxiv:2612.16373": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We investigate the freezing behavior of the imaginarity monotone induced by the unified relative entropy and prove that real imaginarity-preserving qubit channels are real unitary operations.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.15892": {
+    "keep": false
+  },
+  "arxiv:2612.13325": {
+    "keep": false
+  },
+  "arxiv:2612.16350": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove Li's non-spectral conjecture in arbitrary dimension for equal-weight self-affine probability measures when the number of maps is not in the additive semigroup generated by prime divisors.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.16828": {
+    "keep": false
+  },
+  "arxiv:2612.17308": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We determine exact stability thresholds and instability channels for black holes supported by an exponential Einasto density profile coupled to a scalar field.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.16306": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We solve explicitly the stochastic optimization problem of finding the optimal time to sell a stock subject to default, gap, and volatility risks to minimize the prophet's drawdown.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.08392": {
+    "keep": false
+  },
+  "arxiv:2612.15886": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We determine the radii of convergence of generalised trigonometric and hyperbolic functions at every real centre of expansion by studying a unified four-parameter family.",
+    "kind": "new theorem",
+    "level": "advanced"
+  },
+  "arxiv:2612.17207": {
+    "keep": true,
+    "cat": "AI",
+    "summary": "We introduce Algebraic Velocity Fields, structured neural predictors for flow matching that replace direct velocity prediction with explicit additive and multiplicative interactions.",
+    "kind": "new method",
+    "level": "advanced"
+  },
+  "arxiv:2612.16762": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We derive the reflected energy fraction for gravitational waves by a Kerr black hole, showing that rotation breaks the exponential Hawking scale link found in Schwarzschild black holes.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.16151": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We develop a unified framework for solving robust stochastic optimization problems in diffusion markets with nondominated model uncertainty, characterizing the robust value and saddle point.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.15491": {
+    "keep": false
+  },
+  "arxiv:2612.15851": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We determine the homotopy type and integral homology of the 3-cut complexes for Möbius ladder graphs, proving equivalence to a wedge of spheres.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.17201": {
+    "keep": false
+  },
+  "arxiv:2612.16693": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We determine the infimum of conducting Riesz drops in higher dimensions and identify the sharp threshold and unique minimizers for specific parameter ranges.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.14020": {
+    "keep": false
+  },
+  "arxiv:2612.12665": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We introduce ProcessLID, a training-free representation-based method grounded in local intrinsic dimension that produces step-level correctness signals for LLM reasoning.",
+    "kind": "new method",
+    "level": "advanced"
+  },
+  "arxiv:2612.15450": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove a maximal ergodic inequality on non-commutative L_p-spaces for positive contractions without using dilations.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.16959": {
+    "keep": false
+  },
+  "arxiv:2612.16663": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We derive the effective Gross--Pitaevskii dynamics of almost-bosonic extended anyons, proving that the limiting dynamics is governed by the Chern--Simons--Schrödinger equation.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.13072": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We introduce a path-based framework for comparing trading strategy performance using functional data analysis implemented through function-on-scalar and scalar-on-function regression.",
+    "kind": "new method",
+    "level": "advanced"
+  },
+  "arxiv:2612.08364": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We develop a relational program logic capable of expressing complex relational properties combining universal and existential quantification over executions of several programs.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.13991": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We prove that exponentially mixing SRB measures satisfy the weak invariance principle and the central limit theorem, with main results formally verified in Lean 4.",
+    "kind": "formal proof",
+    "level": "expert"
+  },
+  "arxiv:2612.16560": {
+    "keep": false
+  },
+  "arxiv:2612.16367": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We present an exact solution of the Einstein equations describing a black hole surrounded by a matter halo with an inner edge, written in elementary functions.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.13783": {
+    "keep": false
+  },
+  "arxiv:2612.11825": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "Relative to ZFC consistency, we construct an expansion of New Foundations with urelements whose coded set-functions form a model of Lawvere's ETCS with Choice.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.17293": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We show that smooth actions of second countable groups with Property (T) admitting a measurable invariant metric preserve a smooth Riemannian metric above a dimension-dependent regularity threshold.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.16541": {
+    "keep": false
+  },
+  "arxiv:2612.16341": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We show that the logical action group of transversal diagonal gates for any quantum code is the Pontryagin dual of a quotient of integer lattices.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.15347": {
+    "keep": false
+  },
+  "arxiv:2612.16894": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that every nonlinear simple locally finite group has a nonidentity element whose centralizer is not virtually soluble, answering two problems from the Kourovka Notebook.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.16478": {
+    "keep": false
+  },
+  "arxiv:2612.17283": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We use a coherent-core simulation framework to calculate out-of-time-order correlators for quantum circuits on Google's Willow processor, achieving high signal-to-noise ratios.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.14880": {
+    "keep": false
+  },
+  "arxiv:2612.15835": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove central limit theorems for the sum of hook lengths and the number of steps in the Robinson-Schensted algorithm under Plancherel measure, confirming Romik's conjecture.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.16437": {
+    "keep": false
+  },
+  "arxiv:2612.17269": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We propose three new physical consistency tests for nonlinear electrodynamics coupled to a scalar field as sources of the Einstein equations, imposing constraints on metric and matter fields.",
+    "kind": "new method",
+    "level": "expert"
+  },
+  "arxiv:2612.09291": {
+    "keep": false
+  },
+  "arxiv:2612.17338": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that the total variation limit profile of the cut-and-paste process is Gaussian with a square root log n cutoff window under a mild hypothesis.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.16361": {
+    "keep": false
+  },
+  "arxiv:2612.17063": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We resolve the null octagon limit dichotomy in N=4 super-Yang-Mills theory by developing a flux-tube picture of null correlators valid to all orders in the 't Hooft coupling.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.08997": {
+    "keep": false
+  },
+  "arxiv:2612.17261": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We improve the exponent in the bound for Fourier coefficients of half-integral weight cusp forms from 155/156 to 31/32 using a new Type I estimate.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.16346": {
+    "keep": false
+  },
+  "arxiv:2612.16927": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We demonstrate the measurement of eigenvalue braids around a third-order exceptional point on a superconducting quantum processor by programming non-reciprocal couplings and loss.",
+    "kind": "new method",
+    "level": "expert"
+  },
+  "arxiv:2612.08698": {
+    "keep": false
+  },
+  "arxiv:2612.16909": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We settle the Kahle-Newman conjecture for every odd prime, establishing the Cohen-Lenstra limit law for the p-primary first homology of determinantal 2-hypertrees.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.17234": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We study finite characterizations of AL and ALI ontologies and show that every non-tautological ALI concept inclusion or equivalence can be characterized by a finite set of pointed examples.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.16872": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We prove the existence of ground states solving stationary Kohn-Sham equations with prescribed occupation numbers and establish an explicit Aufbau estimate.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.08461": {
+    "keep": false
+  },
+  "arxiv:2612.16634": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We determine the rational torsion subgroup of the Jacobian of modular curves modulo Galois-stable cuspidal divisors, proving the generalized Ogg conjecture for X0(N) and X1(N).",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.16859": {
+    "keep": false
+  },
+  "arxiv:2612.16818": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We prove that every non-decomposable stabilizer code of distance at least two with a full logical action can be restricted to a CSS code when searching for transversal non-Clifford gates.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.08353": {
+    "keep": false
+  },
+  "arxiv:2612.16427": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We determine a sharp upper bound for the sum of the spectral radius of weighted joins of balanced graphs and identify the unique extremal pair.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.16796": {
+    "keep": false
+  },
+  "arxiv:2612.16672": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "By expressing the Hamiltonian in a symmetry-adapted basis, we derive and unify Q-factor scaling laws for structural symmetry and momentum perturbations in bound states.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.07094": {
+    "keep": false
+  },
+  "arxiv:2612.16407": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that the reciprocal of the denominator of the diagonal Padé approximant to the exponential has strictly positive Maclaurin coefficients for every odd n.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.16720": {
+    "keep": false
+  },
+  "arxiv:2612.16611": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We show that for lensed gravitational wave events localized to galactic centers, luminosity distance information can determine the formation channel in supermassive black hole disks.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.11970": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "Lean verifies the population target for a contact world model evaluation score and relates the score gap to fit variance and commitment regret.",
+    "kind": "formal proof",
+    "level": "expert"
+  },
+  "arxiv:2612.15246": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove an open-string quantum Lefschetz formula for Biran lifts of monotone Lagrangians in hypersurfaces of monotone symplectic manifolds.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.16628": {
+    "keep": true,
+    "cat": "AI",
+    "summary": "We introduce policy causes as partial policies that fix actions only where necessary to guarantee a specification, and show finding minimal policy causes is NP-complete.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.16548": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We prove two sharp results on localized quantum clocks, showing gravitational decoherence limits and that concentric shells shield the interior in exact nonlinear general relativity.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.08350": {
+    "keep": false
+  },
+  "pl:PLEAD938A9A34A3027": {
+    "keep": true,
+    "cat": "Russian",
+    "level": "A1",
+    "topic": "basic grammar course",
+    "q": 4
+  },
+  "pl:PLiiDzj_dRe1io-OR2noMEn_uT-m5uMteS": {
+    "keep": true,
+    "cat": "Russian",
+    "level": "A1",
+    "topic": "short grammar lessons",
+    "q": 5
   }
 }
