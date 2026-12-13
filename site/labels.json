@@ -1314,7 +1314,7 @@
     "topic": "exercises for seniors",
     "q": 4,
     "kind": "explainer",
-    "miss": 1
+    "miss": 2
   },
   "mQz8csLnoJw": {
     "keep": true,
@@ -53390,7 +53390,8 @@
     "cat": "Goggins",
     "topic": "mental toughness",
     "q": 3,
-    "kind": "talk"
+    "kind": "talk",
+    "miss": 1
   },
   "rkPwg6zGX6M": {
     "keep": true,
@@ -56778,15 +56779,15 @@
   },
   "p4gF5lTpKk8": {
     "keep": true,
-    "miss": 1
+    "miss": 2
   },
   "poq4UnEYV6A": {
     "keep": true,
-    "miss": 1
+    "miss": 2
   },
   "sFGJRSUxMuQ": {
     "keep": true,
-    "miss": 1
+    "miss": 2
   },
   "djTsxHHHJZs": {
     "keep": true,
@@ -57351,5 +57352,631 @@
     "level": "A1",
     "topic": "short grammar lessons",
     "q": 5
+  },
+  "SD8RE6WvPb0": {
+    "keep": false
+  },
+  "XJYZAnb9Bes": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "SEAL Hell Week",
+    "q": 4,
+    "kind": "interview"
+  },
+  "911sdQHAqYQ": {
+    "keep": false
+  },
+  "xsUbZSHDJAw": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "Reading Chukovsky Moidodyr",
+    "q": 4,
+    "kind": "lesson",
+    "level": "B1"
+  },
+  "VwfQQ5Lv6Gs": {
+    "keep": false
+  },
+  "D5a7n0KsJT4": {
+    "keep": false
+  },
+  "OsvQFAp3aHI": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "City Vocabulary Quiz",
+    "q": 3,
+    "kind": "lesson",
+    "level": "A1"
+  },
+  "24cKtQUR9DA": {
+    "keep": false
+  },
+  "ccPobTRbQGA": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "VO2 Max Testing",
+    "q": 4,
+    "kind": "other"
+  },
+  "E5ZxeIDucYk": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "Family Short Story",
+    "q": 4,
+    "kind": "lesson",
+    "level": "A1"
+  },
+  "RwSTNFHjXn0": {
+    "keep": false
+  },
+  "sX5axbxSPhg": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "VO2 Max Explanation",
+    "q": 3,
+    "kind": "explainer"
+  },
+  "CE2ZFcjYx6U": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "Beginner Words",
+    "q": 4,
+    "kind": "lesson",
+    "level": "A1"
+  },
+  "LdiJjUxw4Ms": {
+    "keep": false
+  },
+  "00Lxk9kvv2g": {
+    "keep": false
+  },
+  "ZG5Mq_4C4M8": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "Babushka Short Story",
+    "q": 4,
+    "kind": "lesson",
+    "level": "A1"
+  },
+  "8fzwyXhyesA": {
+    "keep": false
+  },
+  "L5O6_VDyz9U": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "VO2 Max Longevity Predictor",
+    "q": 4,
+    "kind": "explainer"
+  },
+  "-qXa_c9tlBU": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "Days of the Week",
+    "q": 4,
+    "kind": "lesson",
+    "level": "A1"
+  },
+  "hT_7ITMAiRg": {
+    "keep": false
+  },
+  "lS3jmhH3dss": {
+    "keep": false
+  },
+  "44zgiYnS8gU": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "Polite Words Story",
+    "q": 4,
+    "kind": "lesson",
+    "level": "A2"
+  },
+  "rb4Dh1gvGwo": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "Cardio and VO2 Max",
+    "q": 4,
+    "kind": "explainer"
+  },
+  "H8hGFLYk2bA": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "Daily Routine Dialogues",
+    "q": 4,
+    "kind": "lesson",
+    "level": "A2"
+  },
+  "LY3RsGk3eCM": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "Zone 2 Cardio Aging",
+    "q": 4,
+    "kind": "explainer"
+  },
+  "arxiv:2612.15027": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We establish a new restriction-based test for the K(pi,1)-property of complex hyperplane arrangements, settling conjectures by Falk-Randell and Amend-Röhrle regarding non-aspherical arrangements.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.16447": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We derive exact results for the entanglement dynamics of the nu-QSSEP fermion model, showing its slow diffusive scaling is governed by the integrable rational spin-1 Gaudin model solvable by Bethe ansatz.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.15617": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We remove the 3-not-divide-m restriction from infinite families of quadratic APN functions by substituting a polynomial and proving the resulting extension is APN for every odd m.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.16409": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We show that lower-bounding fidelities to certify genuine multipartite entanglement for any q-colorable graph state requires only q uncharacterized settings, experimentally verifying telecom-wavelength four-photon entanglement.",
+    "kind": "new theorem",
+    "level": "advanced"
+  },
+  "arxiv:2612.14595": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that a three-point service-time distribution exceeds the conjectured worst-case mean waiting time bound for GI/GI/1 queues given the first two moments.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.14525": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We settle the case l=5 for MacLeod and Barrodale's conjecture by determining all integral solutions and points on genus-two curves for products of consecutive integers.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.17337": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We introduce a Floquet circuit of spinful fermions with Gutzwiller projection, providing an exact solution of the one-magnon spectrum that reveals mode-dependent exceptional points.",
+    "kind": "new method",
+    "level": "expert"
+  },
+  "arxiv:2612.14398": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We present Four-Boundary Assurance for Authorization Compilation, using Lean-verified validators to check intended authorization policy decisions against semantics, models, and evaluators.",
+    "kind": "formal proof",
+    "level": "expert"
+  },
+  "arxiv:2612.14338": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We introduce signed fan equivalence and prove that an isomorphism of integral cohomology rings implies signed fan equivalence for certain generalized Bott manifolds, yielding cohomological rigidity.",
+    "kind": "new theorem",
+    "level": "advanced"
+  },
+  "arxiv:2612.17124": {
+    "keep": false
+  },
+  "arxiv:2612.17328": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We show within Hartree theory that the spin connection on hyperbolic lattices can redistribute spectral weight and determine whether repulsion generates a fermion mass.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.14258": {
+    "keep": false
+  },
+  "arxiv:2612.14225": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We disprove Koh and Soh's conjecture on the power domination number of graph Cartesian products, showing that no constant-factor Vizing inequality holds.",
+    "kind": "new theorem",
+    "level": "advanced"
+  },
+  "arxiv:2612.17122": {
+    "keep": false
+  },
+  "arxiv:2612.17315": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We show that nonadaptive Pauli measurements attain the optimal spectral gap bounds for verifying graph states, resolving two existing conjectures.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.13878": {
+    "keep": false
+  },
+  "arxiv:2612.13935": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We analyze the asymptotics of the symmetric rendezvous problem on discrete locations where two players follow randomized strategies in rounds.",
+    "kind": "theory",
+    "level": "advanced"
+  },
+  "arxiv:2612.17100": {
+    "keep": false
+  },
+  "arxiv:2612.17294": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We prove the stability of ground-state order to nonzero temperature and weak local Hamiltonian perturbations for quantum stabilizer codes including the 4D toric code.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.11211": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We survey AI-assisted cryptographic asset discovery, migration, and verification through 107 sources covering PQC transition and security assurance.",
+    "kind": "survey",
+    "level": "advanced"
+  },
+  "arxiv:2612.17292": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove Erdős's conjecture that every triangle-free $n$-vertex graph with minimum degree greater than $n/3$ contains $\\lfloor n/2\\rfloor$ vertices spanning at most $n^2/50$ edges.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.17000": {
+    "keep": false
+  },
+  "arxiv:2612.17290": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We derive an effective four-state Hamiltonian from the exact finite-size spectrum to establish conditions for perfect and pretty good quantum state transfer in Su-Schrieffer-Heeger chains.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.10152": {
+    "keep": false
+  },
+  "arxiv:2612.17200": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "This paper explores the combinatorial and approximation properties of weighted treewidth on minor-free graphs.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.16993": {
+    "keep": false
+  },
+  "arxiv:2612.17255": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We explore maskability conditions for higher-dimensional quantum channels and provide an explicit counterexample showing that the unital property is not sufficient beyond qubits.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.07590": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We recover equal-degree products via the Euler bracket and verify the coefficients using a Lean 4 package.",
+    "kind": "formal proof",
+    "level": "expert"
+  },
+  "arxiv:2612.17147": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that the KdV flow on the whole line is mixing with respect to the law of spatial white noise, resolving a conjecture by Killip, Murphy, and Visan.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.16976": {
+    "keep": false
+  },
+  "arxiv:2612.17134": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "Microscopic calculations demonstrate that spatially correlated disorder acts as the microscopic mechanism for subgap optical absorption in conventional s-wave superconductors.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.17055": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove a conjecture by Barrett et al. on the least possible value of the larger algebraic connectivity between a graph and its complement.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.16910": {
+    "keep": false
+  },
+  "arxiv:2612.17097": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We propose a dark matter relic abundance scenario where thermal freeze-out is followed by a first-order phase transition in a dark sector.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.16986": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We construct connected loopless counterexamples to a conjecture of Bouchet on the diameter of even delta-matroids and connect it to an odd-component min-max identity.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.16802": {
+    "keep": false
+  },
+  "arxiv:2612.17069": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We study leading singularities in quantum chromodynamics using on-shell diagrams, extending previous formulations to non-supersymmetric gauge theories with arbitrary matter content.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.16926": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that the minimum number of edges in a 3-digraph with Property O, denoted f(3), is exactly 10.",
+    "kind": "new theorem",
+    "level": "advanced"
+  },
+  "arxiv:2612.16769": {
+    "keep": false
+  },
+  "arxiv:2612.17064": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We prove that thermal topological order is robust to perturbations in quantum codes obeying a suitable soundness condition at sufficiently low temperature.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.16724": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We give an overview of the proof that the free Burnside group B(m,n) is infinite for m>=2 and every odd n>=413.",
+    "kind": "new proof",
+    "level": "expert"
+  },
+  "arxiv:2612.16741": {
+    "keep": false
+  },
+  "arxiv:2612.16935": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We prove that conformally stationary spacetimes with specific boundary and geodesic properties must be conformally isometric to de Sitter spacetime.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.16712": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that a rational map is exceptional if and only if a field extension condition on its multiplier values holds for all but finitely many periodic points.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.16713": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We introduce LeanNTBench, a Lean 4 benchmark of 474 source-attributed problems with 707 public proof obligations from number theory and related fields.",
+    "kind": "benchmark",
+    "level": "advanced"
+  },
+  "arxiv:2612.16861": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We prove the finite-N expansion of the Schur index of N=4 SYM in terms of giant gravitons decorated with supersymmetric Wilson lines.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.16604": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We determine the conditions under which the Rezk completion of a non-univalent polynomial is closed under dependent type formers Sigma and Pi.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.16587": {
+    "keep": false
+  },
+  "arxiv:2612.16733": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We propose qSHIFT+, an auxiliary-gate sampling protocol for higher-order simulation of density-matrix dynamics using signed ensembles.",
+    "kind": "new method",
+    "level": "advanced"
+  },
+  "arxiv:2612.16583": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that every 2-tough chordal graph of order at least three is hamiltonian-connected, settling multiple conjectures.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.16576": {
+    "keep": false
+  },
+  "arxiv:2612.16719": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We derive a compatibility condition for assessing truncation model accuracy in nanolasers and introduce a residual to quantify non-monotonic convergence of truncation errors.",
+    "kind": "new method",
+    "level": "advanced"
+  },
+  "arxiv:2612.16528": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We establish sharp Shannon entropic uncertainty relations for four arbitrary one-dimensional quadratures and provide a counterexample to an entropic uncertainty conjecture.",
+    "kind": "new theorem",
+    "level": "advanced"
+  },
+  "arxiv:2612.16573": {
+    "keep": false
+  },
+  "arxiv:2612.16602": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We derive coupled master equations for axial and polar perturbations of Schwarzschild black holes in vacuum effective field theories of gravity with arbitrary polynomial curvature interactions.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.16454": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove the closability of p-gradient forms associated to non-degenerate log-concave measures in separable Banach spaces, filling a previous gap.",
+    "kind": "new proof",
+    "level": "expert"
+  },
+  "arxiv:2612.16572": {
+    "keep": false
+  },
+  "arxiv:2612.16554": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We investigate a vector-portal dark sector and derive theoretical upper limits on the kinetic mixing parameter across visible and invisible regimes using transport approaches.",
+    "kind": "theory",
+    "level": "advanced"
+  },
+  "arxiv:2612.16442": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove the optimal edge bound for spanning universal hypergraphs for bounded density and determine the leading constant at the critical density.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.16521": {
+    "keep": false
+  },
+  "arxiv:2612.16470": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We study the instability of rotating jets using Delaunay geometry and prove the stability of rotating drops under volume and centroid constraints for incompressible fluids.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.16413": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We study partition functions of intersection numbers on Hilbert schemes of points and propose a generalization of Okounkov's conjecture.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.16435": {
+    "keep": false
+  },
+  "arxiv:2612.16429": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We present the theory of Dirac spinor fields in polar formulation, converting Dirac differential equations into a type of Madelung equations with spin.",
+    "kind": "theory",
+    "level": "advanced"
+  },
+  "arxiv:2612.16252": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove higher Gessel-Lucas congruences and logarithmic columns for the fifteen sporadic Apéry-like sequences for primes greater than or equal to five.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.16371": {
+    "keep": false
+  },
+  "arxiv:2612.16404": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We show that the atomic binding correction to lepton-electron scattering on a fixed target is fixed, for any t-channel operator, by two coefficients set by the Lorentz structure and propagator momentum, and by two atomic numbers.",
+    "kind": "theory",
+    "level": "advanced"
+  },
+  "arxiv:2612.16133": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove several dichotomies regarding ideals on omega in the Solovay model, based on filter games by Laflamme, using the Closed-Sets Covering Property (CCP) of Solecki.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.16330": {
+    "keep": false
+  },
+  "arxiv:2612.16390": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We present a novel framework to search for cosmic strings by modelling them as perturbations within non-rotating black hole spacetime, focusing on their imprint on gravitational wave emission.",
+    "kind": "new method",
+    "level": "advanced"
+  },
+  "arxiv:2612.16067": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We establish a scale-invariant p-Poincaré inequality for every p between 1 and infinity on graph approximations of generalized Sierpiński carpets and construct analogues of Sobolev spaces.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.16283": {
+    "keep": false
+  },
+  "arxiv:2612.16360": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We study networks of quantum oscillators based on the Lohe matrix model, derive necessary and sufficient conditions for equilibria, and prove every trajectory approaches the equilibrium set for undirected graphs.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.16059": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that every digraph on n vertices admits a quasi-kernel whose closed out-neighborhood contains at least a constant times n to the three-quarters vertices.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.16238": {
+    "keep": false
+  },
+  "arxiv:2612.16119": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We perform spatially resolved, multimodal measurements of BSCCO using nitrogen vacancy centers in diamond to reveal signatures of vortex dynamics.",
+    "kind": "other",
+    "level": "advanced"
+  },
+  "arxiv:2612.16050": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We establish algebraic and combinatorial proofs of Berkovich and Uncu's conjecture on Capparelli partition inequalities involving position-dependent congruence conditions.",
+    "kind": "new proof",
+    "level": "expert"
+  },
+  "arxiv:2612.16233": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We introduce SEEK-MATH, an open-source implementation applying software engineering principles to atomize mathematical claims and manage long-term research by humans and AI agents.",
+    "kind": "new method",
+    "level": "advanced"
+  },
+  "arxiv:2612.16062": {
+    "keep": false
+  },
+  "arxiv:2612.16039": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that permutations avoiding the vincular pattern 23-1-4 are counted by the powered Catalan numbers by means of a bijection with labelled ordered trees.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.17260": {
+    "keep": false
+  },
+  "pl:PL5oEpUbhPK6mxbMdE0r_12xG5jrM9_fyl": {
+    "keep": false
+  },
+  "pl:PLVPQPYfr_1UI": {
+    "keep": true,
+    "cat": "Russian",
+    "level": "A2",
+    "topic": "comprehensible listening practice",
+    "q": 4
+  },
+  "pl:PLSSwkPTstDvk": {
+    "keep": true,
+    "cat": "Russian",
+    "level": "B1",
+    "topic": "intermediate listening practice",
+    "q": 4
+  },
+  "pl:PL2fuPw4v2mi-om4s9NgLU578KiqM8N7CX": {
+    "keep": false
   }
 }
