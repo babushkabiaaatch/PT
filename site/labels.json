@@ -25186,7 +25186,8 @@
     "topic": "russian dialects input",
     "q": 4,
     "kind": "lesson",
-    "level": "B1"
+    "level": "B1",
+    "miss": 1
   },
   "QBvcN9eTNLY": {
     "keep": false
@@ -53391,7 +53392,7 @@
     "topic": "mental toughness",
     "q": 3,
     "kind": "talk",
-    "miss": 1
+    "miss": 2
   },
   "rkPwg6zGX6M": {
     "keep": true,
@@ -57978,5 +57979,558 @@
   },
   "pl:PL2fuPw4v2mi-om4s9NgLU578KiqM8N7CX": {
     "keep": false
+  },
+  "ozMTAp5wENI": {
+    "keep": false,
+    "why": "not embeddable"
+  },
+  "ZEqdETrX-zI": {
+    "keep": false,
+    "why": "not embeddable"
+  },
+  "BnSE2zviKVM": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "David Goggins Discipline",
+    "q": 3,
+    "kind": "talk"
+  },
+  "j7Q75M9LXoY": {
+    "keep": false
+  },
+  "Ui_RGO7q9yA": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "Prepositional Case TPRS",
+    "q": 4,
+    "kind": "lesson",
+    "level": "A2"
+  },
+  "STTrQJzSoiY": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "Wildfires vs Speaking Gigs",
+    "q": 3,
+    "kind": "talk",
+    "sum_fail": 1
+  },
+  "UxHaxyzZg8w": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "Possessive Pronouns",
+    "q": 4,
+    "kind": "lesson",
+    "level": "A1"
+  },
+  "NwY0ZVy8hlE": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "Overcoming Fear",
+    "q": 3,
+    "kind": "talk"
+  },
+  "HGtdrCb6rLY": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "Negation Grammar",
+    "q": 4,
+    "kind": "lesson",
+    "level": "A1"
+  },
+  "-91wcqLzA8c": {
+    "keep": false
+  },
+  "Wcz9QYaNSrc": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "Demonstrative Pronouns",
+    "q": 4,
+    "kind": "lesson",
+    "level": "A1"
+  },
+  "dgxPIMZQXss": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "Consistency and Routine",
+    "q": 3,
+    "kind": "talk"
+  },
+  "53qkCaTcxFo": {
+    "keep": false
+  },
+  "YNp4iYzV-P0": {
+    "keep": false
+  },
+  "arxiv:2612.16025": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We describe all smoothing components of a normal complex surface singularity, constructing a projective compactification and using quadratic relations among lifted sections to yield equations for the semi-universal base.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.15702": {
+    "keep": false
+  },
+  "arxiv:2612.16509": {
+    "keep": false
+  },
+  "arxiv:2612.15926": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We establish a local model diagram relating crystalline representations to degenerations of flag varieties, and prove new cases of the Breuil-Mezard conjecture using equivariant localization.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.17089": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We propose an insurance-theoretic framework for managing AI risk through a Stackelberg game between an insurer and an insured agent using convex risk measures, establishing general existence conditions.",
+    "kind": "new method",
+    "level": "expert"
+  },
+  "arxiv:2612.16502": {
+    "keep": false
+  },
+  "arxiv:2612.15877": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that nested spherical designs can be chosen uniformly well-separated by establishing an extension theorem for finite sets in Euclidean spheres.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.11856": {
+    "keep": false
+  },
+  "arxiv:2612.15842": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We establish total-variation cutoff for the North-East model on a finite square with exterior fixed spins at zero across all occupancy rates in the open ergodic regime.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.15803": {
+    "keep": false
+  },
+  "arxiv:2612.15830": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove a conjecture of Doche and Mendes France concerning the real roots of Rudin-Shapiro weight polynomials, showing they match the number of zeros of Chebyshev polynomials.",
+    "kind": "new proof",
+    "level": "expert"
+  },
+  "arxiv:2612.17241": {
+    "keep": false
+  },
+  "arxiv:2612.15756": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove an optimal Alon-Boppana bound for the non-backtracking Laplacian of simple graphs with bounded minimum and maximum degrees.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.15466": {
+    "keep": false
+  },
+  "arxiv:2612.15484": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove fractionally and asymptotically a conjecture on strong edge coloring of bipartite graphs with restricted Ore-degree using an adapted column method.",
+    "kind": "new proof",
+    "level": "expert"
+  },
+  "arxiv:2612.15456": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove the Claborn--Fossum vanishing for excellent regular local rings and confirm Voevodsky's conjecture regarding the Lazard ring and the geometric diagonal of algebraic cobordism.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.15404": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We construct a real-analytic flow on a closed five-dimensional manifold with zero topological entropy that satisfies joint Brownian limits and the classical scalar central limit theorem.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.15401": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove a size-Ramsey number bound for any graph with maximum degree delta across any fixed number of colors, improving previous exponents.",
+    "kind": "new theorem",
+    "level": "advanced"
+  },
+  "arxiv:2612.15357": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove the Barth-Ionescu conjecture stating that smooth irreducible nondegenerate projective varieties of degree at most their dimension minus one are complete intersections, with one exception.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.15262": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove unconditionally that the lower limit of the sixth moment of the Riemann zeta function divided by its expected scaling factor exceeds 41.7623.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.15257": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove Oda's strong factorization conjecture in dimension three.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.15250": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that every graph with no subdivision of a complete graph on t vertices is O(t^2 / log t)-colorable, confirming a conjecture by Fox, Lee, and Sudakov.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.15186": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that every finite connected regular Bonnet--Myers sharp simple graph is self-centered.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.15150": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove Wegner's conjecture regarding the chromatic number of the square of planar graphs for sufficiently large maximum degrees.",
+    "kind": "new theorem",
+    "level": "advanced"
+  },
+  "arxiv:2612.15115": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove the canonical module part of the Reiner--Rhoades conjecture for finitely generated Cohen--Macaulay harmonic algebras, thereby proving graded Ehrhart reciprocity.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.15073": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We determine the complete weight hierarchy of projective Reed--Muller codes, proving a previously conjectured formula.",
+    "kind": "new theorem",
+    "level": "advanced"
+  },
+  "arxiv:2612.15064": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove the Pink Conjecture on mixed Hecke orbits and the Mixed Hybrid Conjecture for universal abelian varieties over the algebraic numbers.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.15013": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We construct explicit counterexamples to Füredi's exponent conjecture regarding the size of set families with restricted intersection sizes.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.14986": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We introduce Carmichael polynomials for Drinfeld modules and prove the infinitude of such polynomials for non-CM Drinfeld modules using prime number theorems.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.14963": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that the common zero set of two coprime exponential polynomials decomposes into a finite union of preimages of integers and a bounded remainder term.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.14909": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We investigate various chain conditions in groups, specifically quasi-Noetherian and quasi-Artinian groups, establishing basic closure properties and proving that the radical is the intersection of finitely many prime normal subgroups.",
+    "kind": "new theorem",
+    "level": "advanced"
+  },
+  "arxiv:2612.14904": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We simplify Ma's proof of the 3-Decomposition Conjecture by showing that every connected cubic loopless multigraph admits an edge partition into a spanning tree, a 2-regular subgraph, and a matching.",
+    "kind": "new proof",
+    "level": "advanced"
+  },
+  "arxiv:2612.14887": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that the invariant \\zeta(d) is equal to 1 for every d >= 4, refuting Smilansky's conjecture that \\zeta(d)=2 for the largest integer where every indecomposable d-polytope has an indecomposable proper k-face.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.14878": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that the genus two spherical double affine Hecke algebra is presented by twenty-five relations on one-holed tori and four-holed spheres for generic parameters using computer-assisted exact computations.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.14762": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove improved upper bounds for Ramsey numbers for regular induced subgraphs of order six, establishing N_>=6 <= 29 and N_6 <= 52.",
+    "kind": "new theorem",
+    "level": "advanced"
+  },
+  "arxiv:2612.14736": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We develop the minimal model program for corank one adjoint foliated structures on threefolds and prove a structure theorem for Q-factorial varieties admitting a Fano foliation.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.14648": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove a conjecture of Krivelevich and Samotij showing that random subgraphs of graphs with large average degree contain long cycles of length at least \\gamma d with high probability.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.14622": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that the integral one-cycle Lawson map is surjective in every degree when X is a smooth complete intersection of ample divisors in a rational homogeneous space.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.14591": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that uniform random fullerenes converge locally weakly to the planar hexagonal lattice as their size tends to infinity, confirming a recent conjecture.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.14290": {
+    "keep": false
+  },
+  "arxiv:2612.14207": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that every Chebotarev link is stably Chebotarev, demonstrating that the Chebotarev law passes to the preimage under every finite cover branched along a finite sublink.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.14190": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that the \\Lambda(4) constant of the first N squares satisfies K_4(N) \\lesssim (\\log N)^{1/2}, confirming a conjecture of Bourgain.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.14141": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove the nonvanishing conjecture for polynomial exponential sums over finite fields for fixed extension degree with the explicit bound p > d^{4a}.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.17042": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We give an explicit formula in terms of the defining graph for the virtual cohomological dimension of outer automorphism groups of large-type Artin groups.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.17021": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We construct Hall categories and spherical Hall algebras of curves, showing that Lusztig sheaves form a canonical basis of the spherical Hall algebra.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.16886": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We characterize when two-sided weighted Littlewood-Paley inequalities hold for partitions of the real line with prescribed interval lengths, answering a conjecture of Hare and Klotz.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.16727": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove sharp asymptotics for the maximum least common denominator of entries among Erdős matrices and their indecomposable subclass for every dimension $n \\ge 8$.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.15972": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that ratios of signed rooted forests considered by previous authors are bounded above by 4 and eventually increasing, and extend the inequality to locally m-colored rooted forests.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.15138": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that the existence of a universal sofic ultraproduct group with trivial outer automorphism group is independent of ZFC.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.15091": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We study finite-order formality of continuous mod-p cochains via filtered reconstructions of completed group algebras, proving cup-comparison results under quadratic cohomology.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.14364": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that for tamely ramified polynomials where every finite critical point is wandering, the geometric iterated Galois group is of finite type.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.17220": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that pathwise uniqueness fails for nonnegative solutions to the density SPDE of one-dimensional super-Brownian motion for some tent-shaped initial condition.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.17219": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We record a pointwise identity relating the classical Weyl transform and the Strichartz Weyl transform, specializing to an identity relating the group Fourier transform and Strichartz Fourier transform on the Heisenberg group.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.17142": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that every periodic profinite group has finite exponent, implying that a profinite group with finite continuous quotients of arbitrarily large element order contains an element of infinite order.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.16651": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "Using small cancellation theory, we construct a new functor from graphs to groups that is an almost full embedding and preserves colimits and surjective maps.",
+    "kind": "new method",
+    "level": "expert"
+  },
+  "arxiv:2612.16606": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "Working in homotopy type theory, we study polynomial universes, Palmgren's universe operator, and introduce its univalent closure to define a successor operation.",
+    "kind": "new method",
+    "level": "advanced"
+  },
+  "arxiv:2612.16420": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We characterize the realization spectra of connected simple graphs subject to finite local incidence constraints and prove they are effectively semilinear.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.16416": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove global boundedness for solutions of the Duffing equation under specific degree conditions and construct escaping solutions at the next degree.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.16408": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that every subvariety of the Burnside variety of exponent four has a finite basis of group identities, establishing the Specht property.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.16369": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove a strong law of large numbers and convergence for the number of holes of the planar Wiener sausage using Werner's law.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.16317": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We compute the Northcott number of the set of abelian algebraic numbers minus roots of unity.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.16159": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove the Berglund--Madsen graph-homology formula computes the stable rational cohomology for punctured connected sums of S^2 times S^2.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.16099": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that every local identifying code in the binary eight-cube has at least 40 words and classify the two optimal codes.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.16082": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that correspondence entropy in Poisson displacement channels grows linearly with observation volume and derive its low-intensity rate.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.16074": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We establish a strong averaging principle with an optimal convergence rate of 1/2 for slow-fast SDEs driven by mixed fractional and standard Brownian motion.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.16072": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We classify the local fundamental group schemes of normal projective Frobenius-split varieties over algebraically closed fields of characteristic p > 0.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.16028": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that the dual cycle of a Q-Gorenstein smoothing of quotient-cusp singularities is anticanonical and extends to a holomorphic involution.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.15973": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We establish an improved lower bound for the extremal variant of Hajnal's triangle-free game, advancing beyond previous results.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.15853": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We show that the abc conjecture over Q is equivalent to its restriction to specific primitive positive solution triples of x^3 + y^2 = z^2.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "pl:PL8BJ-q3LwgMLb28XgPNUBrlHlRBaHxcNC": {
+    "keep": true,
+    "cat": "Russian",
+    "level": "A1",
+    "topic": "beginner course",
+    "q": 4
+  },
+  "pl:PLDWVNrSqdgEs": {
+    "keep": true,
+    "cat": "Russian",
+    "level": "Mixed",
+    "topic": "complete beginner course",
+    "q": 4
+  },
+  "pl:PLgfi-XJF_EAaPLwyxJrMbTLhFxklhyb9N": {
+    "keep": true,
+    "cat": "Russian",
+    "level": "A1",
+    "topic": "beginner course",
+    "q": 4
   }
 }
