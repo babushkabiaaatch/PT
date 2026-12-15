@@ -18105,7 +18105,8 @@
     "cat": "Longevity",
     "topic": "gray hair reversal",
     "q": 3,
-    "kind": "explainer"
+    "kind": "explainer",
+    "miss": 1
   },
   "TU9DkMxcXuo": {
     "keep": true,
@@ -25187,7 +25188,7 @@
     "q": 4,
     "kind": "lesson",
     "level": "B1",
-    "miss": 1
+    "miss": 2
   },
   "QBvcN9eTNLY": {
     "keep": false
@@ -26764,7 +26765,8 @@
     "cat": "Cool Stuff",
     "topic": "simpler quadratic formula derivation",
     "q": 5,
-    "kind": "explainer"
+    "kind": "explainer",
+    "sum_fail": 1
   },
   "5D0_iSBzTH8": {
     "keep": false
@@ -36287,7 +36289,8 @@
     "cat": "Cool Stuff",
     "topic": "Rayleigh Scattering Sky",
     "q": 5,
-    "kind": "explainer"
+    "kind": "explainer",
+    "sum_fail": 1
   },
   "ErrCgS_CwRA": {
     "keep": true,
@@ -58532,5 +58535,498 @@
     "level": "A1",
     "topic": "beginner course",
     "q": 4
+  },
+  "0RJFMJ5qzIg": {
+    "keep": false,
+    "why": "not embeddable"
+  },
+  "E3iRi-n-20M": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "physics of time",
+    "q": 4,
+    "kind": "explainer"
+  },
+  "Q2OTcuFhrx4": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "muon physics anomaly",
+    "q": 4,
+    "kind": "explainer"
+  },
+  "8eGXCK6TkpQ": {
+    "keep": false
+  },
+  "FKK-gwyFvz8": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "evolutionary biology health",
+    "q": 5,
+    "kind": "interview"
+  },
+  "oC6jly47QjI": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "listening practice habits",
+    "q": 4,
+    "kind": "lesson",
+    "level": "Mixed"
+  },
+  "69xH4vK6DTc": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "superconducting linac physics",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "uVfq1X10gGs": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "hadron linac simulation",
+    "q": 5,
+    "kind": "lesson"
+  },
+  "JtEo-6EVLCE": {
+    "keep": false
+  },
+  "ON0psFkTDyM": {
+    "keep": false
+  },
+  "YEvvTE9uqCM": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "shadowing story practice",
+    "q": 4,
+    "kind": "lesson",
+    "level": "Mixed"
+  },
+  "ju_rV7QQDv8": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "particle accelerator complex",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "y23um4p4LSw": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "radiation shielding simulation",
+    "q": 5,
+    "kind": "lesson"
+  },
+  "S6cGJ8iEbgc": {
+    "keep": false
+  },
+  "-Zuv7fLJLZM": {
+    "keep": false
+  },
+  "ZZF7g6aj0Zc": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "conversation practice",
+    "q": 4,
+    "kind": "lesson",
+    "level": "B1"
+  },
+  "_SeKFoSpLek": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "accelerator beam dynamics",
+    "q": 5,
+    "kind": "lesson"
+  },
+  "gt0rpqnVdPI": {
+    "keep": false
+  },
+  "oKMhEdJ17Ak": {
+    "keep": false
+  },
+  "X01TopBHysk": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "creatine aging muscle",
+    "q": 4,
+    "kind": "explainer"
+  },
+  "LVjRLlPdSa8": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "russian songs learning",
+    "q": 4,
+    "kind": "lesson",
+    "level": "Mixed"
+  },
+  "CKO202KbAZM": {
+    "keep": false
+  },
+  "HelTJuF27T8": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "leg strength healthy aging",
+    "q": 4,
+    "kind": "explainer"
+  },
+  "EsjgtOzGreE": {
+    "keep": false
+  },
+  "8ISk9jHCoLg": {
+    "keep": false
+  },
+  "6q96JkeZKNc": {
+    "keep": false
+  },
+  "pMtoW4tlBJk": {
+    "keep": false
+  },
+  "yh6sWB0SVq4": {
+    "keep": false
+  },
+  "7cmS_v8J9vg": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "exercises for seniors",
+    "q": 4,
+    "kind": "explainer"
+  },
+  "HB9fLtTync8": {
+    "keep": false
+  },
+  "S3xK8PcJdYM": {
+    "keep": false
+  },
+  "UNQ0u2f7O7I": {
+    "keep": false
+  },
+  "arxiv:2612.20038": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We disprove Kusner's conjecture by showing that the maximum number of pairwise equidistant points under the Manhattan metric can be arbitrarily large relative to the dimension.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.21318": {
+    "keep": true,
+    "cat": "AI",
+    "summary": "We construct concept classes demonstrating quadratic lower bounds for recursive, no-clash, and stable sample compression teaching dimensions, disproving prior linearity conjectures.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.21104": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We prove Bartnik's cosmological splitting conjecture, showing that timelike geodesically complete spacetimes satisfying the timelike convergence condition split isometrically as a product.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.19974": {
+    "keep": false
+  },
+  "arxiv:2612.20275": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We prove dynamical mean-field theory with rates for gradient-based training on a Gaussian design by applying a single Gaussian comparison to the whole trajectory.",
+    "kind": "new proof",
+    "level": "expert"
+  },
+  "arxiv:2612.20981": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that the bilinear Hilbert transform is bounded in the full Hölder range for all valid exponent parameters.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.22133": {
+    "keep": false
+  },
+  "arxiv:2612.21826": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We show that a single local measurement on an infinitely hot Su-Schrieffer-Heeger chain restores topological signatures through subsequent particle motion.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.18797": {
+    "keep": false
+  },
+  "arxiv:2612.18321": {
+    "keep": false
+  },
+  "arxiv:2612.20385": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove a 2004 conjecture by Aldous and Lenderman concerning maximum edge-disjoint flows in high-density oriented bond percolation on the square lattice.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.21832": {
+    "keep": false
+  },
+  "arxiv:2612.21408": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We construct IND-CPA-secure quantum public-Key encryption and oblivious state preparation from one-way group actions.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.21309": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We prove well-posedness and the existence of a unique optimal plan for infinite-horizon consumption and investment with proportional transaction costs under a sharp discount condition.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.20956": {
+    "keep": false
+  },
+  "arxiv:2612.19857": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We establish two infinite-family lifting theories for non-solvable Cayley graphs regarding Lovász's Hamiltonian cycle conjecture, backed by exhaustive computation and Lean 4 formalization.",
+    "kind": "formal proof",
+    "level": "expert"
+  },
+  "arxiv:2612.21786": {
+    "keep": false
+  },
+  "arxiv:2612.20536": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "Based on the type-A Dunkl kernel, we study beta-deformed Itzykson-Zuber integrals, showing their formal solutions obey a linear differential equation and their Borel transforms satisfy a Fuchsian system.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.20291": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We study the CDS-bond basis, price discovery, and hedging for US and European non-financial issuers over 2020-2026, finding that CDS leads price discovery for a vast majority of issuers.",
+    "kind": "theory",
+    "level": "advanced"
+  },
+  "arxiv:2612.20362": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "Kurt is a proof language where a proof is readable, structured, and automatically checked at the same time, with each line stating one verifiable claim.",
+    "kind": "new method",
+    "level": "advanced"
+  },
+  "arxiv:2612.20640": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove the Gilbert-Pollak conjecture that the length of a Steiner minimal tree in the Euclidean plane is at least the square root of three over two times the minimum spanning tree length.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.21785": {
+    "keep": false
+  },
+  "arxiv:2612.22171": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "By coupling two SYK systems, we investigate whether nearly-AdS2 black holes can retain displacement memory and show how work done by the link is shared between horizons and fermion pairs.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.20289": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We show that the correlation parameter admits a hyperbolic-distance interpretation in the SABR stochastic-volatility model and in the Riemannian geometry of covariance matrices.",
+    "kind": "theory",
+    "level": "advanced"
+  },
+  "arxiv:2612.19381": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We prove from the interatomic potential alone that a steady crack can exist and move faster than the sound speed of the stretched material behind the tip.",
+    "kind": "new proof",
+    "level": "expert"
+  },
+  "arxiv:2612.21546": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove an asymptotically sharp Dirac-type generalization of the Oberwolfach problem for decompositions using prescribed spanning 2-regular graphs.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.21645": {
+    "keep": false
+  },
+  "arxiv:2612.21910": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We introduce Y-EPR, a unified framework establishing a symplectic mapping between bare- and normal-mode representations in superconducting quantum circuits through generalized energy participation ratios.",
+    "kind": "new method",
+    "level": "advanced"
+  },
+  "arxiv:2612.18974": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We show that combining a loss model with a chosen base level via anchored functional decomposition provides an exact and unique set of rate relativities.",
+    "kind": "theory",
+    "level": "advanced"
+  },
+  "arxiv:2612.17783": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We present QED_LEAF, a release gate tool for Lean 4 that adds validation checks to protect theorem statements, restrict tool versions, and enforce approved logical axioms.",
+    "kind": "new method",
+    "level": "advanced"
+  },
+  "arxiv:2612.22225": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that the Positivity problem is undecidable for polynomial maps and recursive sequences over the integers by reducing it from the halting problem of two-counter machines.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.21216": {
+    "keep": false
+  },
+  "arxiv:2612.22056": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We split the time reversal operator into linear and anti-linear parts, prove a theorem for time reversal invariant processes using a suitable correlator, and extend it to time reversal violation.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.20143": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We develop quantum algorithms for estimating normalized Feynman-Kac functionals of finite-state Markov chains, achieving an optimal query complexity of Theta(epsilon^-1).",
+    "kind": "new method",
+    "level": "expert"
+  },
+  "arxiv:2612.20162": {
+    "keep": false
+  },
+  "arxiv:2612.20699": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We disprove the Stanley-Hibi conjecture by constructing two standard graded Gorenstein domains of dimension two with nonunimodal h-vectors.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.21195": {
+    "keep": false
+  },
+  "arxiv:2612.21885": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We prove a quantitative rigidity theorem for geodesic balls in spheres of dimension at least three under scalar curvature and boundary mean curvature bounds.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.19698": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We investigate an optimal consumption and investment problem with two adjustable spending standards by transforming it into a singular control problem with two monotone controls using duality.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.19806": {
+    "keep": false
+  },
+  "arxiv:2612.20478": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove the big-line-big-clique conjecture, showing that every sufficiently large finite planar set contains either l collinear points or k pairwise visible points.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.21914": {
+    "keep": false
+  },
+  "arxiv:2612.21178": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We compute real-time flux-string dynamics with dynamical fermions in 2+1D SU(2) gauge theory on superconducting processors using a physics-informed and AI-assisted workflow.",
+    "kind": "new method",
+    "level": "expert"
+  },
+  "arxiv:2612.19173": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We propose HardMonotonicRiskNet, a monotonically constrained expert system for nested-horizon credit risk assessment that enforces temporal containment on cumulative default probabilities.",
+    "kind": "new method",
+    "level": "expert"
+  },
+  "arxiv:2612.19713": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We present VessaCC, a certified C compiler built on a Lean port of CompCert using a typed SSA intermediate representation that lowers directly to physical RTL.",
+    "kind": "formal proof",
+    "level": "expert"
+  },
+  "arxiv:2612.21122": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "For each integer N > 2, we construct a summand in the middle cohomology of a Fermat hypersurface and show that the Lang-Rohrlich conjecture at level N is equivalent to its period dimension bound.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.22219": {
+    "keep": false
+  },
+  "arxiv:2612.20977": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We provide an explicit example of an emergent symmetry at finite energy density in quantum low-density parity-check codes with linear confinement.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.21541": {
+    "keep": false
+  },
+  "arxiv:2612.18312": {
+    "keep": false
+  },
+  "arxiv:2612.21090": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that a finite graph admits an orientation without directed cycles and alternating closed trails if and only if it admits a lexicographic partition into two forests, answering a known question.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.22157": {
+    "keep": false
+  },
+  "arxiv:2612.20890": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We verify the stabilizing role of transition surfaces in wormholes and black holes supported by a trapped ghost using an explicit solution in general relativity.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.21462": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We show how geometric conditions on scalar holonomy characterize different classes of Hamiltonians in Affine Holonomy Group Quantization through their curvature structures.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.18022": {
+    "keep": false
+  },
+  "arxiv:2612.21083": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that the Randic index of a connected graph is greater than or equal to its radius for all graphs except even-order paths on at least four vertices, implying Fajtlowicz's conjecture.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.22098": {
+    "keep": false
+  },
+  "arxiv:2612.20511": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We prove the second-order formula conjectured by Datta, Tomamichel, and Wilde for entanglement-assisted classical communication over finite-dimensional memoryless quantum channels.",
+    "kind": "new proof",
+    "level": "expert"
+  },
+  "arxiv:2612.20338": {
+    "keep": false
+  },
+  "arxiv:2612.17678": {
+    "keep": false
   }
 }
