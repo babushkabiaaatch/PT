@@ -2823,7 +2823,8 @@
     "topic": "body parts vocabulary",
     "q": 5,
     "kind": "lesson",
-    "level": "A1"
+    "level": "A1",
+    "sum_fail": 1
   },
   "iSYUk3Nl8oA": {
     "keep": true,
@@ -8792,7 +8793,8 @@
     "topic": "gen z slang",
     "q": 4,
     "kind": "lesson",
-    "level": "B1"
+    "level": "B1",
+    "sum_fail": 1
   },
   "iksk_OmSAiU": {
     "keep": true,
@@ -18106,7 +18108,7 @@
     "topic": "gray hair reversal",
     "q": 3,
     "kind": "explainer",
-    "miss": 1
+    "miss": 2
   },
   "TU9DkMxcXuo": {
     "keep": true,
@@ -26766,7 +26768,7 @@
     "topic": "simpler quadratic formula derivation",
     "q": 5,
     "kind": "explainer",
-    "sum_fail": 1
+    "sum_fail": 2
   },
   "5D0_iSBzTH8": {
     "keep": false
@@ -27363,7 +27365,8 @@
     "cat": "Cool Stuff",
     "topic": "turbulence constant physics",
     "q": 5,
-    "kind": "explainer"
+    "kind": "explainer",
+    "sum_fail": 1
   },
   "2SUvWfNJSsM": {
     "keep": true,
@@ -28082,7 +28085,8 @@
     "cat": "Cool Stuff",
     "topic": "integer sequence primes",
     "q": 5,
-    "kind": "explainer"
+    "kind": "explainer",
+    "sum_fail": 1
   },
   "dGnIJFzkLI4": {
     "keep": true,
@@ -37801,7 +37805,8 @@
     "cat": "Cool Stuff",
     "topic": "neutrino physics subatomic",
     "q": 5,
-    "kind": "explainer"
+    "kind": "explainer",
+    "sum_fail": 1
   },
   "b4VaXqeli8c": {
     "keep": true,
@@ -40182,7 +40187,8 @@
     "cat": "Cool Stuff",
     "topic": "bezier curve text rendering",
     "q": 5,
-    "kind": "explainer"
+    "kind": "explainer",
+    "sum_fail": 1
   },
   "gD3dMzv1vIQ": {
     "keep": true,
@@ -50874,7 +50880,8 @@
     "cat": "Goggins",
     "topic": "Life Changing Motivation",
     "q": 3,
-    "kind": "other"
+    "kind": "other",
+    "miss": 1
   },
   "ES2vid-ogmQ": {
     "keep": true,
@@ -59028,5 +59035,521 @@
   },
   "arxiv:2612.17678": {
     "keep": false
+  },
+  "1gf0sj8AIDk": {
+    "keep": false,
+    "why": "not embeddable"
+  },
+  "Xn3OlYfQDxA": {
+    "keep": false,
+    "why": "not embeddable"
+  },
+  "kkrOXgA2Tq8": {
+    "keep": false,
+    "why": "not embeddable"
+  },
+  "WH4E2UaiTiQ": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "environmental engineering lake",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "ev9l6QtNq_8": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "brain science willpower",
+    "q": 4,
+    "kind": "interview"
+  },
+  "bvgGxYm34zo": {
+    "keep": false
+  },
+  "Ane2aaSchlg": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "listening practice letters",
+    "q": 4,
+    "kind": "lesson",
+    "level": "B1"
+  },
+  "3H8FdHx4dX8": {
+    "keep": false
+  },
+  "W0Avy3OAP8A": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "morning walk vocabulary",
+    "q": 4,
+    "kind": "lesson",
+    "level": "B2"
+  },
+  "PePOpm0bF2E": {
+    "keep": false
+  },
+  "KQwEP1DJ63c": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "jobs conversation practice",
+    "q": 4,
+    "kind": "lesson",
+    "level": "B1"
+  },
+  "bBQr8zvGEmw": {
+    "keep": false
+  },
+  "j6mEUWB7i6U": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "shadowing pronunciation practice",
+    "q": 4,
+    "kind": "lesson",
+    "level": "A2"
+  },
+  "WgqMNeOMrIo": {
+    "keep": false
+  },
+  "l9W3Jp_ERwU": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "untranslatable cultural word",
+    "q": 4,
+    "kind": "lesson",
+    "level": "B1"
+  },
+  "SUsG8acgxJ0": {
+    "keep": false
+  },
+  "TgC8JVrwGN8": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "cultural habits discussion",
+    "q": 4,
+    "kind": "lesson",
+    "level": "B1"
+  },
+  "EXzmbHD4FNA": {
+    "keep": false
+  },
+  "ECOhPUm_4Tw": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "verb prefixes root key",
+    "q": 5,
+    "kind": "lesson",
+    "level": "B1"
+  },
+  "jEDsKc-hwpg": {
+    "keep": false
+  },
+  "WK8aSiNKFu8": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "psychology of happiness",
+    "q": 4,
+    "kind": "lesson",
+    "level": "B1"
+  },
+  "KuOc8hZq0wg": {
+    "keep": false
+  },
+  "aVQX90NP4C8": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "intermediate vocabulary exercises",
+    "q": 4,
+    "kind": "lesson",
+    "level": "B1"
+  },
+  "exxM2ljN2Sw": {
+    "keep": false
+  },
+  "oqguVVQInXQ": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "industrial revolution history",
+    "q": 4,
+    "kind": "lesson",
+    "level": "B1"
+  },
+  "Rt_KjgtzLC4": {
+    "keep": false
+  },
+  "CoDRDkFaXbc": {
+    "keep": false
+  },
+  "JcZOG4Zz7xM": {
+    "keep": false
+  },
+  "uHiWa3Zgpe0": {
+    "keep": false
+  },
+  "IfktNZH0elU": {
+    "keep": false
+  },
+  "2LdJIrBQ4Nw": {
+    "keep": false
+  },
+  "arxiv:2612.24508": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "The vertex-weighted graph burning conjecture is disproven and tighter general upper bounds are established.",
+    "kind": "new theorem",
+    "level": "advanced"
+  },
+  "arxiv:2612.23709": {
+    "keep": true,
+    "cat": "AI",
+    "summary": "FormalEcon is a multi-agent AI system built around the Lean proof assistant for verifying published economic theory and solving open-ended theoretical problems without answer keys.",
+    "kind": "new method",
+    "level": "expert"
+  },
+  "arxiv:2612.24737": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "The real-time Feynman functional integral of quartic scalar theory with infinitely many modes is constructed as a Henstock--Kurzweil gauge integral without Wick rotation.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.22065": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "For Markovian anticipated backward stochastic differential equations, the anticipated term and solution components are represented as deterministic functions of time and the current factor state.",
+    "kind": "theory",
+    "level": "advanced"
+  },
+  "arxiv:2612.23453": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "Machine-checked lower bounds in Lean 4 prove that regular determinantal representations of the $n \times n$ permanent have size at least 20, 23, and 26 for $n=5, 6, 7$.",
+    "kind": "formal proof",
+    "level": "expert"
+  },
+  "arxiv:2612.23626": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "Every complete set of eight mutually unbiased bases in C^7 is proved to be equivalent to the computational basis together with seven quadratic bases.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.24190": {
+    "keep": false
+  },
+  "arxiv:2612.23538": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "Among three-site periodic Coulomb systems at fixed density, the body-centred cubic lattice uniquely minimizes the Coulomb energy, settling the three-site case of Muratov and Novaga's problem.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.18482": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "A quantum circuit is constructed to estimate quantum option pricing by combining forward and backward Feynman-Kac evolutions in superposition and measuring their interference.",
+    "kind": "new method",
+    "level": "expert"
+  },
+  "arxiv:2612.20278": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "A matrix version of Gordon's inequality is established for non-convex min-max problems using a two-level nested Gibbs measure without requiring convexity or assumptions on optimisers.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.23464": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "Two conjectures of Csikvári and Nagy on the density Turán problem for complete bipartite graphs are settled, and the uniform star decomposition conjecture is disproven.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.24121": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "Eventual samplewise monotonicity is proved for optimally tuned ridge regression in fixed linear models with Gaussian covariates.",
+    "kind": "new theorem",
+    "level": "advanced"
+  },
+  "arxiv:2612.23556": {
+    "keep": false
+  },
+  "arxiv:2612.21867": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "An analytical approximation expresses the difference between zero-vanna implied volatility and the fair volatility swap strike using only at-the-money implied volatility levels, slopes, and curvature.",
+    "kind": "new method",
+    "level": "advanced"
+  },
+  "arxiv:2612.22793": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "It is proved that two players can guarantee O(sqrt T) regret and converge almost surely to a mixed equilibrium observing only action counts, disproving a conjecture of Muthukumar, Phade and Sahai.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.24071": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove the existence and universality of scaling limits of loop-erased random walks, wired uniform spanning trees, and random walk loop-catchers on reversible networks embedded in three-dimensional Euclidean space.",
+    "kind": "new theorem",
+    "level": "advanced"
+  },
+  "arxiv:2612.24476": {
+    "keep": true,
+    "cat": "AI",
+    "summary": "We prove that complete causal structure identification with background knowledge is NP-hard in the presence of latent variables.",
+    "kind": "new theorem",
+    "level": "advanced"
+  },
+  "arxiv:2612.24194": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We investigate crease nucleation in nonlinear elastic media through quasiconvexity at the boundary, addressing a long-standing mathematical problem in the onset of surface furrows.",
+    "kind": "theory",
+    "level": "advanced"
+  },
+  "arxiv:2612.18024": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We study a continuous-time Kyle-Back model with a back-runner and show that it admits no classical linear-Gaussian equilibrium because rationality forces the back-runner to trade against its own estimate.",
+    "kind": "theory",
+    "level": "advanced"
+  },
+  "arxiv:2612.20562": {
+    "keep": false
+  },
+  "arxiv:2612.24069": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that every tree with $N$ edges and at most $10^{-1500}N$ vertices of degree at least two is graceful.",
+    "kind": "new theorem",
+    "level": "advanced"
+  },
+  "arxiv:2612.24351": {
+    "keep": false
+  },
+  "arxiv:2612.24848": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We examine whether the complex-time kime coordinate can be represented by an operator and show that no self-adjoint operator has kime values as spectral values.",
+    "kind": "theory",
+    "level": "advanced"
+  },
+  "arxiv:2612.14872": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We study optimal stopping for a Hunt process restricted to Poisson arrival times and its high-intensity limit using resolvent integrability without generator equations or smooth fit.",
+    "kind": "theory",
+    "level": "advanced"
+  },
+  "arxiv:2612.22791": {
+    "keep": false
+  },
+  "arxiv:2612.22515": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We disprove the Barratt conjecture at every prime $p$ by constructing explicit four-cell double suspension counterexamples.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.23942": {
+    "keep": false
+  },
+  "arxiv:2612.24846": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We derive closed-form changes of scattered waves in the Fraunhofer limit to show how wave-optics lensing reveals dark-matter environments around black holes.",
+    "kind": "theory",
+    "level": "advanced"
+  },
+  "arxiv:2612.24839": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We study finite-horizon real-options problems with endogenous technical expiry, developing a cohort-based dynamic program and establishing structural properties of the value functions.",
+    "kind": "theory",
+    "level": "advanced"
+  },
+  "arxiv:2612.22330": {
+    "keep": false
+  },
+  "arxiv:2612.24713": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "Every normal modal logic obtained by adding certain axiom forms to K has the finite model property, settling Segerberg's single-axiom question and proving decidability.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.23806": {
+    "keep": false
+  },
+  "arxiv:2612.24707": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We derive the squared currents for three and four soft gluons at tree level and to leading power in the simultaneous soft limit for QCD.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.23867": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "This paper establishes new variational representations for expectiles and duet expectiles, converting implicit balance equations into scalar-threshold optimization problems for optimal insurance design.",
+    "kind": "new theorem",
+    "level": "advanced"
+  },
+  "arxiv:2612.21617": {
+    "keep": false
+  },
+  "arxiv:2612.24246": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that every sufficiently large Dirac graph contains the maximum possible number of pairwise edge-disjoint Hamilton cycles and, if applicable, a perfect matching.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.23694": {
+    "keep": false
+  },
+  "arxiv:2612.24567": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "This paper reviews recent experimental and theoretical progress in photonic quantum computing, focusing on boson sampling and adaptive nonlinear photonic technologies.",
+    "kind": "survey",
+    "level": "advanced"
+  },
+  "arxiv:2612.23520": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We develop Bayesian computation for a Hysteretic Threshold Conditional Autoregressive Range model with Weibull innovations using a blockwise MCMC sampler.",
+    "kind": "new method",
+    "level": "advanced"
+  },
+  "arxiv:2612.21096": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We resolve the tension between expressivity and verifiability in neural certificates by decoupling learning from verification.",
+    "kind": "new method",
+    "level": "expert"
+  },
+  "arxiv:2612.24175": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove a bound on Sylow incidences for almost simple groups with alternating or sporadic socle, while providing an explicit counterexample to Gheri's general conjecture.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.24774": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We present ChemLean, a distributed platform for formalising chemical theories in Lean 4 and constructing machine-checked relations between them.",
+    "kind": "new method",
+    "level": "advanced"
+  },
+  "arxiv:2612.23621": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We develop a unified classical and quantum framework for scalar and tensor gravitational Cherenkov radiation in Horndeski cosmology.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.23417": {
+    "keep": false
+  },
+  "arxiv:2612.18066": {
+    "keep": false
+  },
+  "arxiv:2612.24131": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that in every fixed rank starting from 3 there are only finitely many irreducible real V-systems up to projective equivalence.",
+    "kind": "new theorem",
+    "level": "advanced"
+  },
+  "arxiv:2612.24339": {
+    "keep": false
+  },
+  "arxiv:2612.23498": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "For every B, epsilon greater than zero and real bounded potential V of compact support, we prove the spectrum of the magnetic Stark Hamiltonian is purely absolutely continuous and coincides with R.",
+    "kind": "new theorem",
+    "level": "advanced"
+  },
+  "arxiv:2612.23296": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We obtain a necessary and sufficient condition for the survival of an agent's strategy in a continuous-time prediction market model and show contract prices converge to conditional expectations.",
+    "kind": "new theorem",
+    "level": "advanced"
+  },
+  "arxiv:2612.24719": {
+    "keep": false
+  },
+  "arxiv:2612.23352": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We give a negative answer to Stein's open problem on whether rough maximal operators are of weak type (1,1) under the sole assumption that Omega is in L^1.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.24061": {
+    "keep": false
+  },
+  "arxiv:2612.23430": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We extend the SIGWAY code to epochs of constant equation of state to forecast scalar-induced gravitational waves as a probe of pre-BBN expansion history with LISA.",
+    "kind": "new method",
+    "level": "advanced"
+  },
+  "arxiv:2612.23261": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "In complete markets, a binary forecast guarantees a gain precisely when the investor cannot simulate it from private information, where the minimum fund count equals the smallest set of states minus one.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.19882": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We argue that formal verification can serve as the foundation of AI agent governance by verifying the deterministic software harness around language models.",
+    "kind": "theory",
+    "level": "advanced"
+  },
+  "arxiv:2612.24626": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We construct a Carleson measure for the Hardy space H^2 in the bidisc that is not for H^1, showing the analogue of Nehari's theorem fails.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.24033": {
+    "keep": false
+  },
+  "arxiv:2612.23180": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We derive the near-horizon solution space and leading soft graviton theorem for linearized gravity in Schwarzschild-de Sitter spacetime for dimensions greater than 3.",
+    "kind": "new theorem",
+    "level": "advanced"
+  },
+  "arxiv:2612.23208": {
+    "keep": false
+  },
+  "arxiv:2612.23441": {
+    "keep": false
+  },
+  "pl:PLBhsvg8QvSjk": {
+    "keep": true,
+    "cat": "Russian",
+    "level": "Mixed",
+    "topic": "Russian grammar lessons",
+    "q": 4
+  },
+  "pl:PLrIkLgUgjNHfTWmGkEqo7_ge7x50VQEWE": {
+    "keep": true,
+    "cat": "Russian",
+    "level": "B1",
+    "topic": "Russian participles grammar",
+    "q": 4
   }
 }

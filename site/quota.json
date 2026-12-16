@@ -1,20 +1,20 @@
 {
-  "day": "2026-12-14",
-  "used": 1589,
+  "day": "2026-12-15",
+  "used": 1590,
   "done": [
-    "Goggins|David Goggins interview|fresh",
-    "Longevity|strength training healthy aging|fresh",
-    "Russian|Russian listening practice A2 B1|top",
-    "Russian|Russian A1 A2 B1 B2 course playlist|playlist",
-    "Cool Stuff|Fermilab particle physics explained|fresh",
-    "Goggins|David Goggins interview|top",
-    "Longevity|strength training healthy aging|top",
-    "Russian|Russian listening practice A2 B1|long",
-    "Cool Stuff|Fermilab particle physics explained|top",
-    "Goggins|David Goggins interview|long",
-    "Longevity|strength training healthy aging|long",
-    "Russian|Russian listening practice A2 B1|mid",
-    "Cool Stuff|Fermilab particle physics explained|long",
-    "Goggins|David Goggins podcast|fresh"
+    "Goggins|David Goggins podcast|fresh",
+    "Longevity|metabolic health insulin resistance|fresh",
+    "Russian|learn Russian intermediate B1 B2|top",
+    "Russian|Russian grammar lessons playlist|playlist",
+    "Cool Stuff|Ben Eater computer engineering build|fresh",
+    "Goggins|David Goggins podcast|top",
+    "Longevity|metabolic health insulin resistance|top",
+    "Russian|learn Russian intermediate B1 B2|long",
+    "Cool Stuff|Ben Eater computer engineering build|top",
+    "Goggins|David Goggins podcast|long",
+    "Longevity|metabolic health insulin resistance|long",
+    "Russian|learn Russian intermediate B1 B2|mid",
+    "Cool Stuff|Ben Eater computer engineering build|long",
+    "Goggins|David Goggins speech|fresh"
   ]
 }
