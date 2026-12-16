@@ -828,7 +828,17 @@
     "summary": "A study in women with gynecologic cancer examined how spiritual well-being and perceived social support associate with psychological resilience.",
     "evidence": "human study"
   },
-  "_queue": {},
+  "_queue": {
+    "ePvpdsQUFqQ": "Cool Stuff",
+    "stw6rux24AA": "Cool Stuff",
+    "GGa4_S1vjAY": "Goggins",
+    "ksKRUAfBlys": "Longevity",
+    "wVAj8NGnKgw": "Russian",
+    "Ns6NamxzlbY": "Goggins",
+    "GTE7r-_a21E": "Longevity",
+    "RsX0R-15adc": "Russian",
+    "r6Rui3mgLEw": "Longevity"
+  },
   "wbJ_Q1xsDHg": {
     "keep": true,
     "cat": "Longevity",
@@ -13239,7 +13249,8 @@
     "topic": "absolute beginner lesson",
     "q": 5,
     "kind": "lesson",
-    "level": "A1"
+    "level": "A1",
+    "sum_fail": 1
   },
   "qq0NsCJFF3U": {
     "keep": true,
@@ -18743,7 +18754,8 @@
   },
   "w3r3Dn2B5X8": {
     "keep": true,
-    "sum_fail": 1
+    "sum_fail": 1,
+    "miss": 1
   },
   "MWaAEgfyZOg": {
     "keep": true,
@@ -27714,7 +27726,8 @@
     "cat": "Cool Stuff",
     "topic": "hopping hoop physics",
     "q": 5,
-    "kind": "explainer"
+    "kind": "explainer",
+    "sum_fail": 1
   },
   "xyVl-tcB8pI": {
     "keep": true,
@@ -28086,7 +28099,7 @@
     "topic": "integer sequence primes",
     "q": 5,
     "kind": "explainer",
-    "sum_fail": 1
+    "sum_fail": 2
   },
   "dGnIJFzkLI4": {
     "keep": true,
@@ -32378,7 +32391,8 @@
     "cat": "Cool Stuff",
     "topic": "general relativity validity",
     "q": 5,
-    "kind": "explainer"
+    "kind": "explainer",
+    "sum_fail": 1
   },
   "WJNHqM8kxqI": {
     "keep": true,
@@ -39737,7 +39751,8 @@
     "cat": "Cool Stuff",
     "topic": "caustic lenses physics",
     "q": 5,
-    "kind": "other"
+    "kind": "other",
+    "sum_fail": 1
   },
   "pgqkti7yePk": {
     "keep": true,
@@ -44548,7 +44563,8 @@
     "cat": "Cool Stuff",
     "topic": "james webb telescope mechanics",
     "q": 5,
-    "kind": "explainer"
+    "kind": "explainer",
+    "sum_fail": 1
   },
   "JVROsxtjoCw": {
     "keep": true,
@@ -50881,7 +50897,7 @@
     "topic": "Life Changing Motivation",
     "q": 3,
     "kind": "other",
-    "miss": 1
+    "miss": 2
   },
   "ES2vid-ogmQ": {
     "keep": true,
@@ -59551,5 +59567,9 @@
     "level": "B1",
     "topic": "Russian participles grammar",
     "q": 4
+  },
+  "XHcvnjshsyw": {
+    "keep": false,
+    "why": "not embeddable"
   }
 }
