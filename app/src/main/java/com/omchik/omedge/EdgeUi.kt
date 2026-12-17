@@ -35,7 +35,7 @@ val Accent = Color(0xFFB7C5FF)
 val Tile = Color(0xFF2B303A)
 private var lastPage = "Home"
 
-private val tools = listOf("Calendar" to "📅", "Calculator" to "🧮", "Weather" to "🌤️", "Markets" to "📈")
+private val tools = listOf("Calendar" to "📅", "Calculator" to "🧮", "Weather" to "🌤️", "Markets" to "📈", "Sports" to "🏆")
 
 private fun Modifier.glass(radius: Dp): Modifier {
     val shape = RoundedCornerShape(radius)
@@ -53,7 +53,7 @@ fun EdgePanel(onClose: () -> Unit) {
     var page by remember { mutableStateOf(lastPage) }
     fun go(p: String) { page = p; lastPage = p }
     val shown = remember { MutableTransitionState(false).apply { targetState = true } }
-    val width = when (page) { "Home" -> 68.dp; "Calculator" -> 164.dp; "Calendar", "Weather" -> 184.dp; "Markets" -> 214.dp; else -> 224.dp }
+    val width = when (page) { "Home" -> 68.dp; "Calculator" -> 164.dp; "Calendar", "Weather" -> 184.dp; "Markets" -> 214.dp; "Sports" -> 240.dp; else -> 224.dp }
     MaterialTheme(colorScheme = darkColorScheme(primary = Accent)) {
         CompositionLocalProvider(LocalContentColor provides Color.White) {
             Box(Modifier.fillMaxSize().background(Color(0x33000000)).tap(onClose).systemBarsPadding()) {
@@ -76,6 +76,7 @@ fun EdgePanel(onClose: () -> Unit) {
                             "Calendar" -> CalendarPage()
                             "Weather" -> WeatherPage()
                             "Markets" -> MarketsPage()
+                            "Sports" -> SportsPage()
                             "Calculator" -> CalculatorPage()
                             "Add apps" -> PickerPage()
                             else -> Rail(::go, onClose)
