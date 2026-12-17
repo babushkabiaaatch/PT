@@ -166,7 +166,8 @@
   "MZU-m10Fsio": {
     "keep": true,
     "cat": "Goggins",
-    "topic": "never finished book"
+    "topic": "never finished book",
+    "sum_fail": 1
   },
   "TZZwMIY-Rfo": {
     "keep": true,
@@ -837,7 +838,48 @@
     "Ns6NamxzlbY": "Goggins",
     "GTE7r-_a21E": "Longevity",
     "RsX0R-15adc": "Russian",
-    "r6Rui3mgLEw": "Longevity"
+    "r6Rui3mgLEw": "Longevity",
+    "j2OwxOGwadU": "Cool Stuff",
+    "hQCP-Ip4IpM": "Goggins",
+    "U1mH5TvJCYc": "Longevity",
+    "mAm1Qx_2soc": "Cool Stuff",
+    "F4pHBCyUudg": "Goggins",
+    "zlsswRdKfX4": "Cool Stuff",
+    "jqGzyrH64uE": "Cool Stuff",
+    "oybpWIWBS1k": "Goggins",
+    "2_Ays1qi-p8": "Longevity",
+    "mvqWCsJ2UiA": "Russian",
+    "t4FnLs-K7Ac": "Longevity",
+    "ssdYjXgvYYk": "Russian",
+    "KJ_gCF9gkzs": "Goggins",
+    "uAL0E_9TnhE": "Russian",
+    "u7sw-ZvJV04": "Goggins",
+    "mOncoGHvUz4": "Longevity",
+    "wOeuB8Y75d4": "Longevity",
+    "Ui67ADocOLU": "Goggins",
+    "Y2H-AfwvHG8": "Longevity",
+    "pUsLMdwB-og": "Goggins",
+    "gR-9-sed2Vw": "Longevity",
+    "-B_DbSJDDqk": "Longevity",
+    "EIBwsb85IjY": "Longevity",
+    "plKKkhuBY-s": "Longevity",
+    "jGZuy4D4e5M": "Longevity",
+    "NKnSjZgyeG4": "Longevity",
+    "G8acITRswD4": "Longevity",
+    "AcGQln8hDIQ": "Longevity",
+    "zPU5RjG2PK4": "Longevity",
+    "6HDygXDBF3w": "Longevity",
+    "iGc7ECAQiDM": "Longevity",
+    "uXIuNrd-W6M": "Longevity",
+    "vJVh_-Z60tI": "Longevity",
+    "vYIgbeGbfdw": "Longevity",
+    "BJHaUS1madk": "Longevity",
+    "3tuEteAQWZU": "Longevity",
+    "P1zX13XWrgM": "Longevity",
+    "h86HQwUGhps": "Longevity",
+    "DRlXJVjcasE": "Longevity",
+    "g6AV55THcxA": "Longevity",
+    "HnM6f39nvvY": "Longevity"
   },
   "wbJ_Q1xsDHg": {
     "keep": true,
@@ -1661,7 +1703,8 @@
     "cat": "Longevity",
     "topic": "exercise for cancer",
     "q": 5,
-    "kind": "interview"
+    "kind": "interview",
+    "sum_fail": 1
   },
   "jx6WPBjhdns": {
     "keep": true,
@@ -2116,7 +2159,8 @@
     "topic": "Russian cases trainer",
     "q": 5,
     "kind": "lesson",
-    "level": "B1"
+    "level": "B1",
+    "sum_fail": 1
   },
   "gDotx0QlPJk": {
     "keep": false
@@ -6760,7 +6804,8 @@
     "topic": "learning through movies",
     "q": 5,
     "kind": "lesson",
-    "level": "A2"
+    "level": "A2",
+    "sum_fail": 1
   },
   "PDmZfDreT_8": {
     "keep": false
@@ -8852,7 +8897,8 @@
     "topic": "comprehensible vlog",
     "q": 5,
     "kind": "lesson",
-    "level": "B1"
+    "level": "B1",
+    "sum_fail": 1
   },
   "7RXjXYY4mqw": {
     "keep": true,
@@ -8868,7 +8914,8 @@
     "topic": "real-life vlog",
     "q": 5,
     "kind": "lesson",
-    "level": "A2"
+    "level": "A2",
+    "sum_fail": 1
   },
   "5kOwoMDrMI8": {
     "keep": true,
@@ -18755,7 +18802,7 @@
   "w3r3Dn2B5X8": {
     "keep": true,
     "sum_fail": 1,
-    "miss": 1
+    "miss": 2
   },
   "MWaAEgfyZOg": {
     "keep": true,
@@ -26259,7 +26306,8 @@
     "cat": "Cool Stuff",
     "topic": "information puzzle chessboard",
     "q": 5,
-    "kind": "explainer"
+    "kind": "explainer",
+    "sum_fail": 1
   },
   "6_yU9eJ0NxA": {
     "keep": true,
@@ -28605,7 +28653,8 @@
     "cat": "Cool Stuff",
     "topic": "web server coding",
     "q": 5,
-    "kind": "explainer"
+    "kind": "explainer",
+    "sum_fail": 1
   },
   "cE44nr4d3iY": {
     "keep": true,
@@ -29233,7 +29282,8 @@
     "cat": "Cool Stuff",
     "topic": "USB device discovery",
     "q": 5,
-    "kind": "explainer"
+    "kind": "explainer",
+    "sum_fail": 1
   },
   "OUQVhnuTMVU": {
     "keep": true,
@@ -31360,7 +31410,8 @@
     "cat": "Cool Stuff",
     "topic": "tower of hanoi",
     "q": 5,
-    "kind": "explainer"
+    "kind": "explainer",
+    "sum_fail": 1
   },
   "HcFvegnQpPo": {
     "keep": true,
@@ -32832,7 +32883,8 @@
     "cat": "Cool Stuff",
     "topic": "neutrino mass physics",
     "q": 5,
-    "kind": "explainer"
+    "kind": "explainer",
+    "sum_fail": 1
   },
   "rD6e925w4Ys": {
     "keep": false
@@ -38366,7 +38418,8 @@
     "cat": "Cool Stuff",
     "topic": "black hole efficiency",
     "q": 5,
-    "kind": "explainer"
+    "kind": "explainer",
+    "sum_fail": 1
   },
   "z-wQnWUhX5Y": {
     "keep": true,
@@ -43750,7 +43803,8 @@
     "cat": "Cool Stuff",
     "topic": "water recycling engineering",
     "q": 5,
-    "kind": "explainer"
+    "kind": "explainer",
+    "sum_fail": 1
   },
   "Y_729CQdG50": {
     "keep": true,
@@ -44564,7 +44618,7 @@
     "topic": "james webb telescope mechanics",
     "q": 5,
     "kind": "explainer",
-    "sum_fail": 1
+    "sum_fail": 2
   },
   "JVROsxtjoCw": {
     "keep": true,
@@ -59571,5 +59625,17 @@
   "XHcvnjshsyw": {
     "keep": false,
     "why": "not embeddable"
+  },
+  "7po00MqIjtA": {
+    "keep": false,
+    "why": "not embeddable"
+  },
+  "TcI6yPDTJK8": {
+    "keep": true,
+    "miss": 1
+  },
+  "aHOlM-wlNjM": {
+    "keep": true,
+    "sum_fail": 1
   }
 }
