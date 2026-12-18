@@ -167,7 +167,7 @@
     "keep": true,
     "cat": "Goggins",
     "topic": "never finished book",
-    "sum_fail": 1
+    "sum_fail": 2
   },
   "TZZwMIY-Rfo": {
     "keep": true,
@@ -829,58 +829,7 @@
     "summary": "A study in women with gynecologic cancer examined how spiritual well-being and perceived social support associate with psychological resilience.",
     "evidence": "human study"
   },
-  "_queue": {
-    "ePvpdsQUFqQ": "Cool Stuff",
-    "stw6rux24AA": "Cool Stuff",
-    "GGa4_S1vjAY": "Goggins",
-    "ksKRUAfBlys": "Longevity",
-    "wVAj8NGnKgw": "Russian",
-    "Ns6NamxzlbY": "Goggins",
-    "GTE7r-_a21E": "Longevity",
-    "RsX0R-15adc": "Russian",
-    "r6Rui3mgLEw": "Longevity",
-    "j2OwxOGwadU": "Cool Stuff",
-    "hQCP-Ip4IpM": "Goggins",
-    "U1mH5TvJCYc": "Longevity",
-    "mAm1Qx_2soc": "Cool Stuff",
-    "F4pHBCyUudg": "Goggins",
-    "zlsswRdKfX4": "Cool Stuff",
-    "jqGzyrH64uE": "Cool Stuff",
-    "oybpWIWBS1k": "Goggins",
-    "2_Ays1qi-p8": "Longevity",
-    "mvqWCsJ2UiA": "Russian",
-    "t4FnLs-K7Ac": "Longevity",
-    "ssdYjXgvYYk": "Russian",
-    "KJ_gCF9gkzs": "Goggins",
-    "uAL0E_9TnhE": "Russian",
-    "u7sw-ZvJV04": "Goggins",
-    "mOncoGHvUz4": "Longevity",
-    "wOeuB8Y75d4": "Longevity",
-    "Ui67ADocOLU": "Goggins",
-    "Y2H-AfwvHG8": "Longevity",
-    "pUsLMdwB-og": "Goggins",
-    "gR-9-sed2Vw": "Longevity",
-    "-B_DbSJDDqk": "Longevity",
-    "EIBwsb85IjY": "Longevity",
-    "plKKkhuBY-s": "Longevity",
-    "jGZuy4D4e5M": "Longevity",
-    "NKnSjZgyeG4": "Longevity",
-    "G8acITRswD4": "Longevity",
-    "AcGQln8hDIQ": "Longevity",
-    "zPU5RjG2PK4": "Longevity",
-    "6HDygXDBF3w": "Longevity",
-    "iGc7ECAQiDM": "Longevity",
-    "uXIuNrd-W6M": "Longevity",
-    "vJVh_-Z60tI": "Longevity",
-    "vYIgbeGbfdw": "Longevity",
-    "BJHaUS1madk": "Longevity",
-    "3tuEteAQWZU": "Longevity",
-    "P1zX13XWrgM": "Longevity",
-    "h86HQwUGhps": "Longevity",
-    "DRlXJVjcasE": "Longevity",
-    "g6AV55THcxA": "Longevity",
-    "HnM6f39nvvY": "Longevity"
-  },
+  "_queue": {},
   "wbJ_Q1xsDHg": {
     "keep": true,
     "cat": "Longevity",
@@ -1704,7 +1653,7 @@
     "topic": "exercise for cancer",
     "q": 5,
     "kind": "interview",
-    "sum_fail": 1
+    "sum_fail": 2
   },
   "jx6WPBjhdns": {
     "keep": true,
@@ -5811,7 +5760,8 @@
     "topic": "slow cooking vocabulary",
     "q": 5,
     "kind": "lesson",
-    "level": "A1"
+    "level": "A1",
+    "sum_fail": 1
   },
   "nPLoM-IAzXo": {
     "keep": true,
@@ -6614,7 +6564,8 @@
     "topic": "teacher travel vlog",
     "q": 4,
     "kind": "lesson",
-    "level": "B1"
+    "level": "B1",
+    "sum_fail": 1
   },
   "O9J88hfcpfY": {
     "keep": true,
@@ -22771,7 +22722,8 @@
     "cat": "Cool Stuff",
     "topic": "Bayes theorem geometry",
     "q": 5,
-    "kind": "explainer"
+    "kind": "explainer",
+    "sum_fail": 1
   },
   "XeSu9fBJ2sI": {
     "keep": true,
@@ -28654,7 +28606,7 @@
     "topic": "web server coding",
     "q": 5,
     "kind": "explainer",
-    "sum_fail": 1
+    "sum_fail": 2
   },
   "cE44nr4d3iY": {
     "keep": true,
@@ -31411,7 +31363,7 @@
     "topic": "tower of hanoi",
     "q": 5,
     "kind": "explainer",
-    "sum_fail": 1
+    "sum_fail": 2
   },
   "HcFvegnQpPo": {
     "keep": true,
@@ -32884,7 +32836,7 @@
     "topic": "neutrino mass physics",
     "q": 5,
     "kind": "explainer",
-    "sum_fail": 1
+    "sum_fail": 2
   },
   "rD6e925w4Ys": {
     "keep": false
@@ -38281,7 +38233,8 @@
     "cat": "Cool Stuff",
     "topic": "oroville dam spillway failure",
     "q": 5,
-    "kind": "explainer"
+    "kind": "explainer",
+    "sum_fail": 1
   },
   "XEPekI4GKmI": {
     "keep": false
@@ -43804,7 +43757,7 @@
     "topic": "water recycling engineering",
     "q": 5,
     "kind": "explainer",
-    "sum_fail": 1
+    "sum_fail": 2
   },
   "Y_729CQdG50": {
     "keep": true,
@@ -59632,10 +59585,696 @@
   },
   "TcI6yPDTJK8": {
     "keep": true,
-    "miss": 1
+    "miss": 2
   },
   "aHOlM-wlNjM": {
     "keep": true,
+    "sum_fail": 2
+  },
+  "vHqg5kubAwc": {
+    "keep": false,
+    "why": "not embeddable"
+  },
+  "GO2pxUlPkXo": {
+    "keep": false,
+    "why": "not embeddable"
+  },
+  "j2OwxOGwadU": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "visual calculus",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "ePvpdsQUFqQ": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "distributed systems bugs",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "hQCP-Ip4IpM": {
+    "keep": false
+  },
+  "U1mH5TvJCYc": {
+    "keep": false
+  },
+  "wVAj8NGnKgw": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "cultural rules gifts",
+    "q": 4,
+    "kind": "lesson",
+    "level": "A2"
+  },
+  "GjPUCgL7YdA": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "linux security exploit",
+    "q": 5,
+    "kind": "explainer",
     "sum_fail": 1
+  },
+  "stw6rux24AA": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "physics time travel",
+    "q": 4,
+    "kind": "talk"
+  },
+  "oybpWIWBS1k": {
+    "keep": false
+  },
+  "ksKRUAfBlys": {
+    "keep": false
+  },
+  "Iltk34Qesp0": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "reading practice story",
+    "q": 4,
+    "kind": "lesson",
+    "level": "B1"
+  },
+  "mAm1Qx_2soc": {
+    "keep": false
+  },
+  "zlsswRdKfX4": {
+    "keep": false
+  },
+  "xYi9nXmNMlk": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "endurance physical limits",
+    "q": 4,
+    "kind": "documentary",
+    "sum_fail": 1
+  },
+  "pECm4fVLs3Y": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "sleep duration trade-offs",
+    "q": 4,
+    "kind": "explainer",
+    "sum_fail": 1
+  },
+  "RsX0R-15adc": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "beginner lessons course",
+    "q": 4,
+    "kind": "lesson",
+    "level": "A1",
+    "sum_fail": 1
+  },
+  "wTPnV7YfaGQ": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "irrigation pivot engineering",
+    "q": 5,
+    "kind": "other"
+  },
+  "jqGzyrH64uE": {
+    "keep": false
+  },
+  "F4pHBCyUudg": {
+    "keep": false
+  },
+  "2_Ays1qi-p8": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "longevity drugs evidence",
+    "q": 4,
+    "kind": "explainer"
+  },
+  "hxQ7_gYAsLs": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "language exam vlog",
+    "q": 4,
+    "kind": "lesson",
+    "level": "B2"
+  },
+  "I9Wh-mde5Rc": {
+    "keep": false
+  },
+  "Pj5v_l89uJQ": {
+    "keep": false
+  },
+  "mvqWCsJ2UiA": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "demonstrative pronouns grammar",
+    "q": 4,
+    "kind": "lesson",
+    "level": "A2"
+  },
+  "KJ_gCF9gkzs": {
+    "keep": false
+  },
+  "2a4ddOnVAG8": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "aging and NAD",
+    "q": 3,
+    "kind": "explainer",
+    "sum_fail": 1
+  },
+  "FZb3CaisVgE": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "russian alphabet course",
+    "q": 4,
+    "kind": "lesson",
+    "level": "A1"
+  },
+  "GGa4_S1vjAY": {
+    "keep": false
+  },
+  "t4FnLs-K7Ac": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "biological age clocks",
+    "q": 5,
+    "kind": "interview"
+  },
+  "vPsuM-4BHQ4": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "russian alphabet course",
+    "q": 4,
+    "kind": "lesson",
+    "level": "A1"
+  },
+  "48ZGavX2bgQ": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "neuroscience of grit",
+    "q": 4,
+    "kind": "explainer"
+  },
+  "CipCzHax_Sc": {
+    "keep": false
+  },
+  "bhcDrsJjCx8": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "alphabet and reading",
+    "q": 4,
+    "kind": "lesson",
+    "level": "A1"
+  },
+  "0DrtSWmG00w": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "biography resilience",
+    "q": 4,
+    "kind": "documentary",
+    "sum_fail": 1
+  },
+  "GTE7r-_a21E": {
+    "keep": false
+  },
+  "ssdYjXgvYYk": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "basic words tpr",
+    "q": 4,
+    "kind": "lesson",
+    "level": "A1"
+  },
+  "u7sw-ZvJV04": {
+    "keep": false
+  },
+  "WvqlwXcNnt8": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "hallmarks of aging",
+    "q": 5,
+    "kind": "explainer",
+    "sum_fail": 1
+  },
+  "uAL0E_9TnhE": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "advanced vocabulary",
+    "q": 4,
+    "kind": "lesson",
+    "level": "C1"
+  },
+  "gF8Ysn3IDGE": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "animated discipline story",
+    "q": 4,
+    "kind": "documentary",
+    "sum_fail": 1
+  },
+  "nVYqQRsMCBE": {
+    "keep": false
+  },
+  "VxBpxBOcIRA": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "russian alphabet pronunciation",
+    "q": 4,
+    "kind": "lesson",
+    "level": "A1"
+  },
+  "mNemKWdsUzc": {
+    "keep": false
+  },
+  "mOncoGHvUz4": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "healthy aging factors",
+    "q": 4,
+    "kind": "talk"
+  },
+  "VnoTuQICf7s": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "alphabet handwriting hindi",
+    "q": 3,
+    "kind": "lesson",
+    "level": "A1"
+  },
+  "k34PPJvolNQ": {
+    "keep": false
+  },
+  "-B_DbSJDDqk": {
+    "keep": false
+  },
+  "4N2QOjqkrYM": {
+    "keep": false
+  },
+  "s8E5mGbB1Ps": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "mindset transformation",
+    "q": 4,
+    "kind": "documentary",
+    "sum_fail": 1
+  },
+  "wOeuB8Y75d4": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "epigenetic reprogramming trial",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "5m5pg5iqyPg": {
+    "keep": false
+  },
+  "Ns6NamxzlbY": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "mental toughness mindset",
+    "q": 4,
+    "kind": "talk",
+    "sum_fail": 1
+  },
+  "Y2H-AfwvHG8": {
+    "keep": false
+  },
+  "nJe7M5_90HQ": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "Russian alphabet Telugu",
+    "q": 3,
+    "kind": "lesson",
+    "level": "A1"
+  },
+  "pUsLMdwB-og": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "discipline and accountability",
+    "q": 4,
+    "kind": "talk"
+  },
+  "r6Rui3mgLEw": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "polycentric aging framework",
+    "q": 4,
+    "kind": "talk"
+  },
+  "Ui67ADocOLU": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "mental toughness hindi",
+    "q": 3,
+    "kind": "talk"
+  },
+  "gR-9-sed2Vw": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "aging entropy resilience",
+    "q": 4,
+    "kind": "interview",
+    "sum_fail": 1
+  },
+  "EIBwsb85IjY": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "aging changes after 80",
+    "q": 3,
+    "kind": "explainer"
+  },
+  "plKKkhuBY-s": {
+    "keep": false
+  },
+  "-0_DsuQ9bcE": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "SS-31 mitochondrial peptide",
+    "q": 4,
+    "kind": "explainer",
+    "sum_fail": 1
+  },
+  "jGZuy4D4e5M": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "epigenetic clock reversal",
+    "q": 3,
+    "kind": "explainer",
+    "sum_fail": 1
+  },
+  "NKnSjZgyeG4": {
+    "keep": false
+  },
+  "G8acITRswD4": {
+    "keep": false
+  },
+  "AcGQln8hDIQ": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "anti-aging clinical trials",
+    "q": 4,
+    "kind": "explainer"
+  },
+  "zPU5RjG2PK4": {
+    "keep": false
+  },
+  "6HDygXDBF3w": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "NAD+ and hypothalamus cilia",
+    "q": 4,
+    "kind": "explainer"
+  },
+  "2X2rkwmv2jw": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "MOTS-c mitochondrial peptide",
+    "q": 4,
+    "kind": "explainer",
+    "sum_fail": 1
+  },
+  "hMekDM-tnxg": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "immortal jellyfish biology",
+    "q": 4,
+    "kind": "explainer",
+    "sum_fail": 1
+  },
+  "iGc7ECAQiDM": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "sleep quality organ aging",
+    "q": 4,
+    "kind": "explainer",
+    "sum_fail": 1
+  },
+  "uXIuNrd-W6M": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "vascular aging STAMINA trial",
+    "q": 4,
+    "kind": "explainer"
+  },
+  "vJVh_-Z60tI": {
+    "keep": false
+  },
+  "vYIgbeGbfdw": {
+    "keep": false
+  },
+  "HDFIMOtNP38": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "urolithin A mitochondria repair",
+    "q": 3,
+    "kind": "explainer"
+  },
+  "Ys7fAY83JuQ": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "sprinting for longevity",
+    "q": 4,
+    "kind": "explainer"
+  },
+  "BJHaUS1madk": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "drugs slowing aging",
+    "q": 4,
+    "kind": "interview"
+  },
+  "3tuEteAQWZU": {
+    "keep": false
+  },
+  "P1zX13XWrgM": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "molecular biology of aging",
+    "q": 4,
+    "kind": "talk"
+  },
+  "h86HQwUGhps": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "gerontology aging onset",
+    "q": 4,
+    "kind": "lecture"
+  },
+  "DRlXJVjcasE": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "aging exercise immunity",
+    "q": 4,
+    "kind": "lecture"
+  },
+  "g6AV55THcxA": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "functional aging metrics",
+    "q": 4,
+    "kind": "interview"
+  },
+  "HnM6f39nvvY": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "longevity basic research",
+    "q": 4,
+    "kind": "talk"
+  },
+  "YggbAF2FG3I": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "vegetable intake epigenetic aging",
+    "q": 4,
+    "kind": "explainer"
+  },
+  "arxiv:2612.28414": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "Answering a question of Erdős and Graham, we prove an asymptotic formula for the largest size of a subset of integers avoiding a prescribed subset sum.",
+    "kind": "new theorem",
+    "level": "advanced"
+  },
+  "arxiv:2612.29437": {
+    "keep": true,
+    "cat": "AI",
+    "summary": "We introduce joint discrete diffusion, adding a conditional random field head to a frozen diffusion backbone to model joint token distributions with exact normalization and sampling.",
+    "kind": "new method",
+    "level": "advanced"
+  },
+  "arxiv:2612.28529": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We prove that regularization of the Holevo information is unnecessary for finding the classical capacity of all sufficiently low-noise quantum channels.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.25615": {
+    "keep": false
+  },
+  "arxiv:2612.26424": {
+    "keep": false
+  },
+  "arxiv:2612.27940": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove Seberry's 1978 conjecture showing that a skew Hadamard matrix of order 2^tv exists for every odd number v for some t.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.29415": {
+    "keep": false
+  },
+  "arxiv:2612.28454": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We prove that a sheet of heavy particles settling in a viscous fluid is locally well-posed and that the flat sheet is nonlinearly unstable.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.26164": {
+    "keep": false
+  },
+  "arxiv:2612.26171": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We prove matching upper and lower bounds on the prompt length required to bring normalized Solomonoff forecasts within total variation distance of a target.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.28998": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We solve a problem of Erdős on subset sums avoiding squares and prove a conjecture of Alon and Freiman for every integer r at least three.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.29214": {
+    "keep": false
+  },
+  "arxiv:2612.28274": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We construct exact solutions of four-dimensional maximal gauged supergravity dual to ABJM theory with a null-dependent mass parameter.",
+    "kind": "new method",
+    "level": "expert"
+  },
+  "arxiv:2612.21517": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We establish strong duality and characterize optimal incentive-compatible indemnities for optimal insurance design under monotone mean-variance preferences with background risk.",
+    "kind": "new theorem",
+    "level": "advanced"
+  },
+  "arxiv:2612.25060": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We prove that the free word problem for orthomodular lattices is undecidable even for identities without premises on a fixed alphabet.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.28629": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We resolve the Chen-Erdős-Staton problem on the maximum number of edges in a graph with more vertices than chords in every cycle, proving an inverse Ackermann bound.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.29138": {
+    "keep": false
+  },
+  "arxiv:2612.27917": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We prove the Peres conjecture, showing that state-independent contextuality requires at least 18 rays in every complex dimension greater than or equal to three.",
+    "kind": "new proof",
+    "level": "expert"
+  },
+  "arxiv:2612.29093": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We propose an alternating FBSDE-PINN algorithm to price structural carbon allowances by solving high-dimensional nonlinear degenerate parabolic PDEs with discontinuous terminal conditions.",
+    "kind": "new method",
+    "level": "expert"
+  },
+  "arxiv:2612.25653": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We construct a deterministic sample compression scheme for binary classes of finite VC dimension with a subquadratic worst-case size bound.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.28278": {
+    "keep": false
+  },
+  "arxiv:2612.28670": {
+    "keep": false
+  },
+  "arxiv:2612.29350": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We compute valid error bars for mirror randomized benchmarking without assuming exponential decay of process polarization or infinite circuits.",
+    "kind": "new method",
+    "level": "expert"
+  },
+  "arxiv:2612.28862": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We study optimal insurance with an intractable claim under Huber contamination dependence ambiguity, identifying least-favourable mixtures and layerwise characterisations.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.24922": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We show that a fixed number of random variables suffices to realize any computably enumerable set of rational vectors as an exact integer linear image of the almost-entropic cone.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.29322": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We extend Komlós, Sárközy and Szemerédi's tree embedding theorem to collections of graphs with minimum degree at least one half.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.28615": {
+    "keep": false
+  },
+  "arxiv:2612.29299": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We prove that universal quantum computation can tolerate adaptive adversarial faults on a constant fraction of all physical qubits with constant space overhead.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.26659": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We characterize attainable joint laws of maturity and terminal stock price for variance-budget claims and derive an exact recursion for finitely many maturities.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.19369": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We introduce the Lean Proof Trust Profile to make explicit the unproved axioms, compiled code, and modeling gaps in Lean 4 hardware proofs.",
+    "kind": "survey",
+    "level": "expert"
+  },
+  "pl:PLuGKZEB5VR16-5tJrV84YfUw38NL6BdNZ": {
+    "keep": true,
+    "cat": "Russian",
+    "level": "A1",
+    "topic": "Russian for beginners",
+    "q": 3
+  },
+  "pl:PLbFrQnW0BNMUkAFj4MjYauXBPtO3I9O_k": {
+    "keep": false
+  },
+  "pl:PL7Boelu4Cg7l559aemD3X8yAZkdj4mU8R": {
+    "keep": true,
+    "cat": "Russian",
+    "level": "A1",
+    "topic": "Russian through Tamil",
+    "q": 3
   }
 }

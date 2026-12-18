@@ -1,20 +1,20 @@
 {
-  "day": "2026-12-17",
+  "day": "2026-12-18",
   "used": 1591,
   "done": [
-    "Goggins|David Goggins speech|fresh",
-    "Longevity|aging biology geroscience|fresh",
-    "Russian|Russian vocabulary lesson|top",
-    "Russian|Russian listening practice playlist|playlist",
-    "Cool Stuff|Practical Engineering infrastructure science|fresh",
-    "Goggins|David Goggins speech|top",
-    "Longevity|aging biology geroscience|top",
-    "Russian|Russian vocabulary lesson|long",
-    "Cool Stuff|Practical Engineering infrastructure science|top",
-    "Goggins|David Goggins speech|long",
-    "Longevity|aging biology geroscience|long",
-    "Russian|Russian vocabulary lesson|mid",
-    "Cool Stuff|Practical Engineering infrastructure science|long",
-    "Goggins|David Goggins workout|fresh"
+    "Goggins|David Goggins workout|fresh",
+    "Longevity|longevity science explained|fresh",
+    "Russian|Russian alphabet pronunciation lesson|top",
+    "Russian|learn Russian full course playlist beginner|playlist",
+    "Cool Stuff|SmarterEveryDay engineering science experiment|fresh",
+    "Goggins|David Goggins workout|top",
+    "Longevity|longevity science explained|top",
+    "Russian|Russian alphabet pronunciation lesson|long",
+    "Cool Stuff|SmarterEveryDay engineering science experiment|top",
+    "Goggins|David Goggins workout|long",
+    "Longevity|longevity science explained|long",
+    "Russian|Russian alphabet pronunciation lesson|mid",
+    "Cool Stuff|SmarterEveryDay engineering science experiment|long",
+    "Goggins|David Goggins documentary|fresh"
   ]
 }
