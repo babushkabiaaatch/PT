@@ -11569,7 +11569,8 @@
     "cat": "Longevity",
     "topic": "geroprotective science roundtable",
     "q": 5,
-    "kind": "lecture"
+    "kind": "lecture",
+    "sum_fail": 1
   },
   "7yNvz_0Q1eQ": {
     "keep": true,
@@ -59685,7 +59686,7 @@
     "q": 4,
     "kind": "lesson",
     "level": "A1",
-    "sum_fail": 1
+    "sum_fail": 2
   },
   "wTPnV7YfaGQ": {
     "keep": true,
@@ -60276,5 +60277,688 @@
     "level": "A1",
     "topic": "Russian through Tamil",
     "q": 3
+  },
+  "cq0pzeLlW-I": {
+    "keep": false,
+    "why": "not embeddable"
+  },
+  "5-gK1PRbrko": {
+    "keep": false,
+    "why": "not embeddable"
+  },
+  "JKVvMnfQrAo": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "math and darts",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "N4XRvLVGlvo": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "particle physics cern",
+    "q": 5,
+    "kind": "talk"
+  },
+  "VEQYH05aL1k": {
+    "keep": false
+  },
+  "a-yawLedKLQ": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "lifespan vs healthspan",
+    "q": 4,
+    "kind": "talk"
+  },
+  "3UBRsaYRJLY": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "russian vocabulary beginners",
+    "q": 4,
+    "kind": "lesson",
+    "level": "A1"
+  },
+  "NqXOHmuwPy0": {
+    "keep": false
+  },
+  "JMbgYQowMMs": {
+    "keep": false
+  },
+  "VYIe2KxhBiM": {
+    "keep": false
+  },
+  "RdO9PauzoP0": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "science of living longer",
+    "q": 4,
+    "kind": "explainer"
+  },
+  "f3KlwVUB0zI": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "russian listening practice",
+    "q": 4,
+    "kind": "lesson",
+    "level": "A2"
+  },
+  "3zLvoac3rFw": {
+    "keep": false
+  },
+  "wuKlZtYJzCA": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "helicopter rescue engineering",
+    "q": 5,
+    "kind": "other",
+    "sum_fail": 1
+  },
+  "hCjG2XHWu5w": {
+    "keep": false
+  },
+  "9QgRmoa_M-4": {
+    "keep": false
+  },
+  "H4UT1_GU5kw": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "russian learning tools",
+    "q": 4,
+    "kind": "lesson",
+    "level": "Mixed"
+  },
+  "ERXC9srNclE": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "fighter jet aerodynamics",
+    "q": 4,
+    "kind": "explainer"
+  },
+  "jHP942Livy0": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "dishwasher engineering physics",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "g7NWv1bbEe4": {
+    "keep": false
+  },
+  "Fo2dWnbUY_M": {
+    "keep": false
+  },
+  "y7PsXIifcKU": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "russian comprehensible input",
+    "q": 4,
+    "kind": "lesson",
+    "level": "A2"
+  },
+  "PXyVNn9ZNqg": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "3d printing test build",
+    "q": 4,
+    "kind": "other"
+  },
+  "Ld8pzIu45F8": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "attic ventilation building science",
+    "q": 5,
+    "kind": "lecture"
+  },
+  "NSpnIll99ow": {
+    "keep": false
+  },
+  "kccrkCGGzX4": {
+    "keep": false
+  },
+  "lAB21FAXCDE": {
+    "keep": false
+  },
+  "XlbUq7jM9m4": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "lifespan vs healthspan aging",
+    "q": 3,
+    "kind": "talk"
+  },
+  "MJQxbnf7vgk": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "megastructures kardashev scale",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "bzHhapuLACw": {
+    "keep": false
+  },
+  "dLW-lf59-to": {
+    "keep": false
+  },
+  "1sAgX30XiiE": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "biolongevity daily habits",
+    "q": 3,
+    "kind": "talk"
+  },
+  "78UxnqqFQkY": {
+    "keep": false
+  },
+  "VzRI1m-EJ0Q": {
+    "keep": false
+  },
+  "OYA7abT5U1s": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "healthspan definition medicine",
+    "q": 3,
+    "kind": "explainer"
+  },
+  "QFEJjLEGLkM": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "healthy aging aging well",
+    "q": 3,
+    "kind": "talk"
+  },
+  "WZOFI3GNg94": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "animal healthspan longevity",
+    "q": 3,
+    "kind": "talk"
+  },
+  "3zge2WESLeU": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "healthspan vs lifespan fitness",
+    "q": 3,
+    "kind": "talk"
+  },
+  "FBPtq4gOFWY": {
+    "keep": false
+  },
+  "VgrtF2Yz2HY": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "longevity and healthspan clinical view",
+    "q": 4,
+    "kind": "talk"
+  },
+  "arxiv:2612.27963": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We disprove the MMSE conjecture by constructing two laws with the same MMSE at every SNR, formalizing the disproof in Lean 4.",
+    "kind": "formal proof",
+    "level": "expert"
+  },
+  "arxiv:2612.28835": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We formalize and audit previous results on optimal continual learning in Lean 4, showing prior definitions lead to vacuous results and memory claims are false.",
+    "kind": "formal proof",
+    "level": "expert"
+  },
+  "arxiv:2612.29224": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We derive exact solutions for multifield inflation with turns in field space where mode equations obey a coupled Bessel system.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.25661": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We study Kyle-type oligopolistic models, proving existence and uniqueness of linear equilibria in discrete time and formulating continuous-time limits.",
+    "kind": "theory",
+    "level": "advanced"
+  },
+  "arxiv:2612.26449": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We give an unconditional, machine-checked proof in Lean 4 resolving the Brocard-Ramanujan problem.",
+    "kind": "formal proof",
+    "level": "expert"
+  },
+  "arxiv:2612.27709": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We construct counterexamples disproving Ban and Linial's conjecture that every d-regular graph of even degree has an internal partition.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.28655": {
+    "keep": false
+  },
+  "arxiv:2612.29320": {
+    "keep": false
+  },
+  "arxiv:2612.25119": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We study Pareto-optimal risk sharing under distortion risk measures, identifying conditions for weighted-sum optimization support.",
+    "kind": "theory",
+    "level": "advanced"
+  },
+  "arxiv:2612.24918": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that containment of Boolean conjunctive queries is co-r.e.-complete under bag and bag-set semantics.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.28753": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that rooted spanning out-arborescences of a directed multigraph admit a pivot Gray code, formalizing the existence theorem in Lean 4.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.28975": {
+    "keep": true,
+    "cat": "AI",
+    "summary": "We resolve the PAC learning sample complexity question for low-rank MDPs using an uncertainty marking algorithm.",
+    "kind": "new method",
+    "level": "expert"
+  },
+  "arxiv:2612.28846": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove existence of a critical volume in Gamow's liquid drop model with fractional perimeter, below which the ball is the unique minimizer.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.28446": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We prove NP-hardness for the multiproduct newsvendor problem and derive a convex conic formulation for triangular demand.",
+    "kind": "theory",
+    "level": "advanced"
+  },
+  "arxiv:2612.25922": {
+    "keep": false
+  },
+  "arxiv:2612.27837": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that the knot 5_2 requires exactly 36 sticks on the cubic lattice using a normal form and local conditions.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.29428": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We prove that minimisers to the particle number-Casimir functional are isotropic static solutions to the spherically symmetric Einstein-Vlasov system for small compactness parameters.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.28139": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We develop a method for repeatedly calibrating local stochastic volatility models using a lifted optimal-transport formulation solved by neural operators.",
+    "kind": "new method",
+    "level": "advanced"
+  },
+  "arxiv:2612.26869": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We prove bounds for the minimax exponent of exact binary calibration against adaptive and oblivious adversaries.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.27020": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove Maddux's conjecture that every finite integral relation algebra with a flexible atom has a representation on a finite set.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.29379": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We derive extremal gravitational instanton solutions for coupled axions, moduli, and gravity through the gradient flow of a scalar function.",
+    "kind": "new method",
+    "level": "expert"
+  },
+  "arxiv:2612.26053": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We model a financial market as a heterogeneous population coupled through a market-clearing price, showing dynamics descend a single free energy.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.27180": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We prove the Garren-Boozer conjecture implication for strong quasisymmetry in smooth magnetohydrostatic equilibria on a solid torus.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.29309": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that in Litt's game, the word with smaller autocorrelation is strictly more likely to win at every string length from an explicit n_0 onwards.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.29166": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We prove that the quantum Gibbs state of any short-range interacting spin system is an approximate quantum Markov network at every positive temperature.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.26674": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We show that various robust mean-variance portfolio allocations derived from predictive signals can be interpreted as points of a single geometry.",
+    "kind": "theory",
+    "level": "advanced"
+  },
+  "arxiv:2612.26987": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We construct a stationary process and task demonstrating that predictive representation learning objectives like JEPA can fail at every global optimum.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.29287": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that for $g\\ge 1000$ no positive-dimensional special subvariety of $\\mathcal A_g$ is generically contained in the locus of Jacobians of smooth curves.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.29286": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We present the complete bosonic local effective action of eleven-dimensional supergravity at eight derivatives, representing the leading M-theory correction.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.24148": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "This paper considers a fund of funds that delegates its capital to finitely many managers performing mean-variance portfolio selection under relative performance criteria.",
+    "kind": "theory",
+    "level": "advanced"
+  },
+  "arxiv:2612.18682": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We report an experimental study on whether database theory complexity results can be machine-checked in Lean directly from published text.",
+    "kind": "formal proof",
+    "level": "advanced"
+  },
+  "arxiv:2612.29004": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We resolve a conjecture by proving that every $F(a,t)$-strong digraph with independence number at most $a$ contains $t$ pairwise arc-disjoint Hamilton cycles.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.28929": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "For every real $\\ell>1$ we prove that the topological entropy of $f_c(x)=|x|^\\ell+c$ is nonincreasing in $c$ and that hyperbolic parameters are open and dense.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.28715": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We present ultsim, an ultra-fast simulator of stabilizer circuits built on a canonical rewrite system of ZX-calculus rules.",
+    "kind": "new method",
+    "level": "advanced"
+  },
+  "arxiv:2612.27535": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We study inverse investment problems in general complete markets to find utility functions from given value functions, providing necessary and sufficient solvability conditions.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.27144": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We present a specification language and checker using exact rational arithmetic to verify properties of numerical schemes, with selected proofs checked in Lean.",
+    "kind": "formal proof",
+    "level": "advanced"
+  },
+  "arxiv:2612.28292": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove Hartvigsen's 1984 conjecture that the weighted triangle-free 2-matching problem can be solved in polynomial time for arbitrary simple graphs with rational edge weights.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.29393": {
+    "keep": true,
+    "cat": "AI",
+    "summary": "We present Flint, a benchmark of 283 physical puzzles staged in immersive environments to study embodied fluid intelligence in agents from a first-person perspective.",
+    "kind": "benchmark",
+    "level": "advanced"
+  },
+  "arxiv:2612.29274": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We show that the product of bipartite marginals minimizes entanglement cost among multipartite states, and that correlations can reduce the strong converse exponent.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.26498": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We determine the largest price of a Bermudan put consistent with European option smiles at its exercise dates by maximizing a concave function of early exercise probabilities.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.26111": {
+    "keep": false
+  },
+  "arxiv:2612.27521": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove a lower bound for selection network size by showing that an input meets at least three comparators when smallest or largest, extending the argument to median networks.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.29242": {
+    "keep": false
+  },
+  "arxiv:2612.29173": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We show that factorisation on a single mixed four-point function suffices to constrain extremal cubic couplings in scale-separated AdS vacua.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.26143": {
+    "keep": false
+  },
+  "arxiv:2612.23724": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We introduce VeriTile, a framework using the Lean proof assistant to formally verify real-world GPU kernels written in Triton for all valid inputs.",
+    "kind": "formal proof",
+    "level": "expert"
+  },
+  "arxiv:2612.29380": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that an irrationally indifferent periodic point is analytically linearizable exactly when its rotation number is Brjuno, settling Douady's conjecture.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.28806": {
+    "keep": false
+  },
+  "arxiv:2612.29157": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We prove that the renormalized complexities of all subsets of intervals determine the topology of entanglement wedges for generic classical static wedges in AdS3 gravity.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.25552": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We model the daily moves of the implied volatility surface as a Gaussian field driven by white noise with stiffness penalizing deformations along maturity and strike.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.23456": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We prove using Sacks forcing that Sacks's embedding conjecture is independent of ZFC and provide an end-to-end formalization of this proof in Lean.",
+    "kind": "formal proof",
+    "level": "expert"
+  },
+  "arxiv:2612.29376": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "For every fixed $k \\ge 2$, we prove that any $B_k$-set $A \\subseteq \\{1^k, 2^k, \\dots, n^k\\}$ satisfies $|A| \\le n/(\\log n)^{1-o_k(1)}$.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.28714": {
+    "keep": false
+  },
+  "arxiv:2612.29116": {
+    "keep": false
+  },
+  "arxiv:2612.21344": {
+    "keep": false
+  },
+  "arxiv:2612.22450": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We give an explicit family of unsatisfiable CNFs for which depth-$d$ $AC^0[p]$-Frege refutations require size $\\exp(\\Omega_{p,d}(N^{1/(200d)}))$ for each fixed $d \\ge 1$.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.29355": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "Assuming the weak $p$-adic Schanuel conjecture, we prove a pro-$p$ version of the Neukirch--Uchida theorem for number fields with a complex prime.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.28713": {
+    "keep": false
+  },
+  "arxiv:2612.28580": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We present several families of exact solutions generalizing Kerr-Newman-Bertotti-Robinson black holes to include a free scalar field in general relativity.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.20293": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We introduce a factor-splitting tensor-train method that propagates the value function backwards in time entirely in tensor-train format for high-accuracy pricing.",
+    "kind": "new method",
+    "level": "expert"
+  },
+  "arxiv:2612.25630": {
+    "keep": false
+  },
+  "arxiv:2612.29208": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We introduce a skew product of the Farey map called the Farey--Ostrowski map and obtain the explicit density of its invariant measure.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.28435": {
+    "keep": false
+  },
+  "arxiv:2612.28316": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We derive a mass-dependent instability band for the lowest gravitational-wave quadrupole and confirm exponential growth numerically in anti-de Sitter spacetime.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.20166": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We discuss approximations of measures, functionals, and convergence properties to develop estimation procedures for asset price laws from European option prices.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.27957": {
+    "keep": false
+  },
+  "arxiv:2612.29067": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove a polynomial version of fractal approximation for harmonic measure, confirming the conjecture that the universal spectrum for arbitrary planar domains coincides with that for simply connected domains for alpha >= 1.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.28248": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We analyze the pairing-induced anisotropy of interlayer magnetic exchange in a Rashba bilayer, showing identical quasiparticle spectra and normal blocks of the superconducting Green's function for specific singlet and triplet pairings.",
+    "kind": "theory",
+    "level": "advanced"
+  },
+  "arxiv:2612.28892": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove a refinement of the equality between alternating sign matrices and triangles by showing that matrices and triangles with prescribed zero corners and columns share the same joint distribution, proving a specialization of Behrend's conjecture.",
+    "kind": "new theorem",
+    "level": "advanced"
+  },
+  "arxiv:2612.27930": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We study the stability of timelike and null geodesics of a Schwarzschild black hole with a global monopole charge, classifying circular orbits by their Lyapunov exponents and analyzing shadows and quasinormal modes.",
+    "kind": "theory",
+    "level": "advanced"
+  },
+  "arxiv:2612.19691": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We develop a spectral method for pricing arithmetic Asian options under tiled local volatility by propagating Fourier transforms across time intervals using the real eigenbasis of the diffusion operator.",
+    "kind": "new method",
+    "level": "advanced"
+  },
+  "arxiv:2612.26776": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We formalize asymptotic big-O complexity in Rocq for algorithms depending on several parameters, developing tactic-based methods applied to a complex bisimulation algorithm.",
+    "kind": "formal proof",
+    "level": "expert"
+  },
+  "arxiv:2612.28537": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove the full dynamical Andre-Oort conjecture proposed by Baker and DeMarco for algebraic families of split maps.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.29436": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We establish a framework for analyzing post-selected quantum systems in the non-Markovian regime using the Schwinger-Keldysh contour formalism, defining divisibility, witnesses, and selection rules.",
+    "kind": "theory",
+    "level": "advanced"
+  },
+  "arxiv:2612.19662": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We study finite horizon consumption and investment under Epstein-Zin preferences in incomplete non-Markovian markets, establishing well-posedness, monotonicity, and concavity of the recursive utility.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "pl:PLDSaNmesMVOh5WdZ7Rx-nIei_MGhdBO-X": {
+    "keep": false
   }
 }
