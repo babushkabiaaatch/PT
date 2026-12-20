@@ -1,20 +1,20 @@
 {
-  "day": "2026-12-19",
+  "day": "2026-12-20",
   "used": 1591,
   "done": [
-    "Goggins|David Goggins documentary|fresh",
-    "Longevity|healthspan how to live longer|fresh",
-    "Russian|Russian comprehensible input|top",
-    "Russian|Russian A1 A2 B1 B2 course playlist|playlist",
-    "Cool Stuff|Steve Mould physics engineering|fresh",
-    "Goggins|David Goggins documentary|top",
-    "Longevity|healthspan how to live longer|top",
-    "Russian|Russian comprehensible input|long",
-    "Cool Stuff|Steve Mould physics engineering|top",
-    "Goggins|David Goggins documentary|long",
-    "Longevity|healthspan how to live longer|long",
-    "Russian|Russian comprehensible input|mid",
-    "Cool Stuff|Steve Mould physics engineering|long",
-    "Goggins|David Goggins interview|fresh"
+    "Goggins|David Goggins interview|fresh",
+    "Longevity|David Sinclair aging|fresh",
+    "Russian|learn Russian for beginners A1|top",
+    "Russian|Russian grammar lessons playlist|playlist",
+    "Cool Stuff|Numberphile mathematics explained|fresh",
+    "Goggins|David Goggins interview|top",
+    "Longevity|David Sinclair aging|top",
+    "Russian|learn Russian for beginners A1|long",
+    "Cool Stuff|Numberphile mathematics explained|top",
+    "Goggins|David Goggins interview|long",
+    "Longevity|David Sinclair aging|long",
+    "Russian|learn Russian for beginners A1|mid",
+    "Cool Stuff|Numberphile mathematics explained|long",
+    "Goggins|David Goggins podcast|fresh"
   ]
 }

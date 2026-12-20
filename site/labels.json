@@ -829,7 +829,31 @@
     "summary": "A study in women with gynecologic cancer examined how spiritual well-being and perceived social support associate with psychological resilience.",
     "evidence": "human study"
   },
-  "_queue": {},
+  "_queue": {
+    "JJMVmlauiqU": "Cool Stuff",
+    "kXMGtFHSnDQ": "Cool Stuff",
+    "MSTLTYAVBk0": "Goggins",
+    "6lP6o4Ga84I": "Longevity",
+    "ysTEGtqpkqM": "Russian",
+    "KCJOnogPIfw": "Cool Stuff",
+    "6ZrO90AI0c8": "Cool Stuff",
+    "eiKX1TP4UCI": "Goggins",
+    "YP1fyQ7V0-A": "Longevity",
+    "TDJjpcCaWqY": "Russian",
+    "1Jj-sJ78O6M": "Cool Stuff",
+    "N0PN_y3Cr3Q": "Goggins",
+    "UklvBzF28MY": "Longevity",
+    "KBx4lNoH9rk": "Russian",
+    "ljDyTUNWtdA": "Goggins",
+    "_39jBDL_4Cs": "Longevity",
+    "XIUU8cBK1M8": "Goggins",
+    "o5bZeUd8MY0": "Longevity",
+    "gGYYgkM0nGs": "Longevity",
+    "5kTovRrRD3Y": "Longevity",
+    "TCC88xU5wSk": "Longevity",
+    "ETBlJrRayTo": "Longevity",
+    "tIfC91Wygo0": "Longevity"
+  },
   "wbJ_Q1xsDHg": {
     "keep": true,
     "cat": "Longevity",
@@ -40217,7 +40241,8 @@
     "cat": "Cool Stuff",
     "topic": "iter nuclear fusion reactor",
     "q": 5,
-    "kind": "explainer"
+    "kind": "explainer",
+    "sum_fail": 1
   },
   "Cp5WWtMoeKg": {
     "keep": true,
@@ -53369,7 +53394,8 @@
     "cat": "Goggins",
     "topic": "action over excuses",
     "q": 3,
-    "kind": "talk"
+    "kind": "talk",
+    "miss": 1
   },
   "nM1uXZPhpyU": {
     "keep": true,
@@ -60960,5 +60986,468 @@
   },
   "pl:PLDSaNmesMVOh5WdZ7Rx-nIei_MGhdBO-X": {
     "keep": false
+  },
+  "y-M7oOllSzA": {
+    "keep": false,
+    "why": "not embeddable"
+  },
+  "arxiv:2612.28531": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that the number of states required for the exact word separation problem with measure-once quantum finite automata is unbounded, even over a binary alphabet.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.28352": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that for every r>0 and parameter alpha, exceptional sets with prescribed digit growth behaviors in r-generalized continued fractions have full Hausdorff dimension and Lebesgue measure zero.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.29431": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We prove that causal incomparability of disjoint spacelike strings persists under small perturbations if and only if their point differences include both future- and past-directed timelike vectors.",
+    "kind": "new theorem",
+    "level": "advanced"
+  },
+  "arxiv:2612.28342": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We resolve two problems concerning GAR-realizations of alternating groups by proving that A6 is not GAR over Q and that An is GAR over fields of characteristic 2 for all n not in {3,6}.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.29412": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We introduce a variational framework for correlated decoding in quantum error correction and derive two efficient reweighting algorithms that recover lost error correlations.",
+    "kind": "new method",
+    "level": "advanced"
+  },
+  "arxiv:2612.28096": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "This paper analyzes the rate of convergence of worst-case competitive ratios in single-choice prophet inequalities across different arrival settings.",
+    "kind": "theory",
+    "level": "advanced"
+  },
+  "arxiv:2612.28483": {
+    "keep": false
+  },
+  "arxiv:2612.29383": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "The authors derive an exact map expressing first-order slow-roll observables through the logarithmic slope of the running R^2 coupling in quadratic gravity.",
+    "kind": "new method",
+    "level": "expert"
+  },
+  "arxiv:2612.18365": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "The paper characterizes the equilibrium between an informed trader and a monopolist market maker who faces adverse selection and must decide how much to pay for private information signals.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.23967": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "The authors present a deterministic, proper, and anytime learner for online inverse linear optimization with optimal square-root dimension regret and horizon-independent work per round.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.28006": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "The paper studies maximal operators over homothecy invariant bases of convex sets in the plane, proving sharp weak type estimates.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.28436": {
+    "keep": false
+  },
+  "arxiv:2612.29354": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "The authors examine the spin-1/2 J1-J2 Heisenberg antiferromagnet on the triangular lattice to investigate whether a gapped Z2 spin liquid emerges near the stripe-to-spiral transition.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.17923": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "The study develops economic embeddings of financial news to extract complementary signals about short-horizon returns, identifying cash-flow news and expectations revisions as highly associated with next-day returns.",
+    "kind": "theory",
+    "level": "advanced"
+  },
+  "arxiv:2612.27012": {
+    "keep": false
+  },
+  "arxiv:2612.27953": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "The authors develop a self-contained, computer-free geometric rigidity framework and completely resolve Winter's flag-volume equality conjecture in dimensions up to four.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.28357": {
+    "keep": false
+  },
+  "arxiv:2612.29257": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "The authors present a quantum-field-theoretic description of charged and rotational superradiance using on-shell scattering amplitudes in an effective theory.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.25779": {
+    "keep": false
+  },
+  "arxiv:2612.27600": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "The authors introduce a spanning family of symmetric functions indexed by affine permutations and prove that multiplication by a symmetric Bernstein polynomial corresponds to applying Bergeron et al.'s Delta operators.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.28269": {
+    "keep": false
+  },
+  "arxiv:2612.29250": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We develop a microscopic framework for hybrid quantum-dot arrays including 1/f charge noise, directly linking qubit dynamics and dephasing to experiments on Majorana parity qubits.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.25641": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We transform the fundamentals of traffic flow theory into a machine-checkable form using the Lean 4 proof assistant in a new library called FormalTraffic.",
+    "kind": "formal proof",
+    "level": "advanced"
+  },
+  "arxiv:2612.27459": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "Using the Fischer inner product, we prove a directional inequality for quadratic forms and derive a sharp cut inequality with constant 1/2 for Marcus's block-permanent conjecture.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.29444": {
+    "keep": false
+  },
+  "arxiv:2612.29201": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We show that zero-field spin-orbit splitting is not a prerequisite for defining an Andreev hole spin qubit in planar Germanium, widening the architecture's material applicability.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.24815": {
+    "keep": false
+  },
+  "arxiv:2612.27446": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that perfect rhythmic tilings exist for every fixed length k for all sufficiently large n, answering an open question by Alon et al.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.29399": {
+    "keep": false
+  },
+  "arxiv:2612.29199": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We show that balanced X, Y, and Z checks in quantum LDPC codes reduce check overhead by up to 25% compared to CSS codes, bypassing the pure CSS barrier.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.24448": {
+    "keep": false
+  },
+  "arxiv:2612.27169": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove the Frankl-Tokushige product conjecture for r-cross-intersecting families of subspaces over finite fields under specific dimension constraints.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.29327": {
+    "keep": false
+  },
+  "arxiv:2612.29136": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We derive Sen's action for self-dual fluxes on the boundary of a doubled Chern-Simons theory and extend it to a non-Abelian generalisation.",
+    "kind": "new proof",
+    "level": "expert"
+  },
+  "arxiv:2612.24347": {
+    "keep": false
+  },
+  "arxiv:2612.27107": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We introduce A-limit groups as generalizations of ordinary limit groups, construct two classes of them via iterated extensions of centralizers, and prove they coincide for finite A of odd order.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.29158": {
+    "keep": false
+  },
+  "arxiv:2612.29119": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We study the An-1 irregular rank r BPZ-KZ correspondence through Gauss-Manin systems of screening integrals and relate the local solution spaces via an induced isomorphism.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.23956": {
+    "keep": false
+  },
+  "arxiv:2612.26722": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that the exponential generating polynomials for mixed intersections of psi, kappa, and lambda classes on the moduli space of curves are Lorentzian, confirming a conjecture of Liu and Xu.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.29148": {
+    "keep": false
+  },
+  "arxiv:2612.29066": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We show how a quantum switch can superpose causal orders of Gaussian unitaries to generate non-Gaussian states, deriving a necessary and sufficient criterion in terms of the group commutator.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.22800": {
+    "keep": false
+  },
+  "arxiv:2612.29404": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We show that the Weisfeiler-Leman dimension of strongly regular graphs of order n is Theta(log n), identifying every such graph with the O(log n)-dimensional algorithm.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.29081": {
+    "keep": false
+  },
+  "arxiv:2612.29030": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We prove that the variational Schouten bracket of weakly nonlocal bivectors transforms as a trivector under Miura-reciprocal transformations, showing compatible Hamiltonian pairs are preserved.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.21529": {
+    "keep": false
+  },
+  "arxiv:2612.29364": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove Gromov's conjecture that the space of Brody curves in a complex projective manifold has positive mean dimension if and only if the manifold contains a rational curve.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.29078": {
+    "keep": true,
+    "cat": "AI",
+    "summary": "We establish a sharp parameter-computation frontier for multi-stage looped ReLU networks, showing optimal worst-case uniform errors for bounded unit-Lipschitz functions.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.28826": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We show that quantum confinement enables an energy-selective filter for induced triplet correlations in a Rashba superconducting quantum dot, producing a doublet in the charge current.",
+    "kind": "theory",
+    "level": "advanced"
+  },
+  "arxiv:2612.21381": {
+    "keep": false
+  },
+  "arxiv:2612.29186": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "Using the integer abc inequality proved in Lean, we show that cubic Thue equations have at most five solutions for large discriminant, settling a conjecture of Nagell, Pethő and Lippok.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.29076": {
+    "keep": false
+  },
+  "arxiv:2612.28793": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We develop an analytical theory of chirality-induced spin selectivity for a tight-binding chain with spin-orbit coupling and local dissipation using an exact solution of a minimal three-site model.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.20818": {
+    "keep": false
+  },
+  "arxiv:2612.28834": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove the Cayley Lattice Polytope Conjecture by establishing a bijective correspondence between lattice polytopes and locally compact abelian groups.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.29065": {
+    "keep": true,
+    "cat": "AI",
+    "summary": "We study the stability conditions of test-time-training memories implemented as deep neural networks that are continuously rewritten by the data they retain.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.28695": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We construct a convex universal functional for Gross-Oliveira-Kohn ensemble density functional theory within Lieb's framework, establishing duality and lower semicontinuity.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.25449": {
+    "keep": false
+  },
+  "arxiv:2612.28700": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We establish an L log L distribution estimate and a sharp local integral estimate for the maximal truncation of planar homogeneous singular integrals.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.28974": {
+    "keep": false
+  },
+  "arxiv:2612.28570": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We determine the sharp upper bound on cross-cut two-qubit entanglement of formation across arbitrary multiqubit bipartitions at fixed global entanglement.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.23797": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We give a negative answer to Linial and Nisan's question on adaptive approximate inclusion-exclusion by proving that estimating the union size requires exponential exact intersection queries.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.28377": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove Zagier's conjecture that the central period of a normalized cuspidal Hecke eigenform of level one is nonzero when the weight is even.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.28937": {
+    "keep": false
+  },
+  "arxiv:2612.28557": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We determine which parts of the modular-theoretic account of the entropic c-theorem extend to dimensions greater than or equal to three, establishing operator-algebraic properties for null translates and vacuum mutual information.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.22633": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We present a mechanized formalization in COQ of the base constraint rewriting system of setlog, formally proving the soundness and partial correctness of its set constraint solving.",
+    "kind": "formal proof",
+    "level": "expert"
+  },
+  "arxiv:2612.28287": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We give the first known stationary online matching algorithm for general graphs that accepts each active edge with probability at least 0.3718, proving the conjecture of Aminian, Niazadeh, and Nuti.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.28888": {
+    "keep": false
+  },
+  "arxiv:2612.28546": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We present the general exact solution of the resistive Maxwell equations for transverse electromagnetic fields on a fixed Bjorken background, determining its late-time attractor and field-driven acceleration.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.20119": {
+    "keep": false
+  },
+  "arxiv:2612.28259": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove the Miller conjecture on first-order expansions of the real field, showing that the open core of any such expansion not defining the integers satisfies the maximal generalization of o-minimality.",
+    "kind": "new proof",
+    "level": "expert"
+  },
+  "arxiv:2612.28869": {
+    "keep": false
+  },
+  "arxiv:2612.28295": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We investigate the scoto-singlet model and find that it can produce a strong electroweak phase transition leading to an observable gravitational-wave background while remaining perturbative.",
+    "kind": "theory",
+    "level": "advanced"
+  },
+  "arxiv:2612.18575": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "This paper develops an ecumenical proof-theoretic framework unifying classical and intuitionistic logics within a single system, formalizing unpublished work by Krauss.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.27813": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We determine the sharp C^m regularity threshold in Question 2 of Mateu, Orobitg and Verdera for maximal truncations of singular integrals with homogeneous kernels.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.28866": {
+    "keep": true,
+    "cat": "AI",
+    "summary": "We establish the first comprehensive approximation theory for positional transformers, proving universal approximation, optimal L^p rates, and Sobolev bounds.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.28222": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We report the first recovery of a resonant frequency ratio from the gravitational-wave spectrum of a transient resonance in non-integrable spacetimes.",
+    "kind": "theory",
+    "level": "advanced"
+  },
+  "arxiv:2612.15215": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We establish a new equivalent formulation of the Riemann Hypothesis within the theory of imprecise probabilities by constructing a specific statistical experiment.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.27784": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove a joint functional central limit theorem for the component counts of a multivariate nonlinear Hawkes process with integrable kernels.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "pl:PLPttBueXbN7qmPkz79A4Svtp7Up0tNuwp": {
+    "keep": true,
+    "cat": "Russian",
+    "level": "A2",
+    "topic": "Russian cases grammar",
+    "q": 5
   }
 }
