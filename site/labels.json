@@ -830,29 +830,22 @@
     "evidence": "human study"
   },
   "_queue": {
-    "JJMVmlauiqU": "Cool Stuff",
-    "kXMGtFHSnDQ": "Cool Stuff",
-    "MSTLTYAVBk0": "Goggins",
-    "6lP6o4Ga84I": "Longevity",
-    "ysTEGtqpkqM": "Russian",
-    "KCJOnogPIfw": "Cool Stuff",
-    "6ZrO90AI0c8": "Cool Stuff",
-    "eiKX1TP4UCI": "Goggins",
-    "YP1fyQ7V0-A": "Longevity",
-    "TDJjpcCaWqY": "Russian",
-    "1Jj-sJ78O6M": "Cool Stuff",
-    "N0PN_y3Cr3Q": "Goggins",
-    "UklvBzF28MY": "Longevity",
-    "KBx4lNoH9rk": "Russian",
-    "ljDyTUNWtdA": "Goggins",
-    "_39jBDL_4Cs": "Longevity",
-    "XIUU8cBK1M8": "Goggins",
-    "o5bZeUd8MY0": "Longevity",
-    "gGYYgkM0nGs": "Longevity",
-    "5kTovRrRD3Y": "Longevity",
-    "TCC88xU5wSk": "Longevity",
     "ETBlJrRayTo": "Longevity",
-    "tIfC91Wygo0": "Longevity"
+    "tIfC91Wygo0": "Longevity",
+    "W5Ek1mMiILU": "Goggins",
+    "jSDVGA_t6fw": "Longevity",
+    "VfBPlwiXgPY": "Goggins",
+    "qlfvJQqaIKU": "Longevity",
+    "qrzmR5lhjR8": "Goggins",
+    "S__fZA2AUFY": "Goggins",
+    "kQtzNJvRGBc": "Longevity",
+    "uaCXC0eb09o": "Goggins",
+    "RBdpapAk5m0": "Goggins",
+    "6rsQ5KyrsJ0": "Longevity",
+    "9LK9h96rVN8": "Longevity",
+    "cm4DAYZg2tI": "Longevity",
+    "3Z6AdsSizIQ": "Longevity",
+    "iAdwW5_dulU": "Longevity"
   },
   "wbJ_Q1xsDHg": {
     "keep": true,
@@ -10894,7 +10887,8 @@
     "topic": "body parts vocabulary",
     "q": 5,
     "kind": "lesson",
-    "level": "A1"
+    "level": "A1",
+    "sum_fail": 1
   },
   "mF6frpNvQpo": {
     "keep": true,
@@ -10918,7 +10912,8 @@
     "topic": "absolute beginner lesson",
     "q": 5,
     "kind": "lesson",
-    "level": "A1"
+    "level": "A1",
+    "sum_fail": 1
   },
   "tsjv3tjGQYs": {
     "keep": true,
@@ -39055,7 +39050,8 @@
     "cat": "Cool Stuff",
     "topic": "trompe air compressor",
     "q": 5,
-    "kind": "explainer"
+    "kind": "explainer",
+    "sum_fail": 1
   },
   "KclYKAnaJ_k": {
     "keep": true,
@@ -39698,7 +39694,8 @@
     "cat": "Cool Stuff",
     "topic": "expansive soil mechanics",
     "q": 5,
-    "kind": "explainer"
+    "kind": "explainer",
+    "sum_fail": 1
   },
   "mXTSnZgrfxM": {
     "keep": true,
@@ -53395,7 +53392,7 @@
     "topic": "action over excuses",
     "q": 3,
     "kind": "talk",
-    "miss": 1
+    "miss": 2
   },
   "nM1uXZPhpyU": {
     "keep": true,
@@ -59855,7 +59852,8 @@
     "topic": "animated discipline story",
     "q": 4,
     "kind": "documentary",
-    "sum_fail": 1
+    "sum_fail": 1,
+    "miss": 1
   },
   "nVYqQRsMCBE": {
     "keep": false
@@ -61449,5 +61447,356 @@
     "level": "A2",
     "topic": "Russian cases grammar",
     "q": 5
+  },
+  "9HmiQUJKp2A": {
+    "keep": false,
+    "why": "not embeddable"
+  },
+  "V5FZ_1k5zjI": {
+    "keep": false,
+    "why": "not embeddable"
+  },
+  "oJJOz6HYL90": {
+    "keep": false,
+    "why": "not embeddable"
+  },
+  "kOY5QP0ymS8": {
+    "keep": false,
+    "why": "not embeddable"
+  },
+  "woJuw3JEU1k": {
+    "keep": false,
+    "why": "not embeddable"
+  },
+  "BKo-8lPe17s": {
+    "keep": false,
+    "why": "not embeddable"
+  },
+  "gE49nUl7eAc": {
+    "keep": false,
+    "why": "not embeddable"
+  },
+  "71h5lav3Gss": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "Turing Instability math",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "JJMVmlauiqU": {
+    "keep": false
+  },
+  "MSTLTYAVBk0": {
+    "keep": false
+  },
+  "P6OZG0k3w_U": {
+    "keep": false
+  },
+  "ysTEGtqpkqM": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "reading lessons",
+    "q": 4,
+    "kind": "lesson",
+    "level": "A2"
+  },
+  "kXMGtFHSnDQ": {
+    "keep": false
+  },
+  "KCJOnogPIfw": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "Riemann Hypothesis explained",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "eiKX1TP4UCI": {
+    "keep": false
+  },
+  "VRNPv0WUcBg": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "magnesium supplementation risks",
+    "q": 4,
+    "kind": "talk"
+  },
+  "TDJjpcCaWqY": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "Russian writers discussion",
+    "q": 4,
+    "kind": "lesson",
+    "level": "B2"
+  },
+  "KG2M4ttzBnY": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "punch card computing",
+    "q": 5,
+    "kind": "other"
+  },
+  "TiJn9D6lZ-Y": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "intermediate codes programming",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "ke_LB2acr7k": {
+    "keep": false
+  },
+  "6lP6o4Ga84I": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "muscle supplements aging",
+    "q": 4,
+    "kind": "talk"
+  },
+  "8shd3oQBMH0": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "free will philosophy",
+    "q": 4,
+    "kind": "lesson",
+    "level": "B2"
+  },
+  "6ZrO90AI0c8": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "vortex mathematics analysis",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "1Jj-sJ78O6M": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "golden ratio mathematics",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "VaGYfL0aB5w": {
+    "keep": false
+  },
+  "AYpsUkgXTk0": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "muscle hypertrophy longevity",
+    "q": 4,
+    "kind": "explainer"
+  },
+  "frasCqLu3xw": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "dative case grammar",
+    "q": 5,
+    "kind": "lesson",
+    "level": "A2"
+  },
+  "N0PN_y3Cr3Q": {
+    "keep": false
+  },
+  "rhUu7nx49TU": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "Zone 2 training trial",
+    "q": 4,
+    "kind": "other"
+  },
+  "KBx4lNoH9rk": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "language learning strategies",
+    "q": 4,
+    "kind": "talk",
+    "level": "Mixed"
+  },
+  "SlmgNQgvDS8": {
+    "keep": false
+  },
+  "UklvBzF28MY": {
+    "keep": false
+  },
+  "ezlWr8AOuc4": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "possessive pronouns grammar",
+    "q": 4,
+    "kind": "lesson",
+    "level": "A1"
+  },
+  "0WfIamFWLHk": {
+    "keep": false
+  },
+  "YP1fyQ7V0-A": {
+    "keep": false
+  },
+  "ljDyTUNWtdA": {
+    "keep": false
+  },
+  "_39jBDL_4Cs": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "diet and aging genetics",
+    "q": 4,
+    "kind": "talk"
+  },
+  "bLVRMucAslI": {
+    "keep": false
+  },
+  "H44TRyKXKcY": {
+    "keep": false
+  },
+  "EVU1uWrkGdQ": {
+    "keep": false
+  },
+  "TCC88xU5wSk": {
+    "keep": false
+  },
+  "mtVkQbFONFI": {
+    "keep": false
+  },
+  "o5bZeUd8MY0": {
+    "keep": false
+  },
+  "SPz3bijhwBM": {
+    "keep": false
+  },
+  "qlNi26qB6A0": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "VO2 max and Zone 2",
+    "q": 4,
+    "kind": "explainer",
+    "sum_fail": 1
+  },
+  "LNKd_hxKamo": {
+    "keep": false
+  },
+  "ASEXhvzOZn0": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "increasing VO2 max",
+    "q": 4,
+    "kind": "explainer"
+  },
+  "ne-ePFSuI-c": {
+    "keep": false
+  },
+  "5kTovRrRD3Y": {
+    "keep": false
+  },
+  "gKdsH57JeyM": {
+    "keep": false
+  },
+  "rq1pzcqnQV0": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "VO2 max cardiorespiratory fitness",
+    "q": 4,
+    "kind": "explainer",
+    "sum_fail": 1
+  },
+  "qSIbegzgVxQ": {
+    "keep": false
+  },
+  "gGYYgkM0nGs": {
+    "keep": false
+  },
+  "foR3myrzKmA": {
+    "keep": false
+  },
+  "CcnMPnoB0AI": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "VO2 max longevity metrics",
+    "q": 4,
+    "kind": "explainer"
+  },
+  "XIUU8cBK1M8": {
+    "keep": false
+  },
+  "z_9j5ge1vF8": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "Zone 2 vs strength training",
+    "q": 4,
+    "kind": "talk"
+  },
+  "arxiv:2612.31200": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that every well-conditioned pair of states on a quantum logic admits a simultaneous extension if and only if the logic is 0-1 distinguishing.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.31135": {
+    "keep": false
+  },
+  "arxiv:2612.30990": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that for every pair of normal states of a type III_1 factor, approximate equivalence in order, relative entropy, and fidelity all coincide modulo inner automorphisms.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.30956": {
+    "keep": false
+  },
+  "arxiv:2612.29781": {
+    "keep": false
+  },
+  "arxiv:2612.30592": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We provide a counterexample disproving the conjecture that the direct product of coprime DCI-groups is always a DCI-group, and prove it holds when the sum of prime factors is at most three.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.30897": {
+    "keep": false
+  },
+  "arxiv:2612.31048": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We develop concepts of trapped surfaces and null focusing for Hölder continuous Lorentzian metrics with L^p curvature, extending the Hawking singularity theorem to null geometry.",
+    "kind": "new method",
+    "level": "expert"
+  },
+  "arxiv:2612.29968": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We derive an exact propagation formula for how local errors accumulate across interfaces in compound BSDEs and show that stop-gradient updates remove bias.",
+    "kind": "new method",
+    "level": "expert"
+  },
+  "arxiv:2612.29747": {
+    "keep": false
+  },
+  "arxiv:2612.30281": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We disprove a conjecture of Erdős, Miklós, and Soukup on the existence of a common polynomial bound for all P-stable simple degree-sequence regions.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.30871": {
+    "keep": false
+  },
+  "arxiv:2612.30333": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We calculate electromagnetic radiative decays of spin-orbit mixed B_c states using the instantaneous Bethe-Salpeter equation and propose a method to extract the mixing angle.",
+    "kind": "new method",
+    "level": "advanced"
+  },
+  "arxiv:2612.30728": {
+    "keep": false
+  },
+  "arxiv:2612.29533": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We propose an algebra of operations on indexed tables and formalize split invariance as a machine-checkable guard against data leakage.",
+    "kind": "theory",
+    "level": "advanced"
   }
 }

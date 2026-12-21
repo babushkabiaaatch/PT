@@ -1,20 +1,20 @@
 {
-  "day": "2026-12-20",
+  "day": "2026-12-21",
   "used": 1591,
   "done": [
-    "Goggins|David Goggins interview|fresh",
-    "Longevity|David Sinclair aging|fresh",
-    "Russian|learn Russian for beginners A1|top",
-    "Russian|Russian grammar lessons playlist|playlist",
-    "Cool Stuff|Numberphile mathematics explained|fresh",
-    "Goggins|David Goggins interview|top",
-    "Longevity|David Sinclair aging|top",
-    "Russian|learn Russian for beginners A1|long",
-    "Cool Stuff|Numberphile mathematics explained|top",
-    "Goggins|David Goggins interview|long",
-    "Longevity|David Sinclair aging|long",
-    "Russian|learn Russian for beginners A1|mid",
-    "Cool Stuff|Numberphile mathematics explained|long",
-    "Goggins|David Goggins podcast|fresh"
+    "Goggins|David Goggins podcast|fresh",
+    "Longevity|zone 2 cardio VO2 max longevity|fresh",
+    "Russian|Russian grammar explained|top",
+    "Russian|Russian listening practice playlist|playlist",
+    "Cool Stuff|Computerphile computer science explained|fresh",
+    "Goggins|David Goggins podcast|top",
+    "Longevity|zone 2 cardio VO2 max longevity|top",
+    "Russian|Russian grammar explained|long",
+    "Cool Stuff|Computerphile computer science explained|top",
+    "Goggins|David Goggins podcast|long",
+    "Longevity|zone 2 cardio VO2 max longevity|long",
+    "Russian|Russian grammar explained|mid",
+    "Cool Stuff|Computerphile computer science explained|long",
+    "Goggins|David Goggins speech|fresh"
   ]
 }
