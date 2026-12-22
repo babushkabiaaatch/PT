@@ -829,24 +829,7 @@
     "summary": "A study in women with gynecologic cancer examined how spiritual well-being and perceived social support associate with psychological resilience.",
     "evidence": "human study"
   },
-  "_queue": {
-    "ETBlJrRayTo": "Longevity",
-    "tIfC91Wygo0": "Longevity",
-    "W5Ek1mMiILU": "Goggins",
-    "jSDVGA_t6fw": "Longevity",
-    "VfBPlwiXgPY": "Goggins",
-    "qlfvJQqaIKU": "Longevity",
-    "qrzmR5lhjR8": "Goggins",
-    "S__fZA2AUFY": "Goggins",
-    "kQtzNJvRGBc": "Longevity",
-    "uaCXC0eb09o": "Goggins",
-    "RBdpapAk5m0": "Goggins",
-    "6rsQ5KyrsJ0": "Longevity",
-    "9LK9h96rVN8": "Longevity",
-    "cm4DAYZg2tI": "Longevity",
-    "3Z6AdsSizIQ": "Longevity",
-    "iAdwW5_dulU": "Longevity"
-  },
+  "_queue": {},
   "wbJ_Q1xsDHg": {
     "keep": true,
     "cat": "Longevity",
@@ -10913,7 +10896,7 @@
     "q": 5,
     "kind": "lesson",
     "level": "A1",
-    "sum_fail": 1
+    "sum_fail": 2
   },
   "tsjv3tjGQYs": {
     "keep": true,
@@ -11603,7 +11586,8 @@
     "cat": "Longevity",
     "topic": "caloric restriction biomarkers",
     "q": 5,
-    "kind": "interview"
+    "kind": "interview",
+    "sum_fail": 1
   },
   "3YGRKENcG50": {
     "keep": true,
@@ -22043,7 +22027,8 @@
     "cat": "Cool Stuff",
     "topic": "Newcomb's paradox decision theory",
     "q": 5,
-    "kind": "explainer"
+    "kind": "explainer",
+    "sum_fail": 1
   },
   "i4lkKPyEWwU": {
     "keep": true,
@@ -59853,7 +59838,7 @@
     "q": 4,
     "kind": "documentary",
     "sum_fail": 1,
-    "miss": 1
+    "miss": 2
   },
   "nVYqQRsMCBE": {
     "keep": false
@@ -61798,5 +61783,544 @@
     "summary": "We propose an algebra of operations on indexed tables and formalize split invariance as a machine-checkable guard against data leakage.",
     "kind": "theory",
     "level": "advanced"
+  },
+  "EDdq_dva6Mo": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "compare and swap",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "s8zmBBfB6dA": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "antimatter math glitch",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "xhg-UXRt2ZA": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "discipline and time",
+    "q": 4,
+    "kind": "talk"
+  },
+  "vMbCm0kmy4w": {
+    "keep": false
+  },
+  "fIRGZATOVIk": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "sounding more russian",
+    "q": 4,
+    "kind": "lesson",
+    "level": "A2"
+  },
+  "iphcyNWFD10": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "gravitational wave detection",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "1oT8WRbwnXE": {
+    "keep": false
+  },
+  "CL5GgTClZgw": {
+    "keep": false
+  },
+  "N00jSm2MrfM": {
+    "keep": false
+  },
+  "nw7p_B6UZrs": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "christmas holiday russian",
+    "q": 4,
+    "kind": "lesson",
+    "level": "A1"
+  },
+  "AuErtFkXiqk": {
+    "keep": false
+  },
+  "5BFMeFm2Esc": {
+    "keep": false
+  },
+  "lhJn1GC7G3c": {
+    "keep": false
+  },
+  "jSDVGA_t6fw": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "exercise reverses heart aging",
+    "q": 4,
+    "kind": "explainer"
+  },
+  "S9H1tM7mgnU": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "russian for absolute beginners",
+    "q": 4,
+    "kind": "lesson",
+    "level": "A1"
+  },
+  "qrzmR5lhjR8": {
+    "keep": false
+  },
+  "qlfvJQqaIKU": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "vo2 max study fitness",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "THJIERDQeSE": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "christmas stories listening",
+    "q": 4,
+    "kind": "lesson",
+    "level": "A2"
+  },
+  "qVJ0xBjoaQk": {
+    "keep": false
+  },
+  "r_pTe2NVfn8": {
+    "keep": false
+  },
+  "D4ZmTelG00g": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "russian verb phrases",
+    "q": 4,
+    "kind": "lesson",
+    "level": "B1"
+  },
+  "W5Ek1mMiILU": {
+    "keep": false
+  },
+  "ETBlJrRayTo": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "lifespan book summary",
+    "q": 4,
+    "kind": "explainer"
+  },
+  "EEapT-VXLco": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "everyday problem dialogues",
+    "q": 4,
+    "kind": "lesson",
+    "level": "A2"
+  },
+  "VfBPlwiXgPY": {
+    "keep": false
+  },
+  "kQtzNJvRGBc": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "outlive book review hindi",
+    "q": 4,
+    "kind": "explainer",
+    "sum_fail": 1
+  },
+  "srAYJ-3HPio": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "slow russian diaries listening",
+    "q": 4,
+    "kind": "lesson",
+    "level": "A2"
+  },
+  "S__fZA2AUFY": {
+    "keep": false
+  },
+  "UoNkWu2Wa7o": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "longevity diet summary",
+    "q": 4,
+    "kind": "explainer"
+  },
+  "bQ_LiQsWfnE": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "hobbies in simple russian",
+    "q": 4,
+    "kind": "lesson",
+    "level": "A2"
+  },
+  "uaCXC0eb09o": {
+    "keep": false
+  },
+  "tIfC91Wygo0": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "lifespan sinclair summary",
+    "q": 4,
+    "kind": "explainer"
+  },
+  "4mUF-onq2bo": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "quiet day shadowing practice",
+    "q": 5,
+    "kind": "lesson",
+    "level": "A2"
+  },
+  "RBdpapAk5m0": {
+    "keep": false
+  },
+  "6rsQ5KyrsJ0": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "exercise as medicine functional",
+    "q": 4,
+    "kind": "explainer",
+    "sum_fail": 1
+  },
+  "03_9-lV3RJ0": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "new russian slang words",
+    "q": 4,
+    "kind": "lesson",
+    "level": "B2"
+  },
+  "PHOoAPpFUQY": {
+    "keep": false
+  },
+  "9LK9h96rVN8": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "vo2 max lifespan predictor",
+    "q": 5,
+    "kind": "explainer",
+    "sum_fail": 1
+  },
+  "eSLRj5TaDkE": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "russian for travel dialogues",
+    "q": 4,
+    "kind": "lesson",
+    "level": "A2"
+  },
+  "AoLvIkot10I": {
+    "keep": false
+  },
+  "sHyykYpboSw": {
+    "keep": false
+  },
+  "VqK1eIFHiaE": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "500 common russian words",
+    "q": 4,
+    "kind": "lesson",
+    "level": "A2"
+  },
+  "cm4DAYZg2tI": {
+    "keep": false
+  },
+  "IYnIas5-c24": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "walk to metro listening practice",
+    "q": 4,
+    "kind": "lesson",
+    "level": "A2"
+  },
+  "LNgDg8OButI": {
+    "keep": false
+  },
+  "3Z6AdsSizIQ": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "exercise longevity vo2 max",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "DuawHCbPdNw": {
+    "keep": false
+  },
+  "iAdwW5_dulU": {
+    "keep": false
+  },
+  "arxiv:2612.33602": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that for every even integer $n\\ge 6$, no even cycle other than $C_4$ admits uniform or $\\varepsilon$-uniform mixing.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.34479": {
+    "keep": true,
+    "cat": "AI",
+    "summary": "We introduce the Homogeneous Autoencoder, whose encoder preserves a prescribed magnitude exactly while learning a map from ambient to latent directions.",
+    "kind": "new method",
+    "level": "advanced"
+  },
+  "arxiv:2612.35180": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We prove strong superadditivity of the entanglement of formation whenever one bipartite marginal has rank at most two, with no restriction on local dimensions.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.30107": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We characterize model selection under synchronized evaluation on common inputs and independent evaluation using Expected Shortfall.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.32446": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We formalize in Lean 4 a lower bound for a weighted Möbius sum in a short-divisor approach to Goldbach's conjecture.",
+    "kind": "formal proof",
+    "level": "expert"
+  },
+  "arxiv:2612.34858": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that any finite union of nontrivial sumsets differs from the set of squares in at least $(1-o(1))\\sqrt{X}$ elements up to $X$.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.34382": {
+    "keep": true,
+    "cat": "AI",
+    "summary": "We propose a benchmark-conditional measurement framework to address the fragility of correlation-based LLM judge evaluations.",
+    "kind": "new method",
+    "level": "advanced"
+  },
+  "arxiv:2612.34759": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We prove the conjecture that brickwork circuits form approximate unitary $t$-designs in logarithmic depth.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.30892": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We establish economically intuitive conditions ensuring the existence of optimal portfolios when incorporating VaR and Expected Shortfall simultaneously.",
+    "kind": "theory",
+    "level": "advanced"
+  },
+  "arxiv:2612.29792": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We introduce a method for testing formalized mathematics by interpretation to catch cases where a mechanized proof establishes the wrong theorem.",
+    "kind": "new method",
+    "level": "expert"
+  },
+  "arxiv:2612.33902": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that every gradient trajectory of a definable $C^1$-potential enters and leaves a definable set at most finitely many times in every o-minimal structure.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.35021": {
+    "keep": true,
+    "cat": "AI",
+    "summary": "We propose a decentralized free-support Wasserstein barycenter solver that learns continuously movable locations and establish theoretical guarantees.",
+    "kind": "theory",
+    "level": "advanced"
+  },
+  "arxiv:2612.34376": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We prove that in every ontological model reproducing quantum theory predictions, quantum states are arbitrarily close to being real in sufficiently large-dimensional Hilbert spaces.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.34912": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We construct an analogue of the SSVI implied volatility parameterization for the Bachelier model and derive its moment formulas.",
+    "kind": "new method",
+    "level": "expert"
+  },
+  "arxiv:2612.32948": {
+    "keep": false
+  },
+  "arxiv:2612.35056": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that suitably normalized steady state probabilities of the inhomogeneous multispecies TASEP are nonnegative integer linear combinations of products of Schubert polynomials, proving conjectures of Lam, Williams, and Cantini.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.34760": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We propose training a Lean world model where the prover predicts goal states and error messages alongside proof steps, allowing it to repair proofs and learn explicit reasoning from feedback.",
+    "kind": "new method",
+    "level": "advanced"
+  },
+  "arxiv:2612.35386": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We present the first analytic self-force calculation of a gravitational waveform with full velocity dependence, extending through sixth post-Minkowskian order for scattering off a Schwarzschild black hole.",
+    "kind": "new method",
+    "level": "expert"
+  },
+  "arxiv:2612.33918": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "This paper develops a nonparametric estimator of the generalized variance swap with maximal Sharpe ratio using a single convex contract function.",
+    "kind": "new method",
+    "level": "advanced"
+  },
+  "arxiv:2612.30827": {
+    "keep": false
+  },
+  "arxiv:2612.33890": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that Orlov's conjecture on Fourier-Mukai equivalences inducing isomorphisms of rational Chow motives holds for surfaces and construct a counterexample for every dimension at least three.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.34281": {
+    "keep": false
+  },
+  "arxiv:2612.35380": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We formulate the local readout problem for amplitude-encoded quantum simulations as the estimation of aggregated probability mass and provide a theoretical and quantitative cost comparison.",
+    "kind": "theory",
+    "level": "advanced"
+  },
+  "arxiv:2612.33680": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We characterize Choquet quantiles without assuming monotonicity or continuity by showing they commute with translations and specific clamps, and we study worst-case representations and risk sharing.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.32439": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We present AssertALL, a formal verification flow where an LLM agent writes a functional specification, a design-faithful model, and a Lean proof that the model meets the specification.",
+    "kind": "formal proof",
+    "level": "advanced"
+  },
+  "arxiv:2612.33867": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that deciding whether a formula is 2-avoidable is Pi^0_1-complete even when every fragment consists of three distinct variables.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.35119": {
+    "keep": false
+  },
+  "arxiv:2612.35356": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We prove an exponential lower bound for parity against constant-depth quantum circuits using unbounded-arity Toffoli gates.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.32551": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We propose a deep learning method using recurrent neural networks to learn filters and optimal controls for stochastic control problems with latent factors where no closed-form filters are available.",
+    "kind": "new method",
+    "level": "advanced"
+  },
+  "arxiv:2612.31962": {
+    "keep": false
+  },
+  "arxiv:2612.33761": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We determine the degree-2 Leibniz cohomology and graded adjoint Lie cohomology of Dani-Mainkar graph Lie algebras and compute invariant symmetric bilinear form dimensions over any field.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.34791": {
+    "keep": false
+  },
+  "arxiv:2612.35033": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We find a critical exponent for the mean p-th power distance in planar convex bodies, prove the equilateral triangle is the unique minimizer, and establish Polya's 1961 polar moment of inertia conjecture.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.31908": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We study rank-dependent utility portfolio selection under a variance constraint, using a quantile formulation to establish constraint activity and prove uniqueness of the solution.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.30693": {
+    "keep": false
+  },
+  "arxiv:2612.33204": {
+    "keep": false
+  },
+  "arxiv:2612.34712": {
+    "keep": false
+  },
+  "arxiv:2612.34885": {
+    "keep": false
+  },
+  "arxiv:2612.31148": {
+    "keep": false
+  },
+  "arxiv:2612.27744": {
+    "keep": false
+  },
+  "arxiv:2612.32945": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We improve the exponential pointwise bound for the Kuramoto-Sivashinsky velocity equation on the real line to a polylogarithmic bound for arbitrary finite-energy initial velocities.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.34654": {
+    "keep": false
+  },
+  "arxiv:2612.34187": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We prove polynomial-deficit upper bounds for general congruent packings of regular d-simplices in dimension four and above, extending prior tetrahedron bounds.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.34895": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We study per-fill rebates for a risk-free market maker facing quote and inventory limits, establishing conditions under which fixed stipends or rebates secure participation.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.32252": {
+    "keep": false
+  },
+  "pl:PLuELMq263q86h1fHSJTRjDfmwwsdGEayH": {
+    "keep": false
+  },
+  "pl:PLkjyx6Il3YUZNNLN104RhAW_NdanQgVEN": {
+    "keep": false
+  },
+  "pl:PLHI2TAm-NyNPpFJriRvVbxVoJ4jksDUUH": {
+    "keep": false
+  },
+  "pl:PLe2C2KvRUFb5yIi22ANkWfr2k7s-PmhH6": {
+    "keep": true,
+    "cat": "Russian",
+    "level": "Mixed",
+    "topic": "Russian language course",
+    "q": 3
   }
 }
