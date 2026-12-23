@@ -829,7 +829,37 @@
     "summary": "A study in women with gynecologic cancer examined how spiritual well-being and perceived social support associate with psychological resilience.",
     "evidence": "human study"
   },
-  "_queue": {},
+  "_queue": {
+    "YAeUhUpOofc": "Cool Stuff",
+    "pTTizdhdrrk": "Cool Stuff",
+    "uTMIf6FtSNE": "Goggins",
+    "yTNV5PSFnjA": "Longevity",
+    "aROyVgK7xhY": "Russian",
+    "utKrwk8t_V0": "Cool Stuff",
+    "KJtZARuO3JY": "Cool Stuff",
+    "2LrEez7mWHE": "Goggins",
+    "igG8mOES2MI": "Longevity",
+    "if-kZ9JvhVg": "Russian",
+    "zJG-L8WJ4-U": "Goggins",
+    "Ou-kk8Z-3ts": "Longevity",
+    "B5K_id6EfHE": "Russian",
+    "tLNz7VsJE7Q": "Goggins",
+    "dxgk1nc7mkc": "Longevity",
+    "uHWMJ5MPCls": "Goggins",
+    "T08afzFG-tw": "Longevity",
+    "mVv4auwCnw8": "Russian",
+    "MqcBlzyROF4": "Goggins",
+    "fMwAs18NqWA": "Longevity",
+    "H8pAudXVK8Y": "Longevity",
+    "8IdxrDOg_yY": "Longevity",
+    "5T9-dkcdMmY": "Longevity",
+    "iSHjyQUkIvU": "Longevity",
+    "v2DyzPZx8ZM": "Longevity",
+    "eCfxIioeTg8": "Longevity",
+    "bLscOAFgCkI": "Longevity",
+    "jCJLW8OkXhQ": "Longevity",
+    "VrJTfq5wrbA": "Longevity"
+  },
   "wbJ_Q1xsDHg": {
     "keep": true,
     "cat": "Longevity",
@@ -10498,7 +10528,8 @@
     "topic": "master pronunciation accent",
     "q": 5,
     "kind": "lesson",
-    "level": "Mixed"
+    "level": "Mixed",
+    "sum_fail": 1
   },
   "O7sCHwWSSRg": {
     "keep": false
@@ -12363,7 +12394,8 @@
     "topic": "conditional grammar",
     "q": 5,
     "kind": "lesson",
-    "level": "B1"
+    "level": "B1",
+    "sum_fail": 1
   },
   "_5mfCAqk5CI": {
     "keep": true,
@@ -23107,7 +23139,8 @@
     "cat": "Cool Stuff",
     "topic": "hairy ball theorem proof",
     "q": 5,
-    "kind": "explainer"
+    "kind": "explainer",
+    "sum_fail": 1
   },
   "etx0k1nLn78": {
     "keep": true,
@@ -31546,7 +31579,8 @@
     "cat": "Cool Stuff",
     "topic": "cosmic microwave background",
     "q": 5,
-    "kind": "explainer"
+    "kind": "explainer",
+    "sum_fail": 1
   },
   "iW2TL8m3ARw": {
     "keep": false
@@ -38287,7 +38321,8 @@
     "cat": "Cool Stuff",
     "topic": "mechanically stabilized earth",
     "q": 5,
-    "kind": "explainer"
+    "kind": "explainer",
+    "sum_fail": 1
   },
   "TNuzi-jMXoY": {
     "keep": true,
@@ -40544,7 +40579,8 @@
     "cat": "Cool Stuff",
     "topic": "tree tumours gmo biology",
     "q": 5,
-    "kind": "explainer"
+    "kind": "explainer",
+    "sum_fail": 1
   },
   "ZKAQtB5Pwq4": {
     "keep": true,
@@ -61923,7 +61959,7 @@
     "topic": "outlive book review hindi",
     "q": 4,
     "kind": "explainer",
-    "sum_fail": 1
+    "sum_fail": 2
   },
   "srAYJ-3HPio": {
     "keep": true,
@@ -61978,7 +62014,7 @@
     "topic": "exercise as medicine functional",
     "q": 4,
     "kind": "explainer",
-    "sum_fail": 1
+    "sum_fail": 2
   },
   "03_9-lV3RJ0": {
     "keep": true,
@@ -62322,5 +62358,17 @@
     "level": "Mixed",
     "topic": "Russian language course",
     "q": 3
+  },
+  "XohVj2I-3Ew": {
+    "keep": false,
+    "why": "not embeddable"
+  },
+  "VckYJO41kN0": {
+    "keep": false,
+    "why": "not embeddable"
+  },
+  "d-e8LKM1j-E": {
+    "keep": false,
+    "why": "not embeddable"
   }
 }

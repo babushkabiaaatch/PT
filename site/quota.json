@@ -1,20 +1,20 @@
 {
-  "day": "2026-12-22",
-  "used": 1594,
+  "day": "2026-12-23",
+  "used": 1593,
   "done": [
-    "Goggins|David Goggins speech|fresh",
-    "Longevity|Valter Longo fasting longevity|fresh",
-    "Russian|Russian listening practice A2 B1|top",
-    "Russian|learn Russian full course playlist beginner|playlist",
-    "Cool Stuff|Veritasium science engineering mathematics|fresh",
-    "Goggins|David Goggins speech|top",
-    "Longevity|Valter Longo fasting longevity|top",
-    "Russian|Russian listening practice A2 B1|long",
-    "Cool Stuff|Veritasium science engineering mathematics|top",
-    "Goggins|David Goggins speech|long",
-    "Longevity|Valter Longo fasting longevity|long",
-    "Russian|Russian listening practice A2 B1|mid",
-    "Cool Stuff|Veritasium science engineering mathematics|long",
-    "Goggins|David Goggins workout|fresh"
+    "Goggins|David Goggins workout|fresh",
+    "Longevity|strength training healthy aging|fresh",
+    "Russian|learn Russian intermediate B1 B2|top",
+    "Russian|Russian A1 A2 B1 B2 course playlist|playlist",
+    "Cool Stuff|3Blue1Brown visual mathematics|fresh",
+    "Goggins|David Goggins workout|top",
+    "Longevity|strength training healthy aging|top",
+    "Russian|learn Russian intermediate B1 B2|long",
+    "Cool Stuff|3Blue1Brown visual mathematics|top",
+    "Goggins|David Goggins workout|long",
+    "Longevity|strength training healthy aging|long",
+    "Russian|learn Russian intermediate B1 B2|mid",
+    "Cool Stuff|3Blue1Brown visual mathematics|long",
+    "Goggins|David Goggins documentary|fresh"
   ]
 }
