@@ -829,37 +829,7 @@
     "summary": "A study in women with gynecologic cancer examined how spiritual well-being and perceived social support associate with psychological resilience.",
     "evidence": "human study"
   },
-  "_queue": {
-    "YAeUhUpOofc": "Cool Stuff",
-    "pTTizdhdrrk": "Cool Stuff",
-    "uTMIf6FtSNE": "Goggins",
-    "yTNV5PSFnjA": "Longevity",
-    "aROyVgK7xhY": "Russian",
-    "utKrwk8t_V0": "Cool Stuff",
-    "KJtZARuO3JY": "Cool Stuff",
-    "2LrEez7mWHE": "Goggins",
-    "igG8mOES2MI": "Longevity",
-    "if-kZ9JvhVg": "Russian",
-    "zJG-L8WJ4-U": "Goggins",
-    "Ou-kk8Z-3ts": "Longevity",
-    "B5K_id6EfHE": "Russian",
-    "tLNz7VsJE7Q": "Goggins",
-    "dxgk1nc7mkc": "Longevity",
-    "uHWMJ5MPCls": "Goggins",
-    "T08afzFG-tw": "Longevity",
-    "mVv4auwCnw8": "Russian",
-    "MqcBlzyROF4": "Goggins",
-    "fMwAs18NqWA": "Longevity",
-    "H8pAudXVK8Y": "Longevity",
-    "8IdxrDOg_yY": "Longevity",
-    "5T9-dkcdMmY": "Longevity",
-    "iSHjyQUkIvU": "Longevity",
-    "v2DyzPZx8ZM": "Longevity",
-    "eCfxIioeTg8": "Longevity",
-    "bLscOAFgCkI": "Longevity",
-    "jCJLW8OkXhQ": "Longevity",
-    "VrJTfq5wrbA": "Longevity"
-  },
+  "_queue": {},
   "wbJ_Q1xsDHg": {
     "keep": true,
     "cat": "Longevity",
@@ -25053,7 +25023,8 @@
     "cat": "Goggins",
     "topic": "mental toughness joe rogan",
     "q": 4,
-    "kind": "interview"
+    "kind": "interview",
+    "miss": 1
   },
   "kG8LccQhMfM": {
     "keep": true,
@@ -43674,7 +43645,8 @@
     "cat": "Cool Stuff",
     "topic": "fluid hydraulics thumb trick",
     "q": 5,
-    "kind": "other"
+    "kind": "other",
+    "sum_fail": 1
   },
   "hgcEIKHCI00": {
     "keep": true,
@@ -62370,5 +62342,512 @@
   "d-e8LKM1j-E": {
     "keep": false,
     "why": "not embeddable"
+  },
+  "aSMv8xIczWs": {
+    "keep": false,
+    "why": "not embeddable"
+  },
+  "7MydvHXpd0Y": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "coin flip topology puzzle",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "gYPeKXj4uKg": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "exponential algebra solve",
+    "q": 4,
+    "kind": "explainer"
+  },
+  "q9vfU_vANEk": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "David Goggins weight loss",
+    "q": 3,
+    "kind": "documentary"
+  },
+  "MOSVyWCCFnQ": {
+    "keep": false
+  },
+  "aROyVgK7xhY": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "beginner Russian vocabulary",
+    "q": 4,
+    "kind": "lesson",
+    "level": "A1"
+  },
+  "YAeUhUpOofc": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "topological spaces intuition",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "pTTizdhdrrk": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "Leonhard Euler theorems",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "uTMIf6FtSNE": {
+    "keep": false
+  },
+  "yTNV5PSFnjA": {
+    "keep": false
+  },
+  "nvnAAp4g2Bs": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "Russian conversation about music",
+    "q": 4,
+    "kind": "lesson",
+    "level": "B1"
+  },
+  "utKrwk8t_V0": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "open and closed sets",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "6JwEYamjXpA": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "mathematical errors in reality",
+    "q": 5,
+    "kind": "talk"
+  },
+  "xqNMJIp8LSU": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "mental endurance motivation",
+    "q": 3,
+    "kind": "talk",
+    "sum_fail": 1
+  },
+  "igG8mOES2MI": {
+    "keep": false
+  },
+  "OmYqHRWcbsY": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "etymology of Russian words",
+    "q": 4,
+    "kind": "lesson",
+    "level": "B1"
+  },
+  "KJtZARuO3JY": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "transformers and attention",
+    "q": 5,
+    "kind": "talk"
+  },
+  "TrOeepBv7hQ": {
+    "keep": false
+  },
+  "ey_zhQ8YuOI": {
+    "keep": false
+  },
+  "Ou-kk8Z-3ts": {
+    "keep": false
+  },
+  "if-kZ9JvhVg": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "intermediate Russian dialogue",
+    "q": 4,
+    "kind": "lesson",
+    "level": "B1"
+  },
+  "i-z-6gbe85U": {
+    "keep": false
+  },
+  "dxgk1nc7mkc": {
+    "keep": false
+  },
+  "xj_gRQDk6VY": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "Russian vocabulary test",
+    "q": 3,
+    "kind": "lesson",
+    "level": "Mixed"
+  },
+  "2LrEez7mWHE": {
+    "keep": false
+  },
+  "T08afzFG-tw": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "muscle building for longevity",
+    "q": 5,
+    "kind": "interview"
+  },
+  "B5K_id6EfHE": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "strange Russian habits",
+    "q": 4,
+    "kind": "talk",
+    "level": "B2"
+  },
+  "zJG-L8WJ4-U": {
+    "keep": false
+  },
+  "v2DyzPZx8ZM": {
+    "keep": false
+  },
+  "cxI8TNBsK44": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "common Russian words",
+    "q": 4,
+    "kind": "lesson",
+    "level": "A1"
+  },
+  "lVRrR4sFtLM": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "mental mastery and responsibility",
+    "q": 4,
+    "kind": "talk"
+  },
+  "fMwAs18NqWA": {
+    "keep": false
+  },
+  "jMSeR3ZuKz8": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "Russian to English vocabulary",
+    "q": 3,
+    "kind": "lesson",
+    "level": "A1"
+  },
+  "6pne-rphB4o": {
+    "keep": false
+  },
+  "H8pAudXVK8Y": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "strength and mobility aging",
+    "q": 4,
+    "kind": "interview"
+  },
+  "avud55doYz0": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "useful long Russian words",
+    "q": 4,
+    "kind": "lesson",
+    "level": "B1"
+  },
+  "qS-ghr8eSjQ": {
+    "keep": false
+  },
+  "8IdxrDOg_yY": {
+    "keep": false
+  },
+  "mVv4auwCnw8": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "six-day war history in Russian",
+    "q": 4,
+    "kind": "lesson",
+    "level": "B1"
+  },
+  "tLNz7VsJE7Q": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "Navy SEAL training and 40 percent rule",
+    "q": 4,
+    "kind": "documentary"
+  },
+  "5T9-dkcdMmY": {
+    "keep": false
+  },
+  "vqirtuhQZqA": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "overcoming insecurity motivation",
+    "q": 3,
+    "kind": "talk"
+  },
+  "iSHjyQUkIvU": {
+    "keep": false
+  },
+  "uHWMJ5MPCls": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "unbreakable discipline and pain",
+    "q": 3,
+    "kind": "talk"
+  },
+  "eCfxIioeTg8": {
+    "keep": false
+  },
+  "QuuyNhV_QwE": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "ultra-endurance and mental cellar",
+    "q": 4,
+    "kind": "talk"
+  },
+  "bLscOAFgCkI": {
+    "keep": false
+  },
+  "MqcBlzyROF4": {
+    "keep": false
+  },
+  "jCJLW8OkXhQ": {
+    "keep": false
+  },
+  "vzx-LWxRsd4": {
+    "keep": false
+  },
+  "VrJTfq5wrbA": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "heavy lifting and muscle aging science",
+    "q": 4,
+    "kind": "explainer"
+  },
+  "arxiv:2612.38445": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We resolve two conjectures of De Winter, Lazebnik and Verstraëte on counting cycles in bipartite graphs of prescribed girth.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.38617": {
+    "keep": false
+  },
+  "arxiv:2612.39674": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We locate the boundary for real-time correlators in correlated thermal states and provide an algorithm for quantum impurity dynamics.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.31751": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "This paper demonstrates that Dupire and HJM derivations share a common structural argument applied to different markets and forward-induction calibration patterns.",
+    "kind": "theory",
+    "level": "advanced"
+  },
+  "arxiv:2612.36078": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We present AdaptCert, a Lean 4 formalization of adaptive clinical trial theory that proves the Müller-Schäfer conditional error principle using standard axioms.",
+    "kind": "formal proof",
+    "level": "expert"
+  },
+  "arxiv:2612.37970": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We resolve the converse Lagrange-Dirichlet conjecture by providing a stability classification for locally definable potentials.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.39133": {
+    "keep": false
+  },
+  "arxiv:2612.39505": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We prove that the optimal depth required to form an approximate unitary 2-design on a two-dimensional square lattice is logarithmic.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.38058": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We describe an online portfolio selection algorithm whose regret is bounded by $O(d \\log T)$ with memory and per-round time independent of $T$.",
+    "kind": "new method",
+    "level": "expert"
+  },
+  "arxiv:2612.37850": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We prove that the conversion of finite closed terms built from the S combinator and binary application is decidable.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.39642": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We establish an upper bound of $6n/5$ for Conway's thrackle conjecture using computer assistance to analyze crossing patterns.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.38888": {
+    "keep": false
+  },
+  "arxiv:2612.38826": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We study an Ising model on a rooted Cayley tree, deriving an exact recurrence and establishing a unique local critical curve.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.30542": {
+    "keep": false
+  },
+  "arxiv:2612.33466": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We give machine-checked proofs in Lean 4 of two classifications that generalize the Brocard-Ramanujan conjecture.",
+    "kind": "formal proof",
+    "level": "expert"
+  },
+  "arxiv:2612.38780": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We improve de Caen's 1983 general lower bound for Turán systems by establishing a better leading constant for every fixed uniformity r at least 3.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.38649": {
+    "keep": false
+  },
+  "arxiv:2612.38569": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We show that Casimir energy can be derived from the area of a hypersurface in AdS/CFT, and prove an O(N) correspondence for minimal-tension AdS/BCFT.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.29770": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We present the Verified Market Simulator, a formally verified engine developed in Rocq that reconstructs limit order books and tracks queue positions without reconstruction errors.",
+    "kind": "formal proof",
+    "level": "expert"
+  },
+  "arxiv:2612.31378": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We prove that divisor-perturbed Collatz maps support positive integer cycles of least period with arbitrarily large minimum, realizing every parity word of that length and weight.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.37555": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We provide a shorter proof of the Feit-Thompson odd order theorem by using orthogonal projections on the lattice of virtual characters.",
+    "kind": "new proof",
+    "level": "expert"
+  },
+  "arxiv:2612.38570": {
+    "keep": false
+  },
+  "arxiv:2612.38563": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We classify all point symmetries of spherical polytropic gas clouds in a time-dependent dark-energy background, governed by a single compatibility condition.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.36323": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We classify stochastic volatility Girsanov kernels into proportional, deterministic, and inverse types, and reduce the closure of a polynomial drift family to one exponent for each type.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.38168": {
+    "keep": false
+  },
+  "arxiv:2612.37252": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove the Córdova-Shao algebraicity conjecture for m-Kronecker quivers and coprime dimensions by adapting a finite system of discrete differential equations.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.39699": {
+    "keep": false
+  },
+  "arxiv:2612.38315": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We show that Einstein-phantom-scalar equations in five dimensions admit exact solutions describing static, asymptotically flat wormholes with biaxial symmetry and throat topology S1 x S2.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.36160": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We develop a model-free Hansen-Scheinkman decomposition for sublinear sub-Markov semigroups, factoring them into long-term discounting, transitory state dependence, and long forward valuation components.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.38135": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "Through an open collaborative community using AI systems and a proof checker, we proved the Corrádi-Kátai conjecture, which had been open since 1969.",
+    "kind": "formal proof",
+    "level": "expert"
+  },
+  "arxiv:2612.38673": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "The authors disprove the inhomogeneous analogue of the Duffin-Schaeffer Conjecture in its strongest possible form by showing that for every non-zero real inhomogeneous parameter, an approximation function violates the conjectured dichotomy.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.39552": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "Real-space topology is shown to enter the exchange-correlation energy in current-density functional theory, proving that density and Wilson loops determine the paramagnetic current up to gauge.",
+    "kind": "new proof",
+    "level": "expert"
+  },
+  "arxiv:2612.38604": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "This paper examines a Maclaurin-type inequality on the faces of a simplex extending the Motzkin-Straus theorem and Sós-Straus generalizations.",
+    "kind": "new theorem",
+    "level": "advanced"
+  },
+  "arxiv:2612.39440": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "The authors show that a three-dimensional Einstein-Gauss-Bonnet theory admits a holographic c-theorem for arbitrary coupling values.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.33632": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "The terminal cost in a covariance-Shapley residual-sharing P2P insurance mechanism coincides with the Conditional Mean Risk Sharing Rule whenever individual conditions are met.",
+    "kind": "new theorem",
+    "level": "advanced"
+  },
+  "arxiv:2612.37394": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "The authors prove that countable graphs are well-quasi-ordered by minors if and only if every countably infinite graph is a proper minor of itself, establishing the equivalence of conjectures by Thomas and Seymour.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.39422": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "The modular properties of Schur indices with topological duality defects are studied in four-dimensional super Yang-Mills and SCFTs, deriving modular linear differential equations and closed-form expressions.",
+    "kind": "new method",
+    "level": "expert"
+  },
+  "arxiv:2612.30973": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "A continuous-time Kyle-Back model with many insiders facing quadratic trading costs is studied, constructing a mean-field equilibrium using Kalman-Bucy filtering techniques.",
+    "kind": "theory",
+    "level": "expert"
   }
 }
