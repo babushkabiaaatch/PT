@@ -8036,7 +8036,8 @@
     "cat": "Goggins",
     "topic": "david goggins story",
     "q": 3,
-    "kind": "documentary"
+    "kind": "documentary",
+    "miss": 1
   },
   "G1W20fEEsiw": {
     "keep": true,
@@ -11426,7 +11427,8 @@
     "cat": "Goggins",
     "topic": "documentary biography",
     "q": 4,
-    "kind": "documentary"
+    "kind": "documentary",
+    "miss": 1
   },
   "YTWQji-jFJo": {
     "keep": false
@@ -25024,7 +25026,7 @@
     "topic": "mental toughness joe rogan",
     "q": 4,
     "kind": "interview",
-    "miss": 1
+    "miss": 2
   },
   "kG8LccQhMfM": {
     "keep": true,
@@ -27487,7 +27489,8 @@
     "cat": "Cool Stuff",
     "topic": "landlocked countries boundary",
     "q": 5,
-    "kind": "explainer"
+    "kind": "explainer",
+    "sum_fail": 1
   },
   "HJ_PP5rqLg0": {
     "keep": true,
@@ -62849,5 +62852,650 @@
     "summary": "A continuous-time Kyle-Back model with many insiders facing quadratic trading costs is studied, constructing a mean-field equilibrium using Kalman-Bucy filtering techniques.",
     "kind": "theory",
     "level": "expert"
+  },
+  "7CpnxwSe4og": {
+    "keep": false,
+    "why": "not embeddable"
+  },
+  "fGe5bFJS9BU": {
+    "keep": false,
+    "why": "not embeddable"
+  },
+  "3CRfPAvNt1E": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "universe scale particles",
+    "q": 4,
+    "kind": "explainer"
+  },
+  "lRMvsbnhl-M": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "elementary particle physics",
+    "q": 4,
+    "kind": "explainer"
+  },
+  "Nj9LMnyUHzQ": {
+    "keep": false
+  },
+  "UO9yr1oe8MM": {
+    "keep": false
+  },
+  "Vi2Dp-kPhQg": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "russian reading basics",
+    "q": 4,
+    "kind": "lesson",
+    "level": "A1"
+  },
+  "-DWqNUDtQu0": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "particle accelerator physics",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "2EkHB_WtKRQ": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "physics of mass",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "VvzG_5ffNf8": {
+    "keep": false
+  },
+  "y2LnqgP8SLg": {
+    "keep": false
+  },
+  "jSCcmuVDUpA": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "russian alphabet animation",
+    "q": 4,
+    "kind": "lesson",
+    "level": "A1"
+  },
+  "OeDaAfQxri4": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "particle physics overview",
+    "q": 4,
+    "kind": "explainer"
+  },
+  "se0apxq6z-4": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "sterile neutrinos cosmology",
+    "q": 5,
+    "kind": "lecture"
+  },
+  "MtcV8faQ9dA": {
+    "keep": false
+  },
+  "fYicgEqbbRU": {
+    "keep": false
+  },
+  "5JSF7Vk3-1Y": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "russian alphabet friends",
+    "q": 4,
+    "kind": "lesson",
+    "level": "A1"
+  },
+  "MYjuLExMgb8": {
+    "keep": false
+  },
+  "8ZeMx8maK4U": {
+    "keep": false
+  },
+  "s4cpwDdoYIE": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "russian beginner guide",
+    "q": 3,
+    "kind": "lesson",
+    "level": "A1"
+  },
+  "FQEwwKtOvn4": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "science of aging",
+    "q": 4,
+    "kind": "explainer"
+  },
+  "i1CYLItXDL8": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "russian alphabet pronunciation",
+    "q": 4,
+    "kind": "lesson",
+    "level": "A1"
+  },
+  "ylJCaBb9tRs": {
+    "keep": false
+  },
+  "fHBHnE3Uqzg": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "biology of aging",
+    "q": 4,
+    "kind": "talk"
+  },
+  "YQl9Ai6H5rc": {
+    "keep": false
+  },
+  "nduN1dFEYY4": {
+    "keep": false
+  },
+  "rMEsfyxAVFQ": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "biological aging pace",
+    "q": 4,
+    "kind": "explainer"
+  },
+  "OW1ETvv7qos": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "rethinking aging human dimension",
+    "q": 4,
+    "kind": "talk"
+  },
+  "ca8mCSwnuDw": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "geroscience and lifespan",
+    "q": 5,
+    "kind": "talk"
+  },
+  "Rx1zTDMSKHw": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "reverse aging trial analysis",
+    "q": 4,
+    "kind": "explainer"
+  },
+  "a0cW19sLr3I": {
+    "keep": false
+  },
+  "L-_A0KZLwIo": {
+    "keep": false
+  },
+  "niTDTYRIGzI": {
+    "keep": false
+  },
+  "VxAZw1Xoa3g": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "geroscience in clinic",
+    "q": 4,
+    "kind": "talk"
+  },
+  "FSMvRcMOnHg": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "biology of aging immunity",
+    "q": 4,
+    "kind": "lecture"
+  },
+  "qeeoKBMIdmk": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "aging into the future",
+    "q": 4,
+    "kind": "lecture"
+  },
+  "No6lsrjfR-Q": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "early life and brain aging",
+    "q": 5,
+    "kind": "lecture"
+  },
+  "bnMlcFEtk90": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "nature of aging across species",
+    "q": 5,
+    "kind": "lecture"
+  },
+  "WUHKbxCHu_o": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "integrating aging research",
+    "q": 4,
+    "kind": "lecture"
+  },
+  "arxiv:2612.40701": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove Zelinsky's Conjecture 1 for primitive non-deficient numbers with at most eight distinct prime factors using analytic reductions, exact computations, and a machine-checked verification in Lean 4.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.41435": {
+    "keep": true,
+    "cat": "AI",
+    "summary": "We present Ramulus, a multi-agent system for sustained research that maintains a tree of claims in an ordinary program, allowing research to continue across multiple agent sessions without degradation.",
+    "kind": "new method",
+    "level": "advanced"
+  },
+  "arxiv:2612.40437": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "The finite-mass condition for the Jaffe-Witten Yang-Mills problem follows from a trace test and the vanishing of Euclidean correlation functions when a zero field is inserted.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.40434": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "This monograph establishes conditional equilibrium lower bounds across classes of economies, quantifying market inefficiency as a budget paid to information, trading capacity, and verification through four laws.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.30879": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We formalize adder results of previous Polynomial Formal Verification work in Lean 4 and Mathlib on a semantic model of BDD size and operation costs.",
+    "kind": "formal proof",
+    "level": "expert"
+  },
+  "arxiv:2612.41028": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We discuss recent closed-form upper bounds for finite Sidon sets and quantitative modular equidistribution results, including bounds formalized in Lean 4.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.41268": {
+    "keep": false
+  },
+  "arxiv:2612.41294": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We establish a sharp threshold for characteristic gluing in the spherically symmetric Einstein-Maxwell-charged Klein-Gordon system, proving it is possible if and only if (e^2-m^2)M^2 > 1/4.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.39817": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We propose kernel conditional factor models where asset return loadings are functions in a reproducing kernel Hilbert space, solved via a convex problem with a trace norm penalty.",
+    "kind": "new method",
+    "level": "expert"
+  },
+  "arxiv:2612.29571": {
+    "keep": false
+  },
+  "arxiv:2612.39753": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove the strong Littlewood conjecture for every N and give a shorter argument for the inverse Littlewood conjecture, fully formalized in Lean.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.40961": {
+    "keep": false
+  },
+  "arxiv:2612.40369": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We report the first observation of an H-dibaryon state between the Lambda Lambda and Xi minus p thresholds using kaon-induced reactions on carbon nuclei at 1.8 GeV/c.",
+    "kind": "other",
+    "level": "expert"
+  },
+  "arxiv:2612.39067": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We introduce the Distance to Drift to assess proximity to financial review boundaries, combining a Brownian benchmark with an adaptive boundary calibration procedure.",
+    "kind": "new method",
+    "level": "advanced"
+  },
+  "arxiv:2612.39772": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We prove in Lean 4 that a single-layer linear-attention transformer can compute any partial recursive function given prompt and greedy chain-of-thought decoding over exact rational numbers.",
+    "kind": "formal proof",
+    "level": "expert"
+  },
+  "arxiv:2612.39609": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We construct an infinite family of minimal counterexamples to the Everett-Reed conjecture on perfect contractility and Hougardy's conjecture on strict quasi-parity.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.40833": {
+    "keep": true,
+    "cat": "AI",
+    "summary": "We develop a unified spectral framework using Fourier expansions of Boolean classifiers to compare disparate explanation notions including SHAP values, abductive explanations, and formal feature irrelevance.",
+    "kind": "new method",
+    "level": "advanced"
+  },
+  "arxiv:2612.39992": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We explicitly construct the Hilbert space of extensive observables for the one-dimensional free-fermion chain with nearest-neighbour hopping by quotienting and completing the algebra of local observables.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.37664": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We show that for monotonic law-invariant functionals on bounded continuous functions, quasiconvexity equates the Fatou property with continuity from below and lower semicontinuity under several topologies.",
+    "kind": "new theorem",
+    "level": "advanced"
+  },
+  "arxiv:2612.32432": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We show that answer collapse in language models proves a lower bound on the number of wrong answers without ground truth, using connected components of the pullback topology.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.38920": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that every oriented graph has a vertex whose out-neighbourhood at distance two is at least as large as its in-neighbourhood, confirming a conjecture of Sullivan.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.40589": {
+    "keep": false
+  },
+  "arxiv:2612.41308": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We prove that the conditional entanglement of mutual information satisfies a dimension-independent lower bound proportional to the square of the trace-norm distance to the separable set.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.34317": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We recover risk-neutral distributions from European option prices using finite-dimensional Gaussian process regression with no-arbitrage constraints enforced via linear inequalities on spline coefficients.",
+    "kind": "new method",
+    "level": "advanced"
+  },
+  "arxiv:2612.30251": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We prove the homogeneous dual Ramsey theorem for equipartitions by generalizing the Hales-Jewett theorem to finite group actions with prescribed rational variable density.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.41226": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove Lovasz's 1978 conjecture that the family of graphs whose vertex-deleted subgraphs all have a perfect matching possesses a finite basis under specific graph operations.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.40324": {
+    "keep": false
+  },
+  "arxiv:2612.40850": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We study integrability breaking in quantum cellular automata by mixing update rules in circuits that map to free fermions.",
+    "kind": "theory",
+    "level": "advanced"
+  },
+  "arxiv:2612.31558": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We show that dynamic hedging in the rough Heston model can be implemented using the stock and one liquid option to eliminate risk without standard Greeks.",
+    "kind": "theory",
+    "level": "advanced"
+  },
+  "arxiv:2612.29654": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "Using machine-checked Lean 4 verification, we establish six results across symbolic computation, subset-sum algorithms, elliptic-curve summation ideals, and word combinatorics.",
+    "kind": "formal proof",
+    "level": "expert"
+  },
+  "arxiv:2612.41053": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove the local form of Jung's circumference conjecture and characterize all cases of equality.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.41276": {
+    "keep": false
+  },
+  "arxiv:2612.40486": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We prove that the Ising spin glass with long-range interactions exhibits long-range spin-glass order in zero external field at all sufficiently low temperatures for every dimension d >= 1 and alpha satisfying d < alpha < 2d.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.39081": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We study an infinite-horizon portfolio choice problem with nonconcave periodic rewards and prove existence and uniqueness via a constrained viscosity characterization.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.36966": {
+    "keep": false
+  },
+  "arxiv:2612.40011": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove the Faudree-Rousseau-Schelp-Schuster conjecture for all sufficiently large orders using a list packing theorem for two graphs.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.41065": {
+    "keep": false
+  },
+  "arxiv:2612.40381": {
+    "keep": false
+  },
+  "arxiv:2612.37692": {
+    "keep": false
+  },
+  "arxiv:2612.37603": {
+    "keep": false
+  },
+  "arxiv:2612.39742": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We disprove the smooth Hamiltonian Seifert conjecture in dimension four via the construction of a smooth volume-preserving aperiodic plug.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.40399": {
+    "keep": false
+  },
+  "arxiv:2612.40083": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We prove that an exact reach-r representation for autoregressive neural samplers exists if and only if r >= R(pi), where R(pi) is the longest bond span.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.37585": {
+    "keep": false
+  },
+  "arxiv:2612.34110": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We prove that every computable abelian group has computable dimension 1 or omega, confirming a conjecture of Goncharov.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.38934": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that the off-diagonal Rado number for the shifted Schur equation is finite if and only if all color shifts are equal, and we resolve two conjectures of Vestal and Glackin.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.40379": {
+    "keep": false
+  },
+  "arxiv:2612.40947": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We show that the one-bit selection hypothesis yields a polynomial-time algorithm to find a full solution for TFNP problems when each input has O(log n) solutions.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.33234": {
+    "keep": false
+  },
+  "arxiv:2612.38580": {
+    "keep": false
+  },
+  "arxiv:2612.41381": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove the linear upper bound l(S) <= (3/sqrt(2))n - 2 for the length of a matrix algebra generator set, along with sharp bounds for small dimensions.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.41283": {
+    "keep": false
+  },
+  "arxiv:2612.40885": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We show that stitched quantum codes formed from AME states satisfy d <= 2R + 1 independently of circuit depth, where R is the gate range.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.40219": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We derive Maximum-Likelihood Value as a currency-independent financial anchor for international valuation by modeling changes in exchange value consistent with observed prices.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.38047": {
+    "keep": false
+  },
+  "arxiv:2612.40463": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that the syzygy bundle of E(m) on a smooth projective surface is slope (semi)stable for large m if and only if E is Gieseker (semi)stable.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.41070": {
+    "keep": false
+  },
+  "arxiv:2612.40594": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We prove analytically that massive particles on unstable circular orbits outside the photon sphere in Reissner-Nordström spacetime satisfy 0 < lambda^2 < lambda_{ph}^2.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.37253": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We show that the observation counts for estimating variance at maturity and integrated variance grow at the same exponential rate in Markovian approximations of Volterra square-root processes.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.37071": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We present a Lean-formalized proof of the internal language conjecture for elementary infinity-toposes and homotopy type theory with univalent universes.",
+    "kind": "formal proof",
+    "level": "expert"
+  },
+  "arxiv:2612.41089": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove an identity relating entropy to Fisher information for invariant measures of circle multiplication by two integers, yielding a heat-flow proof of the Rudolph-Johnson theorem.",
+    "kind": "new proof",
+    "level": "advanced"
+  },
+  "arxiv:2612.40315": {
+    "keep": false
+  },
+  "arxiv:2612.39927": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We completely characterize fermionic Gaussian unitaries in the Clifford hierarchy in terms of a normal form involving matchgate-Clifford operators and single-qubit rotations.",
+    "kind": "new theorem",
+    "level": "advanced"
+  },
+  "arxiv:2612.37581": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We propose a fast-calibrating joint pricing model for S&P 500 and VIX options using time-inhomogeneous additive mixtures of Lévy increments.",
+    "kind": "new method",
+    "level": "advanced"
+  },
+  "arxiv:2612.29783": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We introduce a neuro-symbolic cut generation framework that uses large language models to propose cutting planes and Lean 4 to formally verify their validity.",
+    "kind": "formal proof",
+    "level": "expert"
+  },
+  "arxiv:2612.40427": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove a nonzero Seiberg-Witten invariant bound for spin four-manifolds, strengthening the Hopkins-Lin-Shi-Xu bound and establishing the 11/8 conjecture for small signatures.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.41428": {
+    "keep": false
+  },
+  "arxiv:2612.39828": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We present an explicit counterexample showing that the Diósi-Penrose classical gravity model can generate entanglement between massive plates.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.36993": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We calibrate SANOS risk-neutral distributions via discrete local volatility generated through implicit Fokker-Planck steps, guaranteeing absence of static arbitrage by construction.",
+    "kind": "new method",
+    "level": "expert"
+  },
+  "arxiv:2612.28819": {
+    "keep": false
+  },
+  "arxiv:2612.40313": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove tail probability bounds for the norm of polynomials in random permutations, yielding a new proof of strong convergence for independent random permutations.",
+    "kind": "new proof",
+    "level": "expert"
+  },
+  "arxiv:2612.41246": {
+    "keep": false
+  },
+  "arxiv:2612.41452": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We perform a dimensional reduction of five-dimensional torsionless Chern-Simons gravity over the 3-sphere to obtain an effective two-dimensional dilaton gravity theory admitting BTZ black hole solutions.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.36065": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We cast online L2 queue-position estimation as a sequential imitation learning problem supervised by L3 ground-truth data subject to strict latency constraints.",
+    "kind": "new method",
+    "level": "expert"
+  },
+  "arxiv:2612.39523": {
+    "keep": false
   }
 }
