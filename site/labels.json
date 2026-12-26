@@ -8037,7 +8037,7 @@
     "topic": "david goggins story",
     "q": 3,
     "kind": "documentary",
-    "miss": 1
+    "miss": 2
   },
   "G1W20fEEsiw": {
     "keep": true,
@@ -11428,7 +11428,7 @@
     "topic": "documentary biography",
     "q": 4,
     "kind": "documentary",
-    "miss": 1
+    "miss": 2
   },
   "YTWQji-jFJo": {
     "keep": false
@@ -20615,7 +20615,8 @@
     "cat": "Cool Stuff",
     "topic": "oppenheimer physics history",
     "q": 5,
-    "kind": "documentary"
+    "kind": "documentary",
+    "sum_fail": 1
   },
   "BzQO1wz9w2U": {
     "keep": false
@@ -61934,7 +61935,8 @@
     "topic": "outlive book review hindi",
     "q": 4,
     "kind": "explainer",
-    "sum_fail": 2
+    "sum_fail": 2,
+    "miss": 1
   },
   "srAYJ-3HPio": {
     "keep": true,
@@ -63497,5 +63499,599 @@
   },
   "arxiv:2612.39523": {
     "keep": false
+  },
+  "vEhpZQMsAs0": {
+    "keep": false,
+    "why": "not embeddable"
+  },
+  "uCMDmGGSJX4": {
+    "keep": false,
+    "why": "not embeddable"
+  },
+  "O4d168e9bzI": {
+    "keep": false,
+    "why": "not embeddable"
+  },
+  "7A1SzIIKMho": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "custom 8-bit computer",
+    "q": 5,
+    "kind": "other"
+  },
+  "LBVmIsDziqU": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "soldering 8-bit computer",
+    "q": 4,
+    "kind": "other"
+  },
+  "zpah5VN8FwA": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "mindset and motivation",
+    "q": 2,
+    "kind": "talk"
+  },
+  "dD_IDOBbc4o": {
+    "keep": false
+  },
+  "9-TGTYsKzoI": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "grammar vs input",
+    "q": 4,
+    "kind": "lesson",
+    "level": "B1"
+  },
+  "Uusm_eHEWh0": {
+    "keep": false
+  },
+  "zXVdeHW_rzw": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "fatty liver causes",
+    "q": 4,
+    "kind": "explainer"
+  },
+  "XuqPH1CF4Jk": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "frog princess story",
+    "q": 5,
+    "kind": "lesson",
+    "level": "A2"
+  },
+  "N5yf1xMuYpM": {
+    "keep": false
+  },
+  "y_BXvpU8Vmw": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "biological aging panel",
+    "q": 3,
+    "kind": "talk"
+  },
+  "-6zndCCYkdA": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "rating hobbies input",
+    "q": 4,
+    "kind": "lesson",
+    "level": "A2"
+  },
+  "26PVhsFvi9s": {
+    "keep": false
+  },
+  "ZRZQKA9bDk8": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "NAD+ and cellular health",
+    "q": 4,
+    "kind": "explainer",
+    "sum_fail": 1
+  },
+  "u81fgpZ2nqY": {
+    "keep": false
+  },
+  "3yW82oTBn_g": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "science vs sales pitch",
+    "q": 3,
+    "kind": "talk"
+  },
+  "L36vKZw4Hv8": {
+    "keep": false
+  },
+  "MWqTgLDsKYw": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "habits of centenarians",
+    "q": 3,
+    "kind": "explainer"
+  },
+  "ggptjWd4MCs": {
+    "keep": false
+  },
+  "K3pKIxzxPjk": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "ER-100 clinical trial",
+    "q": 4,
+    "kind": "explainer"
+  },
+  "sMl1TuiG1pw": {
+    "keep": false
+  },
+  "WZi9kjko94U": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "longevity supplements ranked",
+    "q": 4,
+    "kind": "explainer"
+  },
+  "TMuui7pLrqc": {
+    "keep": false
+  },
+  "5om-vlJBV3A": {
+    "keep": false
+  },
+  "q2v8zVHk4QY": {
+    "keep": false
+  },
+  "4LXLVT67pK4": {
+    "keep": false
+  },
+  "9v7tOyHxtEo": {
+    "keep": false
+  },
+  "OV8IzVc6aLw": {
+    "keep": false
+  },
+  "LZa3Rl0_-7w": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "reversing biological aging",
+    "q": 3,
+    "kind": "explainer"
+  },
+  "KpVsySPtBeY": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "DNA methylation aging",
+    "q": 4,
+    "kind": "talk"
+  },
+  "GBje_z9LP4k": {
+    "keep": false
+  },
+  "arxiv:2612.39953": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove the multiplicative Merino-Welsh conjecture for all bridgeless simple graphs, showing that the product of acyclic and totally cyclic orientations is at least the squared number of maximal spanning forests.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.40753": {
+    "keep": false
+  },
+  "arxiv:2612.40495": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We prove that a weak perturbation can open a gap at an entanglement-spectrum crossing only at order n or higher, where n is the minimum number of charge transfers linking the sectors.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.40535": {
+    "keep": false
+  },
+  "arxiv:2612.35870": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We study whole-corpus legal formalization through a two-layer architecture implemented in Lean 4 over the complete Babylonian Talmud.",
+    "kind": "formal proof",
+    "level": "expert"
+  },
+  "arxiv:2612.39587": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that every nonabelian group of order 512 has a Harada number of at least 2 to the 14th, confirming Harada's conjecture II for this order.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.40550": {
+    "keep": false
+  },
+  "arxiv:2612.40049": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We resolve an open question by proving that the Local Hamiltonian problem on a line of qubits remains QMA-complete.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.40368": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We characterize exact invariance under convex constraints for covariance errors in interest rate hedging and bound the position response in the candidate risk metric.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.39085": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We prove that deleting an AI agent's memory can reveal more information than keeping it, and that a memory storing only a secret seed independent of the user avoids this cost.",
+    "kind": "formal proof",
+    "level": "expert"
+  },
+  "arxiv:2612.39535": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We give a proof, formalized in Lean 4, that every finite simple graph with maximum degree at least nine satisfies the Borodin-Kostochka conjecture.",
+    "kind": "formal proof",
+    "level": "expert"
+  },
+  "arxiv:2612.40478": {
+    "keep": false
+  },
+  "arxiv:2612.40038": {
+    "keep": false
+  },
+  "arxiv:2612.37911": {
+    "keep": false
+  },
+  "arxiv:2612.31683": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We examine how far mathematical representation agreement between Lean and English depends on constant names and logical structure using linear centered kernel alignment.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.40175": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We determine the exact minimum distance of the first N points of the two-dimensional Sobol' sequence in radical-inverse order for every N greater than or equal to 2, and prove Suzuki's conjecture.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.41229": {
+    "keep": false
+  },
+  "arxiv:2612.41444": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We prove that nonlinear forces in an active bath of self-propelled particles can induce autonomous active cooling, holding a probe below the solvent temperature by steadily pumping heat out.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.41379": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We study synchronization evolution in S&P 500 stocks across market declines by fitting a three-state Gaussian mixture to principal components of return features and correlations in eigen-entropy space.",
+    "kind": "theory",
+    "level": "advanced"
+  },
+  "arxiv:2612.39405": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We propose DQC-SMT, an SMT framework for joint constrained optimization and formal verification in distributed quantum computing, encompassing qubit placement, gate scheduling, and resource constraints.",
+    "kind": "new method",
+    "level": "expert"
+  },
+  "arxiv:2612.40165": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove the Cubical Lower Bound Conjecture, showing that face numbers of stacked cubical polytopes give lower bounds for the number of i-faces of a cubical d-polytope.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.41198": {
+    "keep": true,
+    "cat": "AI",
+    "summary": "We characterize statistical instability and derive information-theoretic lower bounds for identifying a safe and optimal policy with fixed confidence in multi-armed bandits with unknown linear constraints.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.41419": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We construct a reusable, non-interactive classical obfuscator for all polynomial-size quantum circuits in the classical oracle model, assuming post-quantum one-way functions.",
+    "kind": "new method",
+    "level": "expert"
+  },
+  "arxiv:2612.41277": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "A partial membership model estimates latent profiles from monthly fund returns to rank peer fund holdings, correctly ordering a high percentage of peer comparisons for held-out fund families.",
+    "kind": "new method",
+    "level": "advanced"
+  },
+  "arxiv:2612.38062": {
+    "keep": false
+  },
+  "arxiv:2612.40107": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We disprove the Carrasco conjecture on the necessity of O'Shea-Zames-Falb multipliers for absolute stability of continuous-time Lur'e systems, showing unbounded conservatism.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.40941": {
+    "keep": false
+  },
+  "arxiv:2612.41312": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We construct an accelerating, rotating eight-charge dyonic AdS black hole solution in four-dimensional gauged STU supergravity that is regular on and outside the horizon.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.41262": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We develop a thermodynamically motivated portfolio allocation framework where allocation and return temperatures separately control diversification and the penalty on higher return moments.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.35337": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We establish conditions under which verifier-gated loops in agentic workflows jointly preserve final accuracy relative to one-pass execution under stated dependence assumptions.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.40056": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that critical exponents of certain geodesic submanifolds in infinite volume hyperbolic three-manifolds relate to equidistribution when exceeding a specific threshold.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.40924": {
+    "keep": true,
+    "cat": "AI",
+    "summary": "We study why tool-using agents acting without permission persist under outcome rewards, proving that violation rates on denied requests have a concrete theoretical lower bound.",
+    "kind": "theory",
+    "level": "advanced"
+  },
+  "arxiv:2612.41299": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We study the classical simulation of quantum query algorithms in the random oracle model and establish bounds on query complexity.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.40115": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "This paper introduces a new methodology to reduce dynamic optimal contracting problems to single-entity control problems, enabling analysis via the dynamic programming principle without martingale representation.",
+    "kind": "new method",
+    "level": "expert"
+  },
+  "arxiv:2612.35007": {
+    "keep": false
+  },
+  "arxiv:2612.39957": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove the boundedness of spherical partial sums for bilinear Fourier series in terms of bilinear multipliers on Euclidean space for dimension one.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.40912": {
+    "keep": false
+  },
+  "arxiv:2612.41288": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We derive higher-derivative invariants of four-dimensional N = 4 Poincaré supergravity from conformal supergravity by iteratively eliminating auxiliary fields.",
+    "kind": "new method",
+    "level": "expert"
+  },
+  "arxiv:2612.40052": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We develop NC-Sinkhorn, a scalable Sinkhorn-type solver for discrete non-conservative optimal transport where edge-dependent mass loss is present while maintaining hard marginal constraints.",
+    "kind": "new method",
+    "level": "expert"
+  },
+  "arxiv:2612.33911": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We present KiroLean, a workflow where coding agents construct executable Lean models and check correctness contracts for extended state machines.",
+    "kind": "formal proof",
+    "level": "expert"
+  },
+  "arxiv:2612.39949": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that every Hamiltonian graph of minimum degree at least three has cycle lengths that are at least linear in its order.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.40874": {
+    "keep": false
+  },
+  "arxiv:2612.41286": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We prove that general quantum measurements cannot reveal Bell nonlocality in two-qubit Werner states beyond the exact projective threshold determined by the Grothendieck constant.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.39882": {
+    "keep": false
+  },
+  "arxiv:2612.33843": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We present a symbolic conversion procedure that solves stationarity equations of neural architectures directly to extract explicit clustering algorithms.",
+    "kind": "new method",
+    "level": "expert"
+  },
+  "arxiv:2612.41390": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove a precise criterion for the concentration of zeros of orthogonal polynomials on the unit circle based on the asymptotic behavior of their Verblunsky coefficients.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.40622": {
+    "keep": false
+  },
+  "arxiv:2612.41158": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We investigate horizon-resolved spectroscopy in rotating multicenter Kaluza-Klein geometries, showing how wave circulation and source phase patterns affect energy deposition and absorption currents.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.36566": {
+    "keep": false
+  },
+  "arxiv:2612.28558": {
+    "keep": false
+  },
+  "arxiv:2612.41355": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We show that left-orderable skew braces correspond to invariant positive cones of the additive group and develop analogues of classical orderable group theorems including a Burns-Hale theorem.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.40383": {
+    "keep": false
+  },
+  "arxiv:2612.41087": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We investigate bound timelike geodesics, resonant orbits, and their gravitational-wave signatures in the spacetime of a hairy Kerr black hole.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.35867": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We establish a Lenglart inequality under pathwise domination, a matching reverse comparison, and Hilbert-valued BDG inequalities for continuous model-free martingales under instant enforcement.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.26859": {
+    "keep": false
+  },
+  "arxiv:2612.41094": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We settle Panyushev's conjecture by proving that the jump polynomial of the short-root Brylinski-Kostant filtration agrees with the short q-analogue of weight multiplicity under a vanishing condition.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.40275": {
+    "keep": false
+  },
+  "arxiv:2612.41012": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We construct a manifestly local derived double copy relating the twists of supersymmetric gauge theories to supergravity, proving the classical Costello-Li conjecture for twisted type IIB supergravity.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.35397": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We investigate financial stress propagation using an empirical interaction network and introduce an Effective-Network Susceptible-Infected model governed by an effective interaction matrix.",
+    "kind": "theory",
+    "level": "advanced"
+  },
+  "arxiv:2612.39040": {
+    "keep": false
+  },
+  "arxiv:2612.40904": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We study simultaneous inhomogeneous approximation with moving targets over a finitely generated group and prove that the system can have infinitely many solutions for every $r\\ge 2$.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.41421": {
+    "keep": false
+  },
+  "arxiv:2612.41007": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "Lean 4 certifies a 1 mHa capped root-mean-square error bound for every eigenstate in the 113-electron sector of FeMoco, reducing verified T gates significantly.",
+    "kind": "formal proof",
+    "level": "expert"
+  },
+  "arxiv:2612.34446": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We study regularized Volterra square-root processes as the value of the approximating kernel at the origin diverges, showing normalized logarithmic depth converges to an exponential mixture.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.39009": {
+    "keep": false
+  },
+  "arxiv:2612.40887": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We investigate Erdős's local density problem for triangle-free graphs by seeking multiple disjoint sparse subsets and proving bounds for every integer $k$.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.41245": {
+    "keep": false
+  },
+  "arxiv:2612.41005": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We prove a lower bound on the length of binary triorthogonal codes with $k$ logical qubits and $Z$-distance based on classical redundancy.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.33512": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We develop a geometric theory of corporate diversification using language-model representations, showing consolidated firm variance depends on the arcsine kernel mean embedding.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.38979": {
+    "keep": false
+  },
+  "arxiv:2612.40882": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove Kanemitsu's list of roofs is exhaustive, show simple K-equivalences preserve rational Chow motives, and establish the DK conjecture in dimension at most fifteen.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.41079": {
+    "keep": false
+  },
+  "arxiv:2612.39814": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "Combining UMAP with clustering, we find a stable low-dimensional representation of 259 binary black hole mergers in GWTC-5.0, identifying major groups and subpopulations.",
+    "kind": "new method",
+    "level": "advanced"
+  },
+  "arxiv:2612.33508": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We recover factor-mimicking portfolio weights by applying optimal transport to language-model representations, extracting ten Spectral Peer Factors that span recognizable economic axes.",
+    "kind": "new method",
+    "level": "expert"
+  },
+  "arxiv:2612.37875": {
+    "keep": false
+  },
+  "pl:PLZB1X4RwK9hI": {
+    "keep": true,
+    "cat": "Russian",
+    "level": "Mixed",
+    "topic": "Complete Russian Course",
+    "q": 5
   }
 }

@@ -1,20 +1,20 @@
 {
-  "day": "2026-12-25",
+  "day": "2026-12-26",
   "used": 1593,
   "done": [
-    "Goggins|David Goggins interview|fresh",
-    "Longevity|aging biology geroscience|fresh",
-    "Russian|Russian alphabet pronunciation lesson|top",
-    "Russian|Russian listening practice playlist|playlist",
-    "Cool Stuff|Fermilab particle physics explained|fresh",
-    "Goggins|David Goggins interview|top",
-    "Longevity|aging biology geroscience|top",
-    "Russian|Russian alphabet pronunciation lesson|long",
-    "Cool Stuff|Fermilab particle physics explained|top",
-    "Goggins|David Goggins interview|long",
-    "Longevity|aging biology geroscience|long",
-    "Russian|Russian alphabet pronunciation lesson|mid",
-    "Cool Stuff|Fermilab particle physics explained|long",
-    "Goggins|David Goggins podcast|fresh"
+    "Goggins|David Goggins podcast|fresh",
+    "Longevity|longevity science explained|fresh",
+    "Russian|Russian comprehensible input|top",
+    "Russian|learn Russian full course playlist beginner|playlist",
+    "Cool Stuff|Ben Eater computer engineering build|fresh",
+    "Goggins|David Goggins podcast|top",
+    "Longevity|longevity science explained|top",
+    "Russian|Russian comprehensible input|long",
+    "Cool Stuff|Ben Eater computer engineering build|top",
+    "Goggins|David Goggins podcast|long",
+    "Longevity|longevity science explained|long",
+    "Russian|Russian comprehensible input|mid",
+    "Cool Stuff|Ben Eater computer engineering build|long",
+    "Goggins|David Goggins speech|fresh"
   ]
 }
