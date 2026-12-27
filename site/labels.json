@@ -44643,7 +44643,8 @@
     "cat": "Cool Stuff",
     "topic": "explosive baseball bat physics",
     "q": 5,
-    "kind": "other"
+    "kind": "other",
+    "sum_fail": 1
   },
   "MUaTOoVmg1Q": {
     "keep": true,
@@ -53467,7 +53468,8 @@
     "cat": "Goggins",
     "topic": "mindset opening",
     "q": 3,
-    "kind": "talk"
+    "kind": "talk",
+    "miss": 1
   },
   "4-HccraDG0U": {
     "keep": true,
@@ -61936,7 +61938,7 @@
     "q": 4,
     "kind": "explainer",
     "sum_fail": 2,
-    "miss": 1
+    "miss": 2
   },
   "srAYJ-3HPio": {
     "keep": true,
@@ -62903,7 +62905,8 @@
     "cat": "Cool Stuff",
     "topic": "physics of mass",
     "q": 5,
-    "kind": "explainer"
+    "kind": "explainer",
+    "sum_fail": 1
   },
   "VvzG_5ffNf8": {
     "keep": false
@@ -64093,5 +64096,585 @@
     "level": "Mixed",
     "topic": "Complete Russian Course",
     "q": 5
+  },
+  "d6YWxoVpn94": {
+    "keep": false,
+    "why": "not embeddable"
+  },
+  "HZVh9HUsZAI": {
+    "keep": false,
+    "why": "not embeddable"
+  },
+  "D5A9BPjq5dk": {
+    "keep": false,
+    "why": "not embeddable"
+  },
+  "iZb2iA6Puvs": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "wind-powered water pumping",
+    "q": 4,
+    "kind": "documentary"
+  },
+  "V1n6tPnNz6A": {
+    "keep": false
+  },
+  "z0bfZQFKc7U": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "ultra-endurance motivation",
+    "q": 3,
+    "kind": "workout"
+  },
+  "qdIlibt5py4": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "healthspan vs lifespan",
+    "q": 4,
+    "kind": "interview"
+  },
+  "AjMScryliRU": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "short stories A1",
+    "q": 4,
+    "kind": "lesson",
+    "level": "A1"
+  },
+  "GFUMyfS-cjA": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "railway crosswind safety",
+    "q": 4,
+    "kind": "other"
+  },
+  "CEKUN6U-91E": {
+    "keep": false
+  },
+  "SFHCvwxozjA": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "discipline and training",
+    "q": 3,
+    "kind": "workout"
+  },
+  "qfDq1YpQKd4": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "factors of longevity",
+    "q": 3,
+    "kind": "explainer"
+  },
+  "VmLy5HzglE4": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "beginner listening practice",
+    "q": 4,
+    "kind": "lesson",
+    "level": "A1"
+  },
+  "SBmWAVQRZaM": {
+    "keep": false
+  },
+  "2NmEVZbhues": {
+    "keep": false
+  },
+  "3ppKrgGfmCI": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "mental toughness",
+    "q": 3,
+    "kind": "talk"
+  },
+  "Z3_uitA6vWE": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "training for old age",
+    "q": 4,
+    "kind": "explainer"
+  },
+  "qjlfi_yAEj0": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "family apartment shadowing",
+    "q": 4,
+    "kind": "lesson",
+    "level": "A1"
+  },
+  "5ri40qJ4zoE": {
+    "keep": false
+  },
+  "xw0RbvSw5yQ": {
+    "keep": false
+  },
+  "sY5AXJMRGUI": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "the 40 percent rule",
+    "q": 3,
+    "kind": "talk"
+  },
+  "gKlVBmm8hz4": {
+    "keep": false
+  },
+  "bAGr7OqtF24": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "greetings and basic phrases",
+    "q": 4,
+    "kind": "lesson",
+    "level": "A1"
+  },
+  "y3n6eJMGbMc": {
+    "keep": false
+  },
+  "FKlf8WxCRAo": {
+    "keep": false
+  },
+  "meVzway3VcM": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "raw psychological honesty",
+    "q": 4,
+    "kind": "talk"
+  },
+  "NsGy6J2Doco": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "blood pressure habits",
+    "q": 3,
+    "kind": "explainer"
+  },
+  "-4OIAULqp64": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "sentence structure questions",
+    "q": 4,
+    "kind": "lesson",
+    "level": "A2"
+  },
+  "s014-JRroBM": {
+    "keep": false
+  },
+  "YPx0igh6UJ8": {
+    "keep": false
+  },
+  "zwFZjTu0x6E": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "prevention and longevity habits",
+    "q": 3,
+    "kind": "interview"
+  },
+  "PEidRnRXA90": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "daily conversations practice",
+    "q": 4,
+    "kind": "lesson",
+    "level": "Mixed"
+  },
+  "ZFYr14yOzgE": {
+    "keep": false
+  },
+  "PMwn7hRhEsE": {
+    "keep": false
+  },
+  "GkF32RfMyLo": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "wellness and health span",
+    "q": 3,
+    "kind": "interview"
+  },
+  "G0sDjWvlBhw": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "short stories A1",
+    "q": 4,
+    "kind": "lesson",
+    "level": "A1"
+  },
+  "C8CGdpkBJVU": {
+    "keep": false
+  },
+  "5YZ5S3JG2-g": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "science of longevity",
+    "q": 3,
+    "kind": "interview"
+  },
+  "Ro9RR2CZEtQ": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "counting in russian",
+    "q": 4,
+    "kind": "lesson",
+    "level": "A1"
+  },
+  "arxiv:2612.39569": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that for sufficiently large m, every 3-uniform hypergraph with m edges has a bipartition where each part contains at most m/8 - (c - o(1))m^{1/3} edges, which is asymptotically best possible.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.40814": {
+    "keep": false
+  },
+  "arxiv:2612.41267": {
+    "keep": false
+  },
+  "arxiv:2612.37101": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We study how proportional transaction costs shape dynamic portfolio choice, intermediate consumption, and investor welfare over a finite horizon under constant relative risk aversion.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.32531": {
+    "keep": false
+  },
+  "arxiv:2612.39280": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We settle the minimum field size for Maximally Recoverable grid codes to be n^{1+o(1)} for every fixed m >= 4 over growing prime fields, proving an unbounded polynomial separation from every fixed characteristic.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.40649": {
+    "keep": false
+  },
+  "arxiv:2612.41201": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We propose that asymptotic expansion regions of Feynman integrals correspond to groups of critical points of the Lee-Pomeransky integrand with the same scaling.",
+    "kind": "new method",
+    "level": "expert"
+  },
+  "arxiv:2612.36754": {
+    "keep": false
+  },
+  "arxiv:2612.32246": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We show that Kozen's axiomatisation of the modal mu-calculus is complete for the hybrid mu-calculus when augmented with five basic axioms and the necessitation rule.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.38939": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that for any half-integral weight modular form with even real character and integral Fourier coefficients, almost all coefficients are divisible by 2^l for every positive integer l.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.40643": {
+    "keep": false
+  },
+  "arxiv:2612.41180": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We develop a global representation of the axisymmetric Euler vortex equilibrium problem using the five-dimensional Newtonian potential and a Gegenbauer spectral expansion.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.39317": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We introduce DeepCreditBench, a corporate credit risk assessment benchmark featuring 84,305 instances across 30 economies, organized through a TriCredit framework.",
+    "kind": "benchmark",
+    "level": "expert"
+  },
+  "arxiv:2612.30458": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We answer Yates's Problem negatively by constructing a hyperimmune-free minimal Turing degree with the cupping property that has no strong minimal cover.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.40249": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove a conjecture of Chen and Viehmann showing that the Bruhat-Tits stratification coincides with the J-stratification of basic affine Deligne-Lusztig varieties of Coxeter type at arbitrary parahoric level.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.40254": {
+    "keep": false
+  },
+  "arxiv:2612.40739": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We show that ideal collective Dicke decay generates pairwise entanglement from every coherent product preparation for every finite particle number and excitation probability.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.31824": {
+    "keep": false
+  },
+  "arxiv:2612.36722": {
+    "keep": false
+  },
+  "arxiv:2612.39820": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that a monodromic fold-fold singularity of planar analytic Filippov vector fields is a center if and only if nonconstant analytic first integrals of the two component fields agree on the switching line.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.41241": {
+    "keep": false
+  },
+  "arxiv:2612.40716": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We prove that the maximum of the I3322 Bell inequality up to local dimension four is 1/4, extending previous results for dimension two.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.34649": {
+    "keep": false
+  },
+  "arxiv:2612.33618": {
+    "keep": false
+  },
+  "arxiv:2612.39726": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that the normalized Dedekind sum converges in distribution to the standard Cauchy law when a is chosen uniformly from reduced residue classes modulo Q, refining Vardi's limit theorem.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.41200": {
+    "keep": false
+  },
+  "arxiv:2612.40664": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We study the scalar-induced gravitational-wave background produced when a primordial black hole population with a multimodal mass function and broad spin distribution dominates energy density and reheats the universe.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.28838": {
+    "keep": false
+  },
+  "arxiv:2612.33417": {
+    "keep": false
+  },
+  "arxiv:2612.39627": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We establish a complete global analogue of the Phong-Stein theorem for arbitrary polynomial phases by resolving the singularities of the Hessian at infinity.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.41104": {
+    "keep": false
+  },
+  "arxiv:2612.40653": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We compute the optimum success probability for unambiguous discrimination of quantum sequences of length k and prove a related sequence property.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.33003": {
+    "keep": false
+  },
+  "arxiv:2612.39613": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We show that every smooth Riemannian metric on a closed connected surface can be made periodic by an arbitrarily small smooth change of the metric.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.41060": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "Using Gittins-index theory, we show it is always optimal to sample a population currently most likely to be good in sequential search problems.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.40418": {
+    "keep": false
+  },
+  "arxiv:2612.32601": {
+    "keep": false
+  },
+  "arxiv:2612.39202": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We construct a Fourier interpolation formula whose deficit along a sequence of squares is asymptotic to a sharp logarithmic term.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.41046": {
+    "keep": false
+  },
+  "arxiv:2612.41417": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We derive a rigorous lower bound of the quantum Fisher information relating it directly to the dispersion of Goldstone modes in ground states.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.32062": {
+    "keep": false
+  },
+  "arxiv:2612.39201": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove exact asymptotic non-absorption probabilities for the convex hulls of symmetric random walks in dimensions d greater than or equal to 2.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.41014": {
+    "keep": false
+  },
+  "arxiv:2612.41389": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We derive an analytic representation of the full bispectrum induced by fermion triangle loops with nonzero chemical potential without numerical integration.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.39030": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove the Ambro-Kawamata effective non-vanishing conjecture for quasi-smooth weighted complete intersections of arbitrary codimension with an effective boundary.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.41357": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "By applying crossing symmetry, unitarity, and the Regge bound to large $N$ vector meson scattering, we derive bounds on the cubic couplings of the rho meson.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.30549": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "Replacing projections with original component proofs and submitting them to Lean's kernel shows that premise packaging choices significantly impact retrieval scores.",
+    "kind": "formal proof",
+    "level": "advanced"
+  },
+  "arxiv:2612.39774": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that the Lagrange and Markov spectra have nonempty interior below Hall's ray and provide a computer-assisted proof of Freiman's result.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.41430": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We construct a 3-connected graph on 111 vertices where Tuza's saturation conjecture does not converge, thereby disproving the conjecture.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.41340": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We present simple and universal representations for supersymmetric observables in planar N=2 superconformal quiver theories at finite coupling using a block Bessel kernel.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.41395": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that irreducible modules over cyclotomic KLR algebras of type $A^{(1)}_{e-1}$ have no self-extensions under specific weight and characteristic conditions.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.41235": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We study the Floquet multiplier curve of a third-order operator arising in the good Boussinesq equation, localizing discriminant zeros and eigenvalues, and proving they are real under Sobolev regularity.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.35246": {
+    "keep": false
+  },
+  "arxiv:2612.41378": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove Treil and Wick's conjecture on the sharp constants in the Green potential embedding on the disk, establishing constants of e for analytic functions and 4 for real harmonic functions.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.40569": {
+    "keep": false
+  },
+  "arxiv:2612.41205": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We show that in networks with real hopping, local electron-addition spectra can be blind to spatial bath correlations unless quantum interference conditions are broken.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.35042": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We prove that algorithmic normalisation in dependent type theory can be derived from reduction-free normalisation combined with the injectivity and disjointness of type formers.",
+    "kind": "new proof",
+    "level": "expert"
+  },
+  "arxiv:2612.41354": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We establish a matrix-valued criterion based on Rankin--Selberg theory for the quasi-Riemann hypothesis of automorphic L-functions of degree at least two.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.40532": {
+    "keep": false
+  },
+  "arxiv:2612.41202": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We develop an ancilla-assisted framework using linear optics for dephasing-free frequency-encoded quantum information measurements without fast modulation or time-resolved detection.",
+    "kind": "new method",
+    "level": "expert"
+  },
+  "arxiv:2612.41388": {
+    "keep": false
+  },
+  "arxiv:2612.41346": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that the Reeb flow on a smooth compact and strictly convex energy level in four-dimensional space is right-handed, answering a conjecture of Étienne Ghys.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.40487": {
+    "keep": false
+  },
+  "arxiv:2612.41190": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We propose a gauge theory description of a spatially flat Friedmann-Lemaître-Robertson-Walker universe at any finite order in cosmological perturbation theory.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.39160": {
+    "keep": false
+  },
+  "arxiv:2612.41322": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove a divisibility theorem for Lucas sequences that yields a complete characterization of additive subsemigroups of nonnegative integers having matricial dimension two.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "pl:PLj7lBXe7Ai6hh1gtPn7oqI4LWmsY5nMdv": {
+    "keep": true,
+    "cat": "Russian",
+    "level": "A1",
+    "topic": "beginner Russian course",
+    "q": 4
   }
 }
