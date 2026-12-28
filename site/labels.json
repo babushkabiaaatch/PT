@@ -53469,7 +53469,7 @@
     "topic": "mindset opening",
     "q": 3,
     "kind": "talk",
-    "miss": 1
+    "miss": 2
   },
   "4-HccraDG0U": {
     "keep": true,
@@ -64676,5 +64676,565 @@
     "level": "A1",
     "topic": "beginner Russian course",
     "q": 4
+  },
+  "pj9tANKcAC4": {
+    "keep": false,
+    "why": "not embeddable"
+  },
+  "M-zx1vEJOvo": {
+    "keep": false,
+    "why": "not embeddable"
+  },
+  "dOwp3viX4z0": {
+    "keep": false,
+    "why": "not embeddable"
+  },
+  "LAfdl9BgYgU": {
+    "keep": false,
+    "why": "not embeddable"
+  },
+  "YF7fnnsjcUE": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "kodak film manufacturing",
+    "q": 5,
+    "kind": "other"
+  },
+  "oGTGl0kMMnc": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "arctic submarine mechanics",
+    "q": 5,
+    "kind": "documentary"
+  },
+  "bdZ_wIn2oP4": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "david goggins biography",
+    "q": 3,
+    "kind": "explainer"
+  },
+  "B4dLttZy77I": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "biology of fascia",
+    "q": 4,
+    "kind": "lecture",
+    "sum_fail": 1
+  },
+  "PeoFkhL3y5s": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "russian grammar basics",
+    "q": 4,
+    "kind": "lesson",
+    "level": "A1"
+  },
+  "_CpUQ2wa8XE": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "nuclear reactor safety",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "8oc-leXR8Ho": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "radiation comparison x-ray",
+    "q": 4,
+    "kind": "explainer"
+  },
+  "URPWL94-FO0": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "david goggins reflection",
+    "q": 2,
+    "kind": "other"
+  },
+  "NOook47DNFU": {
+    "keep": false
+  },
+  "GEkUWZeWuvc": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "russian word order",
+    "q": 4,
+    "kind": "lesson",
+    "level": "A2"
+  },
+  "LvDXjmbBYc8": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "high-speed physics test",
+    "q": 5,
+    "kind": "other"
+  },
+  "hFZFjoX2cGg": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "mechanical engineering maze",
+    "q": 5,
+    "kind": "other"
+  },
+  "sXNA1aLPgOA": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "david goggins childhood",
+    "q": 3,
+    "kind": "explainer"
+  },
+  "NM1GvZr1olQ": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "skin aging nutrition",
+    "q": 3,
+    "kind": "explainer"
+  },
+  "wWvM6qt2r8g": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "genitive case feminine",
+    "q": 4,
+    "kind": "lesson",
+    "level": "A2"
+  },
+  "dhfiK4q2_Q0": {
+    "keep": false
+  },
+  "M2GMZ5CG5h0": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "david goggins early life",
+    "q": 3,
+    "kind": "explainer"
+  },
+  "tpcPZ0Cc-dM": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "cellular reprogramming trials",
+    "q": 4,
+    "kind": "explainer"
+  },
+  "jtESGr4hm_Y": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "declining numerals",
+    "q": 4,
+    "kind": "lesson",
+    "level": "B1"
+  },
+  "KeCItMWagCE": {
+    "keep": false
+  },
+  "yYgoeTmqAAQ": {
+    "keep": false
+  },
+  "-AQxUcuXADQ": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "russian parts of speech",
+    "q": 4,
+    "kind": "lesson",
+    "level": "A1"
+  },
+  "Ja5fvUXBr8o": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "david goggins motivation",
+    "q": 3,
+    "kind": "workout"
+  },
+  "YxdIhe88g9Y": {
+    "keep": false
+  },
+  "NcwgZERbSmE": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "intermittent fasting longevity",
+    "q": 3,
+    "kind": "explainer"
+  },
+  "9t7DswRw-1o": {
+    "keep": false
+  },
+  "OkNCD63Z0ck": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "hallmarks of aging",
+    "q": 4,
+    "kind": "explainer"
+  },
+  "8JK4u1UxvtQ": {
+    "keep": false
+  },
+  "dLjnlFdDatU": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "fruits healthy aging",
+    "q": 3,
+    "kind": "explainer"
+  },
+  "CLazxmPYcFI": {
+    "keep": false
+  },
+  "PFQXIK9lAqQ": {
+    "keep": false
+  },
+  "216MIJCTifQ": {
+    "keep": false
+  },
+  "arxiv:2612.40711": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove the 1967 Beineke-Harary conjecture on mixed connectivity in the stronger form proposed by Enomoto and Kaneko regarding disjoint paths.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.32627": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We study optimal couplings for the Gromov-Wasserstein problem, proving that every optimal coupling is induced by a Monge map under certain conditions.",
+    "kind": "theory",
+    "level": "advanced"
+  },
+  "arxiv:2612.40714": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We present and compare two Lean formalisations of Hochster's theorem, one produced by an autoformalisation pipeline and one carried out manually.",
+    "kind": "formal proof",
+    "level": "advanced"
+  },
+  "arxiv:2612.40695": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We give explicit formulas for the extensions between finite-dimensional irreducible modules over the quantum affine algebra U_q(sl_2) at generic q.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.32135": {
+    "keep": false
+  },
+  "arxiv:2612.40441": {
+    "keep": false
+  },
+  "arxiv:2612.40544": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove lower bounds for minimum forcing numbers of general rectangle grids using height functions associated with perfect matchings.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.31948": {
+    "keep": false
+  },
+  "arxiv:2612.40394": {
+    "keep": false
+  },
+  "arxiv:2612.41302": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We study the expected operator norm of random matrices with i.i.d. centered entries, determining exact leading constants for Gaussian entries.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.40227": {
+    "keep": false
+  },
+  "arxiv:2612.41282": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove a Caro-Wei type bound for k-independence, settling a conjecture of Bojilov, Caro, Hansberg and Nenov.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.35751": {
+    "keep": false
+  },
+  "arxiv:2612.41236": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that phantom and quasiphantom categories arising on surfaces of general type determine the surface up to isomorphism.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.35716": {
+    "keep": false
+  },
+  "arxiv:2612.32411": {
+    "keep": false
+  },
+  "arxiv:2612.40843": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that every Hamiltonian graph of order n and minimum degree at least three contains cycles of at least cn distinct lengths.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.30614": {
+    "keep": false
+  },
+  "arxiv:2612.40840": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We obtain small deviation probabilities and prove two functional limit theorems for reduced critical Galton-Watson processes with possibly infinite variance.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.30114": {
+    "keep": false
+  },
+  "arxiv:2612.40745": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove Diwan's conjecture that for every positive integer k, every sufficiently large planar cubic bridgeless graph has a 2-factor with at least k cycles.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.29823": {
+    "keep": false
+  },
+  "arxiv:2612.40703": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove an asymptotic formula for the number of antichains in [t]^n with the coordinatewise order when t is large.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.29325": {
+    "keep": false
+  },
+  "arxiv:2612.40680": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We study bounds and realization problems for the secondary relative self-closeness number of a map in fibrations and cofibrations, proving a sharp upper bound and a rigidity theorem.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.28848": {
+    "keep": false
+  },
+  "arxiv:2612.40591": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We show that the number of simple perfect squared rectangles of order n is bounded by a constant times rho^n for some rho < 4, disproving a conjecture of Tutte.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.40494": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We establish a Levi-domination principle for induced unitary representations, proving a conjecture of Benoist-Kobayashi.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.40370": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that every bridgeless planar cubic graph has a 2-factor containing a cycle of length at most eight, confirming Diwan's conjecture.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.40234": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove an asymptotic version of the Dupuis-Wagon conjecture, showing that almost all vertex-transitive graphs are Hamilton-connected.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.39878": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove equivariant localization theorems for oriented cohomology theories with respect to general group actions and establish criteria for the invertibility of Euler classes.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.39869": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We construct counterexamples to Mukai's conjecture on syzygies of algebraic varieties in every dimension at least two by finding smooth projective varieties where specific divisors are not normally generated.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.39750": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We give a simple construction of $n$ points and $n$ lines in the plane with $\\Theta(n^{4/3})$ incidences that provides tight examples for the Szemerédi--Trotter theorem.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.39746": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We study Hadwiger's conjecture and bounds on the defect in the list coloring version for minor-free graphs.",
+    "kind": "new theorem",
+    "level": "advanced"
+  },
+  "arxiv:2612.39733": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove the sharp Erdős-Turán inequality for the equidistribution of polynomial zeros in terms of its average size on the unit circle using harmonic analysis tools.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.39728": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We derive boundary Green functions for chordal SLE with force points on the opposite side for various parameter regimes of $\\kappa$.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.39719": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove a conjecture of Kalita and Saikia on congruences modulo powers of two for the parity bias of missing integers in ordered tuples of overpartitions.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.39706": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove the Hofbauer-Sigmund conjecture for three-species Lotka-Volterra systems, showing a positive equilibrium is globally asymptotically stable whenever the interaction matrix is $D$-stable.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.39692": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that a commutative association scheme admits a planar dual if and only if it satisfies the normalized dual of every equational scaffold implication valid in all commutative schemes.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.39654": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove joint local central limit theorems for integers and primes satisfying $r$ simultaneous digit sum restrictions in pairwise coprime bases uniformly.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.39626": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove the additive heat flow conjecture of Hall and Ho for polynomials whose empirical root measures converge weakly to a compactly supported probability measure.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.39620": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove the conjecture of Anagnostopoulou-Merkouri and Burness on intersections of conjugates of five solvable subgroups in finite groups with trivial solvable radical.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.39501": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We construct triangle-free uniquely hamiltonian graphs with vertex connectivity and minimum degree both equal to $k$, disproving Fleischner's conjecture.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.39484": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We provide a counterexample to a local strengthening of Abd Aldaim's conjecture regarding higher-arity versions of stability properties by finding an SOP(2) structure with an NIP$_2$ FOP$_2$ formula.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.39454": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We construct a connected graph on 342 vertices with exactly six longest paths where every five share a vertex but no vertex lies on all six, disproving a conjecture.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.39374": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "This paper establishes an injectivity theorem for log canonical pairs with multiplier ideal sheaves on holomorphically convex Kähler manifolds, answering and resolving a question posed by Cao and Păun.",
+    "kind": "new theorem",
+    "level": "advanced"
+  },
+  "arxiv:2612.39264": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "This paper proves the Lovász-Simonovits conjecture, characterizing all extremal graphs and determining the minimum number of r-cliques in an n-vertex graph with e edges.",
+    "kind": "new proof",
+    "level": "expert"
+  },
+  "arxiv:2612.39199": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "This paper constructs an order-four cyclic K3 surface from the complexified geometry of tetrahedral volume and proves a cyclic-cover Torelli theorem.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.39157": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "This paper proves a quantitative functional central limit theorem for the empirical measure of a three-dimensional repulsive Coulomb system with velocity diffusion.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.39149": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "This paper proves the Baum-Bott rationality conjecture for codimension-one holomorphic foliations on complex manifolds of arbitrary dimension.",
+    "kind": "new proof",
+    "level": "expert"
+  },
+  "arxiv:2612.39125": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "This paper proves that for every abelian surface over a finitely generated field of characteristic zero, there exists a finite extension over which every generalized Kummer variety has the Hilbert property.",
+    "kind": "new theorem",
+    "level": "advanced"
+  },
+  "arxiv:2612.39061": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "This paper proves a sharp dimension bound for affine partitions of finite vector spaces, establishing the q-ary generalization of a binary conjecture by Filmus et al.",
+    "kind": "new theorem",
+    "level": "advanced"
+  },
+  "arxiv:2612.38950": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "This paper provides a new proof of Nekrasov's magnificent four conjecture using a degeneration formula and a quantum difference equation.",
+    "kind": "new proof",
+    "level": "expert"
+  },
+  "arxiv:2612.38884": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "This paper proves a conjecture by Funk et al. classifying 2-factor Hamiltonian cubic bipartite graphs.",
+    "kind": "new proof",
+    "level": "advanced"
+  },
+  "arxiv:2612.41345": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "This paper describes an action of the Brauer algebra of type C on tensor powers commuting with a diagonal group action, establishing a Schur-Weyl duality.",
+    "kind": "new theorem",
+    "level": "advanced"
+  },
+  "arxiv:2612.41178": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "This paper proves an abstract large deviation principle and uniform large deviation principle for SPDEs in maximal regularity spaces under structural and maximal regularity assumptions.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.41177": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "This paper shows that non-rectifiable lines in the affine plane over a positive characteristic field are birationally equivalent if and only if they are equivalent, and constructs moduli spaces of Asanuma varieties.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.41135": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "This paper shows that every abelian group is elementarily equivalent to a non-principal ultraproduct of minimax abelian groups, making minimax groups the least class closed under isomorphism and subgroups with this property.",
+    "kind": "new theorem",
+    "level": "advanced"
   }
 }
