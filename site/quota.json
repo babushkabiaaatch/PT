@@ -1,20 +1,20 @@
 {
-  "day": "2026-12-28",
+  "day": "2026-12-29",
   "used": 1594,
   "done": [
-    "Goggins|David Goggins workout|fresh",
-    "Longevity|David Sinclair aging|fresh",
-    "Russian|Russian grammar explained|top",
-    "Russian|Russian grammar lessons playlist|playlist",
-    "Cool Stuff|SmarterEveryDay engineering science experiment|fresh",
-    "Goggins|David Goggins workout|top",
-    "Longevity|David Sinclair aging|top",
-    "Russian|Russian grammar explained|long",
-    "Cool Stuff|SmarterEveryDay engineering science experiment|top",
-    "Goggins|David Goggins workout|long",
-    "Longevity|David Sinclair aging|long",
-    "Russian|Russian grammar explained|mid",
-    "Cool Stuff|SmarterEveryDay engineering science experiment|long",
-    "Goggins|David Goggins documentary|fresh"
+    "Goggins|David Goggins documentary|fresh",
+    "Longevity|zone 2 cardio VO2 max longevity|fresh",
+    "Russian|Russian listening practice A2 B1|top",
+    "Russian|Russian listening practice playlist|playlist",
+    "Cool Stuff|Steve Mould physics engineering|fresh",
+    "Goggins|David Goggins documentary|top",
+    "Longevity|zone 2 cardio VO2 max longevity|top",
+    "Russian|Russian listening practice A2 B1|long",
+    "Cool Stuff|Steve Mould physics engineering|top",
+    "Goggins|David Goggins documentary|long",
+    "Longevity|zone 2 cardio VO2 max longevity|long",
+    "Russian|Russian listening practice A2 B1|mid",
+    "Cool Stuff|Steve Mould physics engineering|long",
+    "Goggins|David Goggins interview|fresh"
   ]
 }

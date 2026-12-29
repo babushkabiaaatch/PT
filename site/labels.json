@@ -9782,7 +9782,8 @@
     "topic": "natural city conversation",
     "q": 5,
     "kind": "lesson",
-    "level": "B1"
+    "level": "B1",
+    "sum_fail": 1
   },
   "0fA0PZm1kuM": {
     "keep": true,
@@ -13702,7 +13703,8 @@
     "topic": "comprehensible input story",
     "q": 5,
     "kind": "lesson",
-    "level": "A1"
+    "level": "A1",
+    "sum_fail": 1
   },
   "n_HYaLisWfg": {
     "keep": true,
@@ -27769,7 +27771,8 @@
     "cat": "Cool Stuff",
     "topic": "prime number gaps",
     "q": 5,
-    "kind": "explainer"
+    "kind": "explainer",
+    "sum_fail": 1
   },
   "XgSZe6LwMLA": {
     "keep": true,
@@ -28190,7 +28193,8 @@
     "cat": "Cool Stuff",
     "topic": "infinite summations mathematics",
     "q": 4,
-    "kind": "explainer"
+    "kind": "explainer",
+    "sum_fail": 1
   },
   "Mkn3PzdaByY": {
     "keep": true,
@@ -40780,7 +40784,8 @@
     "cat": "Cool Stuff",
     "topic": "infrared camera pixel",
     "q": 5,
-    "kind": "other"
+    "kind": "other",
+    "sum_fail": 1
   },
   "RDQK1_SWFuc": {
     "keep": true,
@@ -41767,7 +41772,8 @@
     "cat": "Cool Stuff",
     "topic": "viruses explained visualization",
     "q": 5,
-    "kind": "explainer"
+    "kind": "explainer",
+    "sum_fail": 1
   },
   "qITXjT9s9do": {
     "keep": true,
@@ -64720,7 +64726,7 @@
     "topic": "biology of fascia",
     "q": 4,
     "kind": "lecture",
-    "sum_fail": 1
+    "sum_fail": 2
   },
   "PeoFkhL3y5s": {
     "keep": true,
@@ -64760,7 +64766,8 @@
     "topic": "russian word order",
     "q": 4,
     "kind": "lesson",
-    "level": "A2"
+    "level": "A2",
+    "sum_fail": 1
   },
   "LvDXjmbBYc8": {
     "keep": true,
@@ -65236,5 +65243,445 @@
     "summary": "This paper shows that every abelian group is elementarily equivalent to a non-principal ultraproduct of minimax abelian groups, making minimax groups the least class closed under isomorphism and subgroups with this property.",
     "kind": "new theorem",
     "level": "advanced"
+  },
+  "RDI9hxTymss": {
+    "keep": true,
+    "miss": 1
+  },
+  "3ENWTiXvEiI": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "coding music preferences",
+    "q": 3,
+    "kind": "explainer"
+  },
+  "j4vsB2mxw3I": {
+    "keep": false
+  },
+  "hCgtEpocm04": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "Navy SEAL journey",
+    "q": 4,
+    "kind": "documentary"
+  },
+  "BqdyGwp5z3k": {
+    "keep": false
+  },
+  "doVMmSltjEg": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "New Year traditions",
+    "q": 3,
+    "kind": "lesson",
+    "level": "A2"
+  },
+  "jzrk09eApmc": {
+    "keep": false
+  },
+  "AnFlxeTM7Vw": {
+    "keep": false
+  },
+  "67h7hCAxov0": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "discipline and work",
+    "q": 4,
+    "kind": "talk"
+  },
+  "4S-P70ld49c": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "HIIT vs intervals",
+    "q": 4,
+    "kind": "talk"
+  },
+  "my9gYzevy-U": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "beginner vocabulary quiz",
+    "q": 3,
+    "kind": "lesson",
+    "level": "A1"
+  },
+  "Cm9l8-qngjM": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "vortex rings collision",
+    "q": 5,
+    "kind": "other"
+  },
+  "8mYMSRJW8u8": {
+    "keep": false
+  },
+  "rgkkfRbgoMU": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "endurance mindset",
+    "q": 3,
+    "kind": "talk"
+  },
+  "IwDou0bbN38": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "exercise debates longevity",
+    "q": 4,
+    "kind": "talk"
+  },
+  "5Fd4XmPtoaE": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "intermediate problems dialogue",
+    "q": 4,
+    "kind": "lesson",
+    "level": "B1"
+  },
+  "9vLSx1Iv06U": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "Newton's laws mechanics",
+    "q": 5,
+    "kind": "lecture"
+  },
+  "2WZ1PZ7imrI": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "angular momentum physics",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "cWBaLICTnJo": {
+    "keep": false
+  },
+  "AXfvuYRP37c": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "increasing VO2 max",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "espy8lglE24": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "real-life conversations",
+    "q": 4,
+    "kind": "lesson",
+    "level": "B1"
+  },
+  "i8r8YQRG9-o": {
+    "keep": false
+  },
+  "scbPb2EF8SU": {
+    "keep": false
+  },
+  "BBsF5ipZckM": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "jogging and longevity",
+    "q": 3,
+    "kind": "talk"
+  },
+  "uYYMCjXg8b4": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "beginner listening practice",
+    "q": 4,
+    "kind": "lesson",
+    "level": "A1"
+  },
+  "HPkGL1a2WDg": {
+    "keep": false
+  },
+  "8FyO902f-80": {
+    "keep": false
+  },
+  "dJpTRE36z-A": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "VO2 max cardiorespiratory fitness",
+    "q": 4,
+    "kind": "explainer"
+  },
+  "WUIGp_bM2YY": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "text-first reading lesson",
+    "q": 4,
+    "kind": "lesson",
+    "level": "B1"
+  },
+  "x1-iHDoK_C8": {
+    "keep": false
+  },
+  "-VEyh7azrtw": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "everyday conversations beginner",
+    "q": 4,
+    "kind": "lesson",
+    "level": "A2"
+  },
+  "Dj8J9MnPTFo": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "veganism story listening",
+    "q": 4,
+    "kind": "lesson",
+    "level": "B1"
+  },
+  "0vaxmwo5iss": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "master dialogues A2-B1",
+    "q": 4,
+    "kind": "lesson",
+    "level": "B1"
+  },
+  "arxiv:2612.43873": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that the exact constant for small weak epsilon-nets for three points in the plane is one-half, closing a previously studied interval.",
+    "kind": "new theorem",
+    "level": "advanced"
+  },
+  "arxiv:2612.44457": {
+    "keep": false
+  },
+  "arxiv:2612.44830": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We provide a necessary and sufficient criterion for Higgslessness in terms of matter weights and gauge roots for four-dimensional superconformal Lagrangian theories.",
+    "kind": "theory",
+    "level": "advanced"
+  },
+  "arxiv:2612.43433": {
+    "keep": false
+  },
+  "arxiv:2612.41959": {
+    "keep": false
+  },
+  "arxiv:2612.43290": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove a central limit theorem showing that the number of distinct partial sums of a random ordering of a finite abelian group converges to a normal distribution.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.45094": {
+    "keep": false
+  },
+  "arxiv:2612.45240": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We develop a scalable first-principles framework for finite-temperature superconductivity that integrates density-functional theory, Migdal-Eliashberg theory, and dynamical embedding.",
+    "kind": "new method",
+    "level": "expert"
+  },
+  "arxiv:2612.39489": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We prove an identity for the loss-versus-rebalancing of atomic depth measures and show convergence of fixed quote ladders to curve LVR for Brownian prices.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.42414": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We refute previous 3-SAT reduction constraints for ReLU neural network verification in Lean 4 by showing that the all-0.5 input passes on every 3-CNF formula.",
+    "kind": "formal proof",
+    "level": "expert"
+  },
+  "arxiv:2612.45314": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove the four-reversal conjecture for signed permutations arising in the infinite site model.",
+    "kind": "new theorem",
+    "level": "advanced"
+  },
+  "arxiv:2612.45089": {
+    "keep": false
+  },
+  "arxiv:2612.45218": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We prove Barker's conjecture for infinite dimensions, showing that any pair of non-classical systems admits entanglement if and only if at least one state space is a Choquet simplex.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.43874": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We classify the uniqueness of Nash equilibria in CARA risk-sharing games, proving uniqueness for at most three agents or two states, and non-uniqueness for larger configurations.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.41877": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that every ample concept class of VC dimension at most three admits a proper unlabeled sample compression scheme of size three.",
+    "kind": "new theorem",
+    "level": "advanced"
+  },
+  "arxiv:2612.44121": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We disprove both parts of Christophersen's conjecture on vector fields on fat points by constructing explicit complex local Gorenstein algebra counterexamples.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.44429": {
+    "keep": false
+  },
+  "arxiv:2612.44606": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We prove a scalar curvature rigidity theorem for geodesic balls in unit spheres using the spinor method, improving previous radius bounds.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.42836": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We characterize how additive graph attention responds to common market-wide shocks, showing a single scalar determines whether attention concentrates or flattens.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.41789": {
+    "keep": false
+  },
+  "arxiv:2612.43876": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We show that the altitude of the 4-dimensional hypercube is 3 by exhibiting an explicit edge ordering with no increasing path of 4 edges.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.44359": {
+    "keep": false
+  },
+  "arxiv:2612.45321": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We prove that the maximum purity conjecture for absolutely PPT states fails in specific tensor product dimensions by constructing explicit counterexamples.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.44373": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We obtain a unified characterization of stochastic orders using classical moment problems and Hankel or Toeplitz matrices.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.42274": {
+    "keep": false
+  },
+  "arxiv:2612.43344": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove an identification theorem showing that the endpoint function in looped self-attention uniquely determines accumulated drift and effective layer.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.44314": {
+    "keep": false
+  },
+  "arxiv:2612.44978": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We analyze fundamental limits on quantum information storage in two-dimensional gapped systems.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.43316": {
+    "keep": false
+  },
+  "arxiv:2612.45221": {
+    "keep": false
+  },
+  "arxiv:2612.44967": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We propose a geometric version of the positive characteristic dynamical Mordell-Lang conjecture using cohomological Lyapunov multipliers and verify it for semi-abelian varieties.",
+    "kind": "new theorem",
+    "level": "advanced"
+  },
+  "arxiv:2612.45248": {
+    "keep": true,
+    "cat": "AI",
+    "summary": "We present an algorithm for agnostically learning s-term DNFs with membership queries that runs in time n^(O(log n / log log n)) when s=n and epsilon=1/n.",
+    "kind": "new method",
+    "level": "expert"
+  },
+  "arxiv:2612.44921": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We prove that if a real-analytic family of finite-range Hamiltonians contains a single member without nontrivial conserved quantities, almost every member shares this property.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.42938": {
+    "keep": false
+  },
+  "arxiv:2612.42926": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We analyze LLM-generated geometry proofs to characterize reasoning failure patterns and develop a verification framework integrating multimodal grounding with symbolic reasoning.",
+    "kind": "new method",
+    "level": "advanced"
+  },
+  "arxiv:2612.44185": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We obtain distinct global standard transfers arising from automorphic representations with nonzero periods and nonvanishing central L-values for totally definite quadratic spaces.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.45103": {
+    "keep": false
+  },
+  "arxiv:2612.44463": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We prove volume-independent strong convexity for quantum log-partition functions of finite-range spin Hamiltonians in any fixed lattice dimension for every inverse temperature.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.41768": {
+    "keep": false
+  },
+  "arxiv:2612.41536": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We present a rigorous Lean 4 formal proof of a cyclic inequality using a constrained Positivstellensatz certificate and exact rational Gram matrices.",
+    "kind": "formal proof",
+    "level": "expert"
+  },
+  "arxiv:2612.44175": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove a Lee-Yang circle theorem for the O(D) model on arbitrary finite graphs for every D >= 2, resolving Simon's open problem.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.44379": {
+    "keep": false
+  },
+  "arxiv:2612.43956": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We benchmark quantum versus classical solvers for real sparse linear systems by evaluating 498 matrices from the Matrix Market collection.",
+    "kind": "benchmark",
+    "level": "advanced"
+  },
+  "arxiv:2612.41408": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We show that the automorphism tower of a finite group cannot be periodic unless it is constant, answering a question of Simon Thomas in the negative.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.43725": {
+    "keep": false
   }
 }
