@@ -829,7 +829,32 @@
     "summary": "A study in women with gynecologic cancer examined how spiritual well-being and perceived social support associate with psychological resilience.",
     "evidence": "human study"
   },
-  "_queue": {},
+  "_queue": {
+    "oQ8UC3-3BKw": "Cool Stuff",
+    "0Oazb7IWzbA": "Cool Stuff",
+    "WmkpjhKNqD4": "Goggins",
+    "rd6_pstl2cA": "Longevity",
+    "GVxMI31Y9UU": "Russian",
+    "aqkfYSjqqWE": "Goggins",
+    "gAfjGtIVJOg": "Longevity",
+    "KEYk8Q-vfbQ": "Russian",
+    "qYiCI9xU-3U": "Goggins",
+    "DyJLqM567Mo": "Russian",
+    "mh7WC1Xp064": "Goggins",
+    "ert5cU4Dktc": "Russian",
+    "jK9M5LrLlAQ": "Goggins",
+    "bmOy4VtA-zk": "Russian",
+    "KsOXvbYZiZw": "Russian",
+    "onWOPUGIRqQ": "Russian",
+    "64ALohBLtQ8": "Russian",
+    "dpl4W2BK_Lg": "Russian",
+    "BLq5MKYuMqA": "Russian",
+    "1yvEDBHKgdU": "Russian",
+    "lmAEtgztbo8": "Russian",
+    "9SAgUwPvceA": "Russian",
+    "2nL5T5hrRR0": "Russian",
+    "YKyG8a9PJck": "Russian"
+  },
   "wbJ_Q1xsDHg": {
     "keep": true,
     "cat": "Longevity",
@@ -9411,7 +9436,8 @@
     "topic": "tbilisi skybridge vlog",
     "q": 5,
     "kind": "lesson",
-    "level": "A2"
+    "level": "A2",
+    "sum_fail": 1
   },
   "48O1LDRJl9M": {
     "keep": false
@@ -23170,7 +23196,8 @@
     "cat": "Cool Stuff",
     "topic": "science journalism critique",
     "q": 4,
-    "kind": "explainer"
+    "kind": "explainer",
+    "sum_fail": 1
   },
   "ltLUadnCyi0": {
     "keep": true,
@@ -26635,7 +26662,8 @@
     "cat": "Cool Stuff",
     "topic": "higher dimensional spheres",
     "q": 5,
-    "kind": "explainer"
+    "kind": "explainer",
+    "sum_fail": 1
   },
   "s4kaeXrqUIQ": {
     "keep": false
@@ -65246,7 +65274,7 @@
   },
   "RDI9hxTymss": {
     "keep": true,
-    "miss": 1
+    "miss": 2
   },
   "3ENWTiXvEiI": {
     "keep": true,
@@ -65683,5 +65711,272 @@
   },
   "arxiv:2612.43725": {
     "keep": false
+  },
+  "rCkhlipTD2U": {
+    "keep": true,
+    "miss": 1
+  },
+  "arxiv:2612.46654": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We disprove a conjecture of Girard by showing that the Davenport constant value t(C_6^3)=38 is strictly greater than 36, and establish general lower bounds and asymptotic results for homocyclic groups.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.46899": {
+    "keep": false
+  },
+  "arxiv:2612.46432": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We prove that the deviation from additivity of Rényi-2 interaction information in Schwarzschild-de Sitter spacetime is strictly positive for a symmetric Gaussian input at nonzero squeezing.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.42943": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We develop a sign-guided Lasso for multi-response regression with correlated predictors and derive its exact Gaussian risk, proving it is the feasible gate's local risk.",
+    "kind": "new method",
+    "level": "expert"
+  },
+  "arxiv:2612.42419": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We show that over every fixed finite field, Frege and noncommutative formula IPS polynomially simulate each other on unsatisfiable CNF formulas.",
+    "kind": "new proof",
+    "level": "expert"
+  },
+  "arxiv:2612.45635": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We disprove a conjecture on maximum cuts in H-free graphs by constructing K_k-free graphs with specific surplus bounds, and establish related properties.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.46136": {
+    "keep": false
+  },
+  "arxiv:2612.46419": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We establish the local well-posedness of Kohn-Sham inversion on smooth, closed, connected Riemannian manifolds of arbitrary dimension near reference potentials with a positive Fermi gap.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.42129": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We derive large-reserve asymptotic estimates for finite-time ruin in a mixed Poisson risk model with Bayesian premium adjustment for both heavy-tailed and light-tailed claims.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.44607": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We prove that accurate graph networks with non-negative representations contain exact dynamic programs rather than merely imitating them.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.45605": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We present a combinatorial description of framing lattices for planar framed digraphs, prove they are SB-lattices, and disprove a conjecture that all quotients of framing lattices are framing lattices.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.47046": {
+    "keep": false
+  },
+  "arxiv:2612.46352": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We prove the string hypothesis for typical eigenstates of the homogeneous spin-1/2 XXZ chain at every fixed real anisotropy under Gibbs sampling at fixed positive temperature.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.44673": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We show that for Hüsler-Reiss distributions, margins of order q+1 determine the joint distribution uniquely, whereas order q margins leave infinitely many possibilities.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.42169": {
+    "keep": false
+  },
+  "arxiv:2612.44869": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove a strengthening of Kano, Maezawa, and Ozeki's conjecture on the odd chromatic index of graphs by characterizing $3$-connected graphs with an odd chromatic index equal to $4$.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.47036": {
+    "keep": true,
+    "cat": "AI",
+    "summary": "We study linear Joint-Embedding Predictive Architecture via empirical risk minimization, showing that its oracle risk decreases until it saturates at the bottleneck and reaches optimality at a flat prediction spectrum.",
+    "kind": "theory",
+    "level": "advanced"
+  },
+  "arxiv:2612.46791": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We prove that the Rényi entropy of the black hole state in the integrable SO(6) spin chain exhibits a phase transition changing from volume scaling to logarithmic scaling.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.44187": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We show that conditional mean risk sharing can increase each participant's risk for independent infinite-mean losses, and establish the relation for inverted concave losses under log-concavity and unimodality.",
+    "kind": "theory",
+    "level": "advanced"
+  },
+  "arxiv:2612.47100": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We present McTTMod, an end-to-end verified proof assistant implemented in Rocq with three modularity features in its core, using normalization by evaluation over an untyped domain model.",
+    "kind": "formal proof",
+    "level": "expert"
+  },
+  "arxiv:2612.46290": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We classify the three-dimensional Q-factorial counterexamples to the Wahl conjecture over C up to formal isomorphism, showing each is a cyclic quotient of an explicit intersection of two affine rings.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.46760": {
+    "keep": true,
+    "cat": "AI",
+    "summary": "We introduce WHAM, a world model agent that ascends Pearl's causal hierarchy to identify decision-critical bottleneck states and prioritize credit assignment in long-horizon tasks.",
+    "kind": "new method",
+    "level": "advanced"
+  },
+  "arxiv:2612.46073": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We present a new exact solution to the four-dimensional vacuum Einstein equations describing a stationary, axisymmetric, and asymptotically flat spacetime that generalizes the Chazy--Curzon solution.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.47177": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We parameterize control states via a bounded linear operator acting on controls that weight exogenous features, enabling stochastic control without dynamic programming.",
+    "kind": "new method",
+    "level": "advanced"
+  },
+  "arxiv:2612.44179": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We introduce PsyLib, a library of verifiable psychological findings extracted from literature and checked for consistency using automated programs and the Lean proof assistant.",
+    "kind": "formal proof",
+    "level": "advanced"
+  },
+  "arxiv:2612.46170": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We study instantaneous uniform mixing of quantum walks and the root-of-unity conjecture, proving that mixing times are transcendental for graphs on at least two vertices.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.46727": {
+    "keep": false
+  },
+  "arxiv:2612.45957": {
+    "keep": false
+  },
+  "arxiv:2612.46849": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We model gaps as a stationary Langevin system to show how imperfect observation conceals the persistent gap dynamics and corrupts simple predictability measures.",
+    "kind": "theory",
+    "level": "advanced"
+  },
+  "arxiv:2612.45098": {
+    "keep": false
+  },
+  "arxiv:2612.45757": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We construct an associative Hall product on the cohomology of a two-periodic complex of coherent sheaves on the moduli stack of zero dimensional sheaves on C^4, and use it to give a new proof of Nekrasov's magnificent four conjecture.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.46645": {
+    "keep": false
+  },
+  "arxiv:2612.45933": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We calculate in full general relativity how fast gravitational waves damp or drive the counter-rotating f-modes of rapidly rotating neutron stars using three equations of state.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.46322": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We examine how multibranched multifractal spectra in time series arise from changes in the distribution of local fluctuations with scale using the cumulants of their logarithm.",
+    "kind": "theory",
+    "level": "advanced"
+  },
+  "arxiv:2612.45062": {
+    "keep": false
+  },
+  "arxiv:2612.47159": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We give a computer-assisted proof that the splitting type of the bundle of logarithmic vector fields on a general line for line arrangements of at most twenty lines depends only on the intersection lattice, implying Terao's freeness conjecture for them.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.46254": {
+    "keep": false
+  },
+  "arxiv:2612.45816": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We optimize the entanglement fidelity attainable from one further stabilizer syndrome bit and analyze optimal partitions and recovery maps.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.46032": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We model which orders reach posted prices in proprietary automated market makers and characterize split-route slippage extraction where venues spoof quotes to win a minority share of a larger swap.",
+    "kind": "theory",
+    "level": "advanced"
+  },
+  "arxiv:2612.44613": {
+    "keep": false
+  },
+  "arxiv:2612.47143": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "For each nontrivial rational torsion subgroup, we count Q-isomorphism classes of elliptic curves over Q with prescribed torsion and discriminant or conductor bounded by X, proving the existence of explicit constants.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.47085": {
+    "keep": false
+  },
+  "arxiv:2612.45580": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We present a method for encoding discrete angles with 2n levels in n qubits using a frustrated Ising ring and apply it to quantum optimization.",
+    "kind": "new method",
+    "level": "expert"
+  },
+  "arxiv:2612.44590": {
+    "keep": false
+  },
+  "arxiv:2612.46367": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We study the complex partition function of the continuous random energy model on supercritical Galton-Watson trees under strong correlations and rigorously identify all non-glassy phases.",
+    "kind": "new theorem",
+    "level": "expert"
   }
 }
