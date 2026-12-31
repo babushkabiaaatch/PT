@@ -829,32 +829,7 @@
     "summary": "A study in women with gynecologic cancer examined how spiritual well-being and perceived social support associate with psychological resilience.",
     "evidence": "human study"
   },
-  "_queue": {
-    "oQ8UC3-3BKw": "Cool Stuff",
-    "0Oazb7IWzbA": "Cool Stuff",
-    "WmkpjhKNqD4": "Goggins",
-    "rd6_pstl2cA": "Longevity",
-    "GVxMI31Y9UU": "Russian",
-    "aqkfYSjqqWE": "Goggins",
-    "gAfjGtIVJOg": "Longevity",
-    "KEYk8Q-vfbQ": "Russian",
-    "qYiCI9xU-3U": "Goggins",
-    "DyJLqM567Mo": "Russian",
-    "mh7WC1Xp064": "Goggins",
-    "ert5cU4Dktc": "Russian",
-    "jK9M5LrLlAQ": "Goggins",
-    "bmOy4VtA-zk": "Russian",
-    "KsOXvbYZiZw": "Russian",
-    "onWOPUGIRqQ": "Russian",
-    "64ALohBLtQ8": "Russian",
-    "dpl4W2BK_Lg": "Russian",
-    "BLq5MKYuMqA": "Russian",
-    "1yvEDBHKgdU": "Russian",
-    "lmAEtgztbo8": "Russian",
-    "9SAgUwPvceA": "Russian",
-    "2nL5T5hrRR0": "Russian",
-    "YKyG8a9PJck": "Russian"
-  },
+  "_queue": {},
   "wbJ_Q1xsDHg": {
     "keep": true,
     "cat": "Longevity",
@@ -54101,7 +54076,8 @@
     "cat": "Longevity",
     "topic": "muscle strength aging",
     "q": 4,
-    "kind": "explainer"
+    "kind": "explainer",
+    "miss": 1
   },
   "MFblhdqtgw0": {
     "keep": true,
@@ -65714,7 +65690,7 @@
   },
   "rCkhlipTD2U": {
     "keep": true,
-    "miss": 1
+    "miss": 2
   },
   "arxiv:2612.46654": {
     "keep": true,
@@ -65978,5 +65954,737 @@
     "summary": "We study the complex partition function of the continuous random energy model on supercritical Galton-Watson trees under strong correlations and rigorously identify all non-glassy phases.",
     "kind": "new theorem",
     "level": "expert"
+  },
+  "o89WUgLvNL0": {
+    "keep": false,
+    "why": "not embeddable"
+  },
+  "_lvztttSpS8": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "radon gas radiation",
+    "q": 4,
+    "kind": "explainer"
+  },
+  "oQ8UC3-3BKw": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "resistors probability math",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "aAhbHSReXNc": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "david goggins motivation",
+    "q": 4,
+    "kind": "talk"
+  },
+  "LGcT228mV1Y": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "fitness protocol healthspan",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "GVxMI31Y9UU": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "renting apartment vocabulary",
+    "q": 4,
+    "kind": "lesson",
+    "level": "B1"
+  },
+  "0Oazb7IWzbA": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "riemann zeta function",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "quJonq_JuDQ": {
+    "keep": false
+  },
+  "Ax-foo4Btv0": {
+    "keep": false
+  },
+  "KEYk8Q-vfbQ": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "new year traditions",
+    "q": 4,
+    "kind": "lesson",
+    "level": "Mixed"
+  },
+  "leFEBxXJP2g": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "david goggins mindset",
+    "q": 4,
+    "kind": "talk"
+  },
+  "-lMqb4KzVf0": {
+    "keep": false
+  },
+  "DyJLqM567Mo": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "assessing russian level",
+    "q": 4,
+    "kind": "lesson",
+    "level": "Mixed"
+  },
+  "PLiFNDoEakU": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "david goggins reflection",
+    "q": 4,
+    "kind": "talk"
+  },
+  "NfyxT3gUIg0": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "strength training aging",
+    "q": 4,
+    "kind": "explainer"
+  },
+  "ert5cU4Dktc": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "russian short story",
+    "q": 4,
+    "kind": "lesson",
+    "level": "B1"
+  },
+  "dK3G_lyUHJw": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "mindset transformation",
+    "q": 4,
+    "kind": "talk"
+  },
+  "HRr4OQYv_Vw": {
+    "keep": false
+  },
+  "mpnphwl62CM": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "body parts vocabulary",
+    "q": 4,
+    "kind": "lesson",
+    "level": "A1"
+  },
+  "UMv4S4DSqJ8": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "persistence motivation",
+    "q": 4,
+    "kind": "talk"
+  },
+  "8tyotax4Bas": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "strength training aging",
+    "q": 4,
+    "kind": "talk"
+  },
+  "nDY_vDlhWQg": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "opposite words vocabulary",
+    "q": 4,
+    "kind": "lesson",
+    "level": "A1"
+  },
+  "QmOXL9u-jro": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "brutal truth motivation",
+    "q": 4,
+    "kind": "talk"
+  },
+  "ADBV3hsSmVU": {
+    "keep": false
+  },
+  "yBtH9mv8Fsc": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "russian alphabet vocabulary",
+    "q": 4,
+    "kind": "lesson",
+    "level": "A1"
+  },
+  "WmkpjhKNqD4": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "workout motivation",
+    "q": 4,
+    "kind": "workout"
+  },
+  "8Cvibr_sYNE": {
+    "keep": false
+  },
+  "bmOy4VtA-zk": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "slow russian story",
+    "q": 4,
+    "kind": "lesson",
+    "level": "Mixed"
+  },
+  "aqkfYSjqqWE": {
+    "keep": false
+  },
+  "5sCnXNeHgNk": {
+    "keep": false
+  },
+  "KsOXvbYZiZw": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "health problems discussion",
+    "q": 4,
+    "kind": "lesson",
+    "level": "Mixed"
+  },
+  "nhzc8T4HxEE": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "pain into power",
+    "q": 4,
+    "kind": "talk"
+  },
+  "JD1SzGUpizE": {
+    "keep": false
+  },
+  "onWOPUGIRqQ": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "intermediate story listening",
+    "q": 4,
+    "kind": "lesson",
+    "level": "Mixed"
+  },
+  "RQveETzo7pw": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "overcoming quitting",
+    "q": 4,
+    "kind": "talk"
+  },
+  "YU_X-AUyUxE": {
+    "keep": false
+  },
+  "64ALohBLtQ8": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "intermediate story reading",
+    "q": 4,
+    "kind": "lesson",
+    "level": "Mixed"
+  },
+  "w01B-kEUqNE": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "independent motivation",
+    "q": 4,
+    "kind": "talk",
+    "sum_fail": 1
+  },
+  "rd6_pstl2cA": {
+    "keep": false
+  },
+  "dpl4W2BK_Lg": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "russian patronymics grammar",
+    "q": 4,
+    "kind": "lesson",
+    "level": "Mixed"
+  },
+  "LYtPVpnV7cw": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "self reliance motivation",
+    "q": 4,
+    "kind": "talk"
+  },
+  "gAfjGtIVJOg": {
+    "keep": true,
+    "cat": "Longevity",
+    "topic": "longevity diets fasting",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "BLq5MKYuMqA": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "russian idioms speech",
+    "q": 4,
+    "kind": "lesson",
+    "level": "Mixed"
+  },
+  "xodds7uOpl4": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "discipline vs motivation",
+    "q": 4,
+    "kind": "talk"
+  },
+  "ZNsq6RCxYWU": {
+    "keep": false
+  },
+  "1yvEDBHKgdU": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "chekhov story vocabulary",
+    "q": 4,
+    "kind": "lesson",
+    "level": "Mixed"
+  },
+  "MMOG3SmKpco": {
+    "keep": false
+  },
+  "6SfJqeY045c": {
+    "keep": false
+  },
+  "lmAEtgztbo8": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "learning strategies russian",
+    "q": 4,
+    "kind": "lesson",
+    "level": "Mixed"
+  },
+  "Fd74y143HTA": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "excuses elimination",
+    "q": 4,
+    "kind": "talk"
+  },
+  "9SAgUwPvceA": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "fluency barriers russian",
+    "q": 4,
+    "kind": "lesson",
+    "level": "Mixed"
+  },
+  "rHFVJCyajBQ": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "discipline and motivation",
+    "q": 3,
+    "kind": "talk",
+    "sum_fail": 1
+  },
+  "2nL5T5hrRR0": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "living solo and happiness",
+    "q": 4,
+    "kind": "lesson",
+    "level": "B1"
+  },
+  "4OaE6GvGNUk": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "Navy SEAL biography",
+    "q": 3,
+    "kind": "documentary"
+  },
+  "YKyG8a9PJck": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "improving Russian motivation",
+    "q": 4,
+    "kind": "lesson",
+    "level": "B1"
+  },
+  "1ENa9-kKuck": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "mental toughness endurance",
+    "q": 3,
+    "kind": "talk"
+  },
+  "7n4yrLZ-RQw": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "mental strength limits",
+    "q": 3,
+    "kind": "talk"
+  },
+  "rVxKGEoQ5c0": {
+    "keep": false
+  },
+  "qYiCI9xU-3U": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "stopping excuses",
+    "q": 3,
+    "kind": "talk"
+  },
+  "D7MyghRN0uM": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "early life struggle",
+    "q": 3,
+    "kind": "talk"
+  },
+  "mh7WC1Xp064": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "personal responsibility",
+    "q": 3,
+    "kind": "talk"
+  },
+  "jK9M5LrLlAQ": {
+    "keep": true,
+    "cat": "Goggins",
+    "topic": "overcoming adversity biography",
+    "q": 3,
+    "kind": "talk"
+  },
+  "arxiv:2612.48811": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that any polytope can be grown from a smaller polytope inside it by attaching one pyramid at a time in finitely many steps over the field of definition.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.48324": {
+    "keep": false
+  },
+  "arxiv:2612.48203": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We prove that the ground states of the half-filled t-J-U model do not exhibit superconducting off-diagonal long-range order for connected bipartite graphs under specific parameter bounds.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.42477": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We characterize how optimal portfolio allocations depend on the relative rates at which tail probability and Wasserstein radius vanish under extreme-value distributionally robust optimization.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.43267": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We establish a unified theory bridging conformal prediction and proper scoring rules, showing that conformal recalibration strictly improves expected proper score if and only if MCB change exceeds DSC change.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.46897": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that four colors suffice for a strong majority edge coloring in every finite simple graph where no leaf has a neighbor of degree two.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.48290": {
+    "keep": false
+  },
+  "arxiv:2612.49026": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We prove that every leaf thermalizes for the Boltzmann equation with angular cut-off and soft potentials near vacuum under specific regime conditions.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.42444": {
+    "keep": false
+  },
+  "arxiv:2612.43065": {
+    "keep": false
+  },
+  "arxiv:2612.46885": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We show that every coloring of the edges of K20 in red, blue, and green contains a red C4, a blue C4, or a green K4, proving that R(C4,C4,K4) equals 20.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.48086": {
+    "keep": false
+  },
+  "arxiv:2612.48695": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We prove a rank reduction theorem for generalized Jack and Macdonald polynomials that reproduces the instanton partition function of U(N) gauge theory term by term.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.46208": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We identify the value function for optimal dividend payout strategies as the unique viscosity solution of a coupled system of Hamilton-Jacobi-Bellman equations.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.42286": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We analyze model checking for the modal mu-calculus and parity games, demonstrating that universal-tree hard instances need only polynomially many queries.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.46856": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We settle Conjecture 4.1 regarding the greatest common divisor of the coefficients of iterated discriminants of general polynomials.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.48955": {
+    "keep": false
+  },
+  "arxiv:2612.48400": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We show that nonequilibrium exciton and valley dynamics in monolayer WS2 directly control the focusing response of an atomically thin zone-plate lens.",
+    "kind": "theory",
+    "level": "advanced"
+  },
+  "arxiv:2612.47527": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We derive a simple formula for the worst-case variance of a minimum-variance portfolio protecting against adverse residual correlations and prove its accuracy guarantee.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.46343": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "BanglaGram links 2,098 entries from Bengali grammar textbooks to Lean 4 definitions, theorems, and machine-checked proofs.",
+    "kind": "formal proof",
+    "level": "advanced"
+  },
+  "arxiv:2612.49046": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that all Lie and weak identities of the polynomial vector field Lie algebra W1 in characteristic zero follow from standard identities.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.48892": {
+    "keep": false
+  },
+  "arxiv:2612.48361": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We compute the Drinfeld associator from the Knizhnik-Zamolodchikov equation for arbitrary sl2 representations and prove the conjectured formula relating it to Racah matrices.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.47514": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We derive closed-form first- and second-order sensitivities of extrapolated discount factors to market-curve shocks for any discount curve extrapolation rule.",
+    "kind": "theory",
+    "level": "advanced"
+  },
+  "arxiv:2612.47086": {
+    "keep": false
+  },
+  "arxiv:2612.48095": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove the conjecture that strict partitions maximizing specific shifted tableau and spin character formulas have a specific limit shape after scaling.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.48463": {
+    "keep": false
+  },
+  "arxiv:2612.48015": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We prove that the ratio of complex to real maximum quantum network correlations is strictly below pi/2 for finite tests, and construct two sequences approaching this limit.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.47039": {
+    "keep": false
+  },
+  "arxiv:2612.47874": {
+    "keep": false
+  },
+  "arxiv:2612.47665": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that the largest subvariety of bichains omitting a specific three-element bichain is generated by a four-element bichain, settling a conjecture of Harding, Walker and Walker.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.48424": {
+    "keep": false
+  },
+  "arxiv:2612.47976": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We investigate how a dark matter spike affects frame dragging, the shadow, and lensed images of a spinning black hole, finding that the halo slows clocks and alters observables.",
+    "kind": "theory",
+    "level": "advanced"
+  },
+  "arxiv:2612.45911": {
+    "keep": false
+  },
+  "arxiv:2612.47111": {
+    "keep": false
+  },
+  "arxiv:2612.49095": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove an extension theorem of pluricanonical sections twisted by holomorphic line bundles equipped with semi-positive singular Hermitian metrics on smooth Kähler families, answering a conjecture of Demailly.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.49083": {
+    "keep": false
+  },
+  "arxiv:2612.49146": {
+    "keep": false
+  },
+  "arxiv:2612.45624": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We compute sharp expected shortfall bounds for portfolio risk assessment using bivariate marginals and a baseline exposure, providing linear-time and polynomial-time algorithms.",
+    "kind": "new method",
+    "level": "expert"
+  },
+  "arxiv:2612.47325": {
+    "keep": false
+  },
+  "arxiv:2612.48418": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove Allcock's conjecture that changing the orbifold order along a divisor in a ball quotient produces an orbifold whose fundamental group is the bimonster group.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.48973": {
+    "keep": true,
+    "cat": "AI",
+    "summary": "We develop an online algorithm with sublinear regret guarantees for distributionally robust reinforcement learning in finite tabular MDPs under the infinite-horizon average-reward criterion.",
+    "kind": "new method",
+    "level": "expert"
+  },
+  "arxiv:2612.49135": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We test the conjectured duality between fuzzy-sphere saddles of the polarized IKKT matrix model and smooth type IIB geometries at order alpha'-cube by comparing free energy and supergravity corrections.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.43699": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We establish a model-free fundamental theorem of asset pricing in finite discrete time for arbitrary families of European and American options with bounded continuous payoffs.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.47309": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We present a fast and trustworthy solver for minimum cost flows using certificate checking, formal verification of programs, and verified algorithmic fallbacks.",
+    "kind": "formal proof",
+    "level": "expert"
+  },
+  "arxiv:2612.48149": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove Etzion's conjecture that every binary diameter-perfect constant-weight code with at least two codewords is a Steiner system, resolving a 2001 problem.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.48936": {
+    "keep": true,
+    "cat": "AI",
+    "summary": "ProtoGuard integrates multiparty session types with LLM-driven protocol drafting to provide static validation and runtime governance for multi-agent interactions.",
+    "kind": "new method",
+    "level": "advanced"
+  },
+  "arxiv:2612.49113": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We construct the cosmological constant expansion of gravitational theories starting from the gauging of the (anti-)de Sitter algebra.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.48842": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We study the 1-bit lepto ratio of daily U.S. market excess returns from 1926 to 2026, establishing bounds based on Geary's ratio.",
+    "kind": "theory",
+    "level": "advanced"
+  },
+  "arxiv:2612.47119": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We introduce contact neural nets, prove they satisfy the universal approximation theorem for contactomorphisms, and provide both conventional and Lean proofs.",
+    "kind": "formal proof",
+    "level": "expert"
+  },
+  "arxiv:2612.48101": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that for all n and m and every map z^n + lambda/z^m with specific critical point properties, the basin of infinity and trap door are Jordan domains.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.48887": {
+    "keep": true,
+    "cat": "AI",
+    "summary": "An agent undoes an edit by replaying later requests with alternatives and returning a repair only if every replay yields the same workbook.",
+    "kind": "new method",
+    "level": "advanced"
+  },
+  "arxiv:2612.49078": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We resolve the quantum simulation problem for non-commuting Hamiltonian and dissipation operators by constructing a transducer-based optimal quantum solver.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.48194": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We establish optimal exercise strategies for swing options with waiting time constraints, characterize values via PIDE-QVIs, and prove viscosity solution properties.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.48058": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that for Coulomb repulsion in three dimensions, every bosonic or fermionic minimizer in grand-canonical optimal transport occupies only finitely many particle-number sectors.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.48879": {
+    "keep": true,
+    "cat": "AI",
+    "summary": "HE-FastSAC trains a population of reinforcement learning policies under heterogeneous training objectives in a single run by partitioning parallel environments.",
+    "kind": "new method",
+    "level": "advanced"
+  },
+  "arxiv:2612.48926": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We extend integration-by-parts reduction and differential equations to calculate nonlinear gravitational-wave amplitudes on a Schwarzschild background at arbitrary perturbative order.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.46667": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "CompanySim is an open-weight embedding model for comparable-company retrieval trained on public data to bypass the limitations of traditional industry taxonomies.",
+    "kind": "new method",
+    "level": "advanced"
+  },
+  "pl:PLchbAZSyWqE5QlnSI-cDYB_Lt0NmFiSVA": {
+    "keep": false
   }
 }
