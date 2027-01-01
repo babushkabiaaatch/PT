@@ -20468,7 +20468,8 @@
     "cat": "Cool Stuff",
     "topic": "bicycle stability physics",
     "q": 5,
-    "kind": "explainer"
+    "kind": "explainer",
+    "sum_fail": 1
   },
   "P9cbCENxyT0": {
     "keep": false
@@ -25280,7 +25281,8 @@
     "cat": "Cool Stuff",
     "topic": "history of leaded gasoline and freon",
     "q": 5,
-    "kind": "explainer"
+    "kind": "explainer",
+    "sum_fail": 1
   },
   "GcdB5bFwio4": {
     "keep": true,
@@ -54077,7 +54079,7 @@
     "topic": "muscle strength aging",
     "q": 4,
     "kind": "explainer",
-    "miss": 1
+    "miss": 2
   },
   "MFblhdqtgw0": {
     "keep": true,
@@ -65412,7 +65414,8 @@
     "topic": "text-first reading lesson",
     "q": 4,
     "kind": "lesson",
-    "level": "B1"
+    "level": "B1",
+    "sum_fail": 1
   },
   "x1-iHDoK_C8": {
     "keep": false
@@ -66686,5 +66689,625 @@
   },
   "pl:PLchbAZSyWqE5QlnSI-cDYB_Lt0NmFiSVA": {
     "keep": false
+  },
+  "3cIpYNRQHrM": {
+    "keep": false,
+    "why": "not embeddable"
+  },
+  "ODgTT1fXfM0": {
+    "keep": true,
+    "cat": "Cool Stuff",
+    "topic": "concrete curing chemistry",
+    "q": 5,
+    "kind": "explainer"
+  },
+  "uDZz4JgwaBo": {
+    "keep": false
+  },
+  "jWbFDLqN1OI": {
+    "keep": false
+  },
+  "JMRPbTqpMPI": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "Cyrillic alphabet basics",
+    "q": 4,
+    "kind": "lesson",
+    "level": "A1",
+    "sum_fail": 1
+  },
+  "0wJEX8VAhvk": {
+    "keep": false
+  },
+  "Kfa5X52MBY4": {
+    "keep": false
+  },
+  "S3hPtXGG7Wk": {
+    "keep": false
+  },
+  "194ZRB39980": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "hard soft consonants",
+    "q": 4,
+    "kind": "lesson",
+    "level": "A1"
+  },
+  "vKGATr6eH6g": {
+    "keep": false
+  },
+  "7gwhusCzlFs": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "pronunciation techniques",
+    "q": 4,
+    "kind": "lesson",
+    "level": "A1"
+  },
+  "nsm6hliB62k": {
+    "keep": false
+  },
+  "QEKJGqrUV2Y": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "Russian language class",
+    "q": 3,
+    "kind": "lesson",
+    "level": "A1"
+  },
+  "vrrODXBpEgQ": {
+    "keep": false
+  },
+  "WwwcKFNsnr4": {
+    "keep": true,
+    "cat": "Russian",
+    "topic": "Russian alphabet review",
+    "q": 3,
+    "kind": "lesson",
+    "level": "A1"
+  },
+  "N8CXuec7DvU": {
+    "keep": false
+  },
+  "Xs0gB-Sj5kg": {
+    "keep": false
+  },
+  "qMt7dXijQgU": {
+    "keep": false
+  },
+  "YxA62ZdxacA": {
+    "keep": false
+  },
+  "arxiv:2612.51064": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove the conjecture of Ruskey and Savage that every nonempty bounded-composition graph other than a path has a Hamilton cycle.",
+    "kind": "new theorem",
+    "level": "advanced"
+  },
+  "arxiv:2612.50232": {
+    "keep": true,
+    "cat": "AI",
+    "summary": "We propose Cache Complete Cone Prefill, a training- and calibration-free accelerator for local-attention decoders that traces dependencies backward and executes only the required cone.",
+    "kind": "new method",
+    "level": "advanced"
+  },
+  "arxiv:2612.50270": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We prove a dichotomy theorem on global existence versus blowup for the L^2-critical damped nonlinear Schrödinger equation with a Stark potential and a rotational angular momentum.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.45625": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We study when pairwise distributions of bounded losses determine expected shortfall under log-concavity and covariance constraints.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.49105": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We prove the sharp infimum of the Switch auxiliary loss for mixture-of-experts routers is N / floor((N+1)^2/4), refuting the belief that it attains its minimum under uniform routing.",
+    "kind": "new theorem",
+    "level": "advanced"
+  },
+  "arxiv:2612.50106": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We report fifty-six zero-gap formal theorems in Lean 4 addressing nine open problems from The Kourovka Notebook, including the disproof of Zhi-Wei Sun's disjoint cosets conjecture.",
+    "kind": "formal proof",
+    "level": "expert"
+  },
+  "arxiv:2612.50564": {
+    "keep": true,
+    "cat": "AI",
+    "summary": "We define maximal reasons as coverage-based prime-implicant explanations for tree ensembles and study their complexity and enumeration.",
+    "kind": "theory",
+    "level": "advanced"
+  },
+  "arxiv:2612.49944": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We investigate whether Balaban's constructive approach to lattice Yang-Mills theory can be extended to the mass gap problem in a thermodynamic limit by adding a symmetry-respecting quantum deformation.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.50826": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We derive in closed form the unique Nash equilibrium for N-player optimal execution games with power-law transient price impact without additional regularizing trading costs.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.46395": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We present Lean4FL, a formalization in Lean 4 of per-round error bounds and convergence guarantees for Byzantine-robust aggregation rules in federated learning.",
+    "kind": "formal proof",
+    "level": "expert"
+  },
+  "arxiv:2612.51137": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We initiate the study of polymatroids on Stallings core graphs, prove two theorems, and demonstrate five applications to group theory and dynamics.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.51117": {
+    "keep": false
+  },
+  "arxiv:2612.50912": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We prove that a black hole with scalar hair can maximize entropy at fixed mass yet never minimize free energy in four-dimensional anti-de Sitter gravity with spherical symmetry.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.47398": {
+    "keep": false
+  },
+  "arxiv:2612.44886": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that every graph with n vertices and e >= 3n edges has crossing number at least e(e-3n)(2e-3n)/(27n^2).",
+    "kind": "new theorem",
+    "level": "advanced"
+  },
+  "arxiv:2612.50831": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that for every norm on R^3 the Petersen graph admits a unit-sphere flow whose five spoke values span a plane, and classify cubic graphs admitting such flows in normed planes.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.50858": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We introduce quantum jump learning, a gradient-free framework for quantum machine learning with provable guarantees, proving exponential convergence of the averaged dynamics.",
+    "kind": "new method",
+    "level": "expert"
+  },
+  "arxiv:2612.44938": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We develop a generative adversarial framework for approximating semimartingales in the Emery topology using parametrized families of generators and discriminators defined by neural networks.",
+    "kind": "new method",
+    "level": "expert"
+  },
+  "arxiv:2612.44632": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We determine the minimum number of crossings in a k-page drawing of the complete graph, resolving a conjecture by de Klerk, Pasechnik, and Salazar.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.50600": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We determine when nonconstant conservation laws exist in neural network gradient flows, showing they exist if and only if the activation is a shifted power or an exponential.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.50810": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We train a 145-qubit circuit jointly on 18 supervised tasks and compare it with a control freezing only the 312 entangling angles to evaluate entangling gates.",
+    "kind": "new method",
+    "level": "expert"
+  },
+  "arxiv:2612.49678": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We improve bounds on the number of comparisons needed to find the i-th largest of n distinct elements for n <= 32, proving exact values for 27 cells.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.49965": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We give a quantitative form of Landau's prediction of magnetic flux branching in the half-space model of type-I superconductors, proving the half-space version of the dimension conjecture.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.50130": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We prove that when both traders incur quadratic trading costs, the equilibrium in a continuous-time informed trading model with a back-runner can be restored for sufficiently weak private signals.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.45690": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We provide machine-checked lower bounds for Byzantine-robust and differentially private aggregation in Lean 4 on top of Mathlib with no unproved steps.",
+    "kind": "formal proof",
+    "level": "expert"
+  },
+  "arxiv:2612.49094": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove a Schur positive generalization of the four functions theorem and establish a correlation inequality version of Speyer's conjecture.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.49873": {
+    "keep": false
+  },
+  "arxiv:2612.51146": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We establish the Belinski-Khalatnikov-Lifshitz conjecture for the vacuum Einstein equations, proving that initial data with Gevrey regularity admit Cauchy developments exhibiting generic oscillatory approach to a singularity.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.48160": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We prove that the lower bound of the fuzzy core of the defaultable insurance cost game is exact, characterizing admissible pricing measures supporting unlimited aggregate loss.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.45180": {
+    "keep": false
+  },
+  "arxiv:2612.49060": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We resolve main conjectures on mixed-parity smooth sequences for specific alphabets, proving the space is not uniquely ergodic and establishing the Universal Gluing Conjecture for odd parameters.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.50934": {
+    "keep": false
+  },
+  "arxiv:2612.51138": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We establish the Topological Graviton Equivalence Theorem to all loop orders in topologically massive gravity.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.43535": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We prove a limit for performance comparisons of indirect links in a financial network, showing the signal-to-noise ratio is bounded by the square root of utility lost.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.47272": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We prove that layer balances determine every continuous local conservation law common to all smooth losses on deep linear networks where the balance map has maximal differential rank.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.51190": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We disprove the planar Heppes-Lenz conjecture by constructing a periodic tiling by convex polygons whose mean area strictly exceeds that of a regular hexagon of diameter one.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.50434": {
+    "keep": false
+  },
+  "arxiv:2612.51057": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We derive general expressions for the neutrino matter potential and dark matter-dependent neutrino mass for fermion, scalar, and vector dark matter with isotropic momentum distributions.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.51177": {
+    "keep": false
+  },
+  "arxiv:2612.50723": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We determine the exact computational complexity of first-order logic with various generalized quantifiers over automatic structures, establishing a three-way Ramsey trichotomy.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.50980": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We give two proofs of Schanuel's conjecture for power series using the exponential connection and principal connections on algebraic varieties.",
+    "kind": "new proof",
+    "level": "expert"
+  },
+  "arxiv:2612.49958": {
+    "keep": false
+  },
+  "arxiv:2612.50298": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We introduce k-local Clifford ergotropic gaps and global Clifford ergotropic capacities as witnesses for quantum errors and stabilizerness.",
+    "kind": "new method",
+    "level": "expert"
+  },
+  "arxiv:2612.50312": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We study cross-venue arbitrage between centralized and decentralized exchanges using a mean-variance benchmark yielding closed-form rules for priority fees and hedging.",
+    "kind": "theory",
+    "level": "advanced"
+  },
+  "arxiv:2612.48709": {
+    "keep": false
+  },
+  "arxiv:2612.50626": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We disprove the directed Gyárfás-Sumner conjecture by constructing an oriented tree and a family of oriented graphs containing no induced copy of it with bounded clique number and arbitrarily large chromatic number.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.49868": {
+    "keep": true,
+    "cat": "AI",
+    "summary": "We provide a counterexample to a conjecture on the universality of invariant neural networks by showing a 2-closed permutation group with nonuniversal first-order invariant networks.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.50159": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We prove a linear, dimension-independent quantum soundness bound for the two-player plane-versus-point low-degree test against entangled provers.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.50212": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We investigate whether a preference for iid losses implies convexity or quasi-convexity of risk measures through notions of diversification monotonicity.",
+    "kind": "theory",
+    "level": "advanced"
+  },
+  "arxiv:2612.48493": {
+    "keep": false
+  },
+  "arxiv:2612.49281": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We disprove the Oblomkov-Rasmussen-Shende conjecture by constructing a plane branch where link coefficients in Hochschild degree zero exceed predicted values.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.49782": {
+    "keep": false
+  },
+  "arxiv:2612.50025": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We characterize all additive quantum Rényi divergences that are monotone under quantum channels, showing they form a Bauer simplex.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.49627": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We propose an end-to-end framework linking climate hazards, exposure, vulnerability, direct damage, economic output, and credit risk, demonstrated on tropical cyclones in China.",
+    "kind": "new method",
+    "level": "advanced"
+  },
+  "arxiv:2612.48042": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "For smooth convex minimization, we prove gradient descent without momentum achieves an expected last-iterate error of order T^{-27/20} using randomized step lengths, verified in Lean.",
+    "kind": "formal proof",
+    "level": "expert"
+  },
+  "arxiv:2612.51110": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "This paper develops a post-linearization theory and procedure realizing exported linearizations in user-specified physical variables without modifying solver code.",
+    "kind": "new method",
+    "level": "advanced"
+  },
+  "arxiv:2612.51113": {
+    "keep": true,
+    "cat": "AI",
+    "summary": "We prove the Zero-Reward-Free-Bias Theorem, showing that under outcome-independent rewards, sign symmetry is necessary and sufficient for conditional advantage neutrality.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.50006": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "For two-parameter quantum models, we prove that the Nagaoka bound equals the infimum of the weighted risk over locally unbiased strategies under specific orthogonal decompositions.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.49610": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "This paper establishes a new scaling rule characterizing how leverage shapes the near-the-money implied volatility smile of leveraged ETF options as maturity tends to zero.",
+    "kind": "new theorem",
+    "level": "advanced"
+  },
+  "arxiv:2612.50513": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "Symbolic informalization is rule-based translation from formal code to natural language and ordinary mathematical symbolism to help human users understand formal proofs.",
+    "kind": "new method",
+    "level": "advanced"
+  },
+  "arxiv:2612.51055": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "For a smooth complex projective curve of genus at least two, we prove the Gaitsgory-Raskin characteristic cycle identity in geometric Langlands for every central quotient of SL_n.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.50908": {
+    "keep": false
+  },
+  "arxiv:2612.49897": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We prove the weighted column-sum rule conjectured by Gardi, Smillie, and White for Wilson-line webs using labeled connected correlator pieces.",
+    "kind": "new proof",
+    "level": "expert"
+  },
+  "arxiv:2612.48816": {
+    "keep": false
+  },
+  "arxiv:2612.47009": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We prove that both Russian and Brazilian draughts are draws from the starting position using computer search and formally verified certificates.",
+    "kind": "formal proof",
+    "level": "expert"
+  },
+  "arxiv:2612.51030": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that if the global sections functor on D-modules is exact, then X satisfies the hypotheses of the Campana-Peternell conjecture.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.50582": {
+    "keep": false
+  },
+  "arxiv:2612.49808": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "In the plane we prove the Khavinson-Shapiro conjecture for arbitrary bounded domains by realizing the reduced operator on the Bergman space of harmonic gradients.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.50316": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We define a joint threshold target for solver auctions and certify it from iid calibration profiles by fixed-sequence testing along a nested chain of thresholds.",
+    "kind": "new method",
+    "level": "advanced"
+  },
+  "arxiv:2612.48328": {
+    "keep": false
+  },
+  "arxiv:2612.50901": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We introduce critical dependencies to weaken Rhodes' essential-dependency condition, proving an unbounded improvement of the lower bound for Krohn-Rhodes complexity.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.50570": {
+    "keep": false
+  },
+  "arxiv:2612.51143": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We connect conference key distillation from stabilizer codes to zero-sum combinatorics, resolving two conjectures on genuinely entangled stabilizer subspaces and deriving a sharp existence threshold.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.49758": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We develop a distributionally robust linear credibility framework that accounts for model ambiguity, collective premium misspecification, and reporting errors.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.46157": {
+    "keep": false
+  },
+  "arxiv:2612.50705": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We study projections of rational surfaces associated with line arrangements that have an osculating defect of order d-1, and determine the rank of the jets of order four for five general lines.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.50364": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We prove that on stationary instances of linear bandits with predictable drift, every learner with worst-case regret T^(1/2+o(1)) has regret of order at least log K times the asymptotic lower bound.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.51024": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We prove that with finite detection imperfections, critical quantum metrology cannot reach the fundamental precision bound at long times.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.51027": {
+    "keep": false
+  },
+  "arxiv:2612.46050": {
+    "keep": false
+  },
+  "arxiv:2612.50591": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We solve the Gaussian moat problem connectivity calculation by dividing it into independent jobs, replicating and extending historical results at scale.",
+    "kind": "new method",
+    "level": "expert"
+  },
+  "arxiv:2612.50207": {
+    "keep": true,
+    "cat": "Math",
+    "summary": "We derive the limiting squared population correlation for ridge canonical correlation analysis when dimensions grow in proportion to sample size in a Gaussian model.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.51001": {
+    "keep": true,
+    "cat": "Physics",
+    "summary": "We prove a sharp lower compactness bound and rigidity for static spherical shells around a Schwarzschild black hole or regular centre satisfying specific trace and energy density conditions.",
+    "kind": "new theorem",
+    "level": "expert"
+  },
+  "arxiv:2612.49985": {
+    "keep": true,
+    "cat": "Quant Finance",
+    "summary": "We study quadratic Hawkes processes with asymmetric Zumbach feedback, proving the existence and necessity conditions for a finite-mean stationary version via a principal eigenvalue.",
+    "kind": "theory",
+    "level": "expert"
+  },
+  "arxiv:2612.45268": {
+    "keep": true,
+    "cat": "Proofs",
+    "summary": "We describe a successful autoformalization of an untruncated H-space structure on S^7 in agda-unimath within homotopy type theory.",
+    "kind": "formal proof",
+    "level": "expert"
+  },
+  "pl:PL6CQ7apI_8PjSBN8BxukW5Z76k8lRMQEf": {
+    "keep": false
+  },
+  "pl:PLbzQwGKCezeky1xK-hL9ScBOwtRCK6bQJ": {
+    "keep": false
+  },
+  "pl:PL9M6sOhyT_j9RzXvAgLyx_-Bkbw5fREJz": {
+    "keep": true,
+    "cat": "Russian",
+    "level": "A2",
+    "topic": "Genitive case grammar",
+    "q": 5
   }
 }
