@@ -1,20 +1,20 @@
 {
-  "day": "2027-01-01",
-  "used": 1597,
+  "day": "2027-01-02",
+  "used": 1596,
   "done": [
-    "Goggins|David Goggins speech|fresh",
-    "Longevity|metabolic health insulin resistance|fresh",
-    "Russian|Russian alphabet pronunciation lesson|top",
-    "Russian|Russian grammar lessons playlist|playlist",
-    "Cool Stuff|Veritasium science engineering mathematics|fresh",
-    "Goggins|David Goggins speech|top",
-    "Longevity|metabolic health insulin resistance|top",
-    "Russian|Russian alphabet pronunciation lesson|long",
-    "Cool Stuff|Veritasium science engineering mathematics|top",
-    "Goggins|David Goggins speech|long",
-    "Longevity|metabolic health insulin resistance|long",
-    "Russian|Russian alphabet pronunciation lesson|mid",
-    "Cool Stuff|Veritasium science engineering mathematics|long",
-    "Goggins|David Goggins workout|fresh"
+    "Goggins|David Goggins workout|fresh",
+    "Longevity|aging biology geroscience|fresh",
+    "Russian|Russian comprehensible input|top",
+    "Russian|Russian listening practice playlist|playlist",
+    "Cool Stuff|3Blue1Brown visual mathematics|fresh",
+    "Goggins|David Goggins workout|top",
+    "Longevity|aging biology geroscience|top",
+    "Russian|Russian comprehensible input|long",
+    "Cool Stuff|3Blue1Brown visual mathematics|top",
+    "Goggins|David Goggins workout|long",
+    "Longevity|aging biology geroscience|long",
+    "Russian|Russian comprehensible input|mid",
+    "Cool Stuff|3Blue1Brown visual mathematics|long",
+    "Goggins|David Goggins documentary|fresh"
   ]
 }
